@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofertas Sem Censura — achados do dia</title>
-<meta name="description" content="Achados e promoções do dia: geek, presentes, casa e mais. Atualizado todo dia.">
+<meta name="description" content="Achados e promoções do dia: tecnologia, celulares, games, eletrodomésticos e moda. Atualizado todo dia.">
 <meta property="og:title" content="Ofertas Sem Censura">
 <meta property="og:description" content="Achados e promoções do dia. Atualizado todo dia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,7 +99,7 @@
       <h1>Ofertas</h1>
       <div class="tagline">
         <span class="tag-y">Sem censura</span>
-        <span class="cats">Geek<span>•</span>Presentes<span>•</span>Casa</span>
+        <span class="cats">Tech<span>•</span>Games<span>•</span>Moda</span>
       </div>
       <div class="pill">▶ Novas ofertas todo dia</div>
     </div>
@@ -123,7 +123,7 @@
 
 <script>
 (function () {
-  var CATS = ["Todas", "Geek", "Presentes", "Casa", "Moda", "Achados"];
+  var CATS = ["Todas", "Tecnologia", "Celulares", "Games", "Eletrodomésticos", "Moda", "Geek", "Achados"];
   var STORES = { shopee: "Shopee", ml: "Mercado Livre" };
   var data = [], cat = "Todas", store = "", q = "";
   var $ = function (id) { return document.getElementById(id); };
@@ -162,6 +162,11 @@
     return a;
   }
 
+  function hideEmpty() {
+    [].forEach.call(document.querySelectorAll(".chip[data-c]"), function (b) {
+      var c = b.textContent; b.style.display = (c === "Todas" || data.some(function (o) { return o.category === c; })) ? "" : "none";
+    });
+  }
   function render() {
     var list = data.filter(function (o) {
       return (cat === "Todas" || o.category === cat) && (!store || o.store === store) && (!q || norm(o.name).indexOf(q) >= 0);
@@ -176,7 +181,7 @@
     data = (d && d.offers) || [];
     if (d && d.updated) { try { $("upd").textContent = new Date(d.updated).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (e) {} }
     if (d && d.page_url) $("fb").href = d.page_url;
-    render();
+    hideEmpty(); render();
   }
 
   chips();
