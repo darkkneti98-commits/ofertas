@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas Sem Censura — achados do dia</title>
+<meta name="description" content="Achados e promoções do dia: geek, presentes, casa e mais. Atualizado todo dia.">
+<meta property="og:title" content="Ofertas Sem Censura">
+<meta property="og:description" content="Achados e promoções do dia. Atualizado todo dia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue:#1d3f9e; --blue-d:#132c75; --navy:#0b1840; --ink:#0a0f24;
+    --yellow:#ffd21f; --red:#e3262d; --white:#fff; --muted:#a9b6dd;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--ink); color:var(--white); font:15px/1.4 Montserrat, system-ui, sans-serif; }
+  a { color:inherit; }
+
+  /* ---------- topo no estilo do banner ---------- */
+  .hero { position:relative; overflow:hidden; background:var(--blue);
+    background-image: repeating-conic-gradient(from 0deg at 78% 55%, rgba(255,255,255,.07) 0 6deg, transparent 6deg 14deg),
+                      radial-gradient(circle at 78% 55%, #2f5fd0 0, var(--blue) 45%, var(--blue-d) 100%); }
+  .hero::before { content:""; position:absolute; inset:0 auto 0 0; width:38%;
+    background-image: radial-gradient(rgba(255,255,255,.16) 1.5px, transparent 1.8px); background-size:14px 14px;
+    -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent); mask-image: linear-gradient(90deg, #000 30%, transparent); }
+  .hero-in { position:relative; max-width:1120px; margin:0 auto; padding:34px 20px 38px; display:flex; align-items:center; gap:28px; }
+  .hero-txt { flex:1; min-width:0; }
+  .kicker { color:var(--yellow); font-weight:800; letter-spacing:.28em; font-size:13px; text-transform:uppercase; }
+  h1 { font-family:Anton, Impact, sans-serif; font-weight:400; font-size:clamp(46px, 9vw, 92px); line-height:.95; margin:6px 0 12px;
+    letter-spacing:.01em; text-transform:uppercase; text-shadow: 4px 5px 0 var(--ink); }
+  .tagline { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .tag-y { background:var(--yellow); color:var(--ink); font-family:Anton, Impact, sans-serif; font-size:clamp(20px, 3.4vw, 28px);
+    padding:2px 12px; border-radius:6px; border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink); text-transform:uppercase; }
+  .cats { font-weight:600; font-size:clamp(14px, 2vw, 18px); }
+  .cats span { color:var(--muted); margin:0 6px; }
+  .pill { display:inline-flex; align-items:center; gap:8px; margin-top:16px; background:var(--red); color:#fff; font-weight:800;
+    font-size:13px; letter-spacing:.14em; padding:6px 14px; border-radius:999px; border:3px solid var(--ink); text-transform:uppercase; }
+  .tv { flex:0 0 auto; width:210px; aspect-ratio:1.05; position:relative; transform:rotate(4deg); }
+  .tv::before, .tv::after { content:""; position:absolute; top:-26px; width:6px; height:34px; background:var(--yellow); border:2px solid var(--ink); border-radius:3px; }
+  .tv::before { left:38%; transform:rotate(-28deg); } .tv::after { right:38%; transform:rotate(28deg); }
+  .tv-frame { position:absolute; inset:0; background:var(--yellow); border:4px solid var(--ink); border-radius:22px; padding:12px; box-shadow:6px 7px 0 var(--ink); }
+  .tv-screen { width:100%; height:100%; border-radius:14px; border:3px solid var(--ink); background:radial-gradient(circle at 50% 40%, #fff6c7, #ffb800 70%);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; color:var(--ink); text-align:center; }
+  .tv-screen b { font-family:Anton, Impact, sans-serif; font-size:64px; line-height:1; }
+  .tv-screen small { font-weight:800; letter-spacing:.12em; font-size:12px; text-transform:uppercase; }
+
+  /* ---------- filtros ---------- */
+  .bar { position:sticky; top:0; z-index:5; background:rgba(10,15,36,.94); backdrop-filter:blur(8px); border-bottom:1px solid #1c2752; }
+  .bar-in { max-width:1120px; margin:0 auto; padding:12px 20px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .chip { background:var(--navy); color:#fff; border:2px solid #22337a; border-radius:999px; padding:7px 14px; font:700 13px Montserrat, sans-serif; cursor:pointer; }
+  .chip.on { background:var(--yellow); color:var(--ink); border-color:var(--ink); }
+  .search { flex:1 1 200px; min-width:160px; background:var(--navy); border:2px solid #22337a; color:#fff; border-radius:999px; padding:8px 16px; font:600 14px Montserrat, sans-serif; }
+  .search::placeholder { color:var(--muted); }
+
+  /* ---------- produtos ---------- */
+  main { max-width:1120px; margin:0 auto; padding:22px 20px 40px; }
+  .count { color:var(--muted); font-weight:600; font-size:13px; margin:0 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:16px; }
+  .card { background:var(--navy); border:3px solid #1f2e6e; border-radius:16px; overflow:hidden; display:flex; flex-direction:column;
+    text-decoration:none; transition:transform .15s, border-color .15s; }
+  .card:hover { transform:translateY(-3px); border-color:var(--yellow); }
+  .ph { position:relative; background:#fff; aspect-ratio:1; }
+  .ph img { width:100%; height:100%; object-fit:contain; display:block; }
+  .store { position:absolute; top:8px; left:8px; font-size:11px; font-weight:800; padding:3px 8px; border-radius:6px; border:2px solid var(--ink); }
+  .store.shopee { background:#ee4d2d; color:#fff; } .store.ml { background:var(--yellow); color:var(--ink); }
+  .info { padding:12px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .name { font-weight:600; font-size:14px; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em; }
+  .meta { color:var(--muted); font-size:12px; font-weight:600; }
+  .price { font-family:Anton, Impact, sans-serif; font-size:26px; letter-spacing:.02em; color:var(--yellow); }
+  .go { margin-top:auto; background:var(--red); color:#fff; text-align:center; font-weight:800; letter-spacing:.1em; font-size:13px; padding:10px;
+    border-radius:10px; border:2px solid var(--ink); text-transform:uppercase; }
+  .card:hover .go { background:#ff3b42; }
+  .empty { text-align:center; color:var(--muted); padding:50px 10px; font-weight:600; }
+
+  footer { border-top:1px solid #1c2752; color:#7d89b3; font-size:12px; text-align:center; padding:22px 20px 34px; line-height:1.6; }
+  footer a { color:var(--yellow); font-weight:700; text-decoration:none; }
+
+  @media (max-width:720px) {
+    .hero-in { padding:24px 16px 26px; gap:14px; }
+    .tv { width:110px; } .tv-screen b { font-size:34px; } .tv-screen small { font-size:9px; }
+    .grid { grid-template-columns:repeat(2, 1fr); gap:10px; }
+    .info { padding:9px; } .name { font-size:13px; } .price { font-size:21px; } .go { font-size:12px; padding:8px; }
+    main, .bar-in { padding-left:12px; padding-right:12px; }
+    .bar-in { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; } .bar-in::-webkit-scrollbar { display:none; }
+    .chip { flex:0 0 auto; } .search { flex:0 0 170px; min-width:0; order:-1; }
+    .pill { font-size:11px; letter-spacing:.1em; white-space:nowrap; padding:5px 11px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <div class="kicker">Achados da página</div>
+      <h1>Ofertas</h1>
+      <div class="tagline">
+        <span class="tag-y">Sem censura</span>
+        <span class="cats">Geek<span>•</span>Presentes<span>•</span>Casa</span>
+      </div>
+      <div class="pill">▶ Novas ofertas todo dia</div>
+    </div>
+    <div class="tv" aria-hidden="true"><div class="tv-frame"><div class="tv-screen"><b>%</b><small>Promo</small></div></div></div>
+  </div>
+</header>
+
+<div class="bar"><div class="bar-in" id="bar">
+  <input class="search" id="q" type="search" placeholder="Procurar oferta…" aria-label="Procurar oferta">
+</div></div>
+
+<main>
+  <p class="count" id="count">Carregando ofertas…</p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div>Atualizado <span id="upd">—</span> · <a id="fb" href="https://www.facebook.com/profile.php?id=61596270148862" target="_blank" rel="noopener">Voltar para a página</a></div>
+  <div>Preços e estoque podem mudar a qualquer momento: confira na loja antes de comprar. Podemos receber uma comissão pelas compras feitas por aqui.</div>
+</footer>
+
+<script>
+(function () {
+  var CATS = ["Todas", "Geek", "Presentes", "Casa", "Moda", "Achados"];
+  var STORES = { shopee: "Shopee", ml: "Mercado Livre" };
+  var data = [], cat = "Todas", store = "", q = "";
+  var $ = function (id) { return document.getElementById(id); };
+  var brl = function (v) { v = Number(v); return v > 0 ? v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) : ""; };
+  var norm = function (s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+
+  function chips() {
+    var bar = $("bar");
+    CATS.forEach(function (c) {
+      var b = document.createElement("button"); b.className = "chip" + (c === cat ? " on" : ""); b.textContent = c;
+      b.onclick = function () { cat = c; [].forEach.call(bar.querySelectorAll(".chip[data-c]"), function (x) { x.classList.toggle("on", x.textContent === c); }); render(); };
+      b.setAttribute("data-c", "1"); bar.insertBefore(b, $("q"));
+    });
+    Object.keys(STORES).forEach(function (k) {
+      var b = document.createElement("button"); b.className = "chip"; b.textContent = STORES[k];
+      b.onclick = function () { store = store === k ? "" : k; [].forEach.call(bar.querySelectorAll(".chip[data-s]"), function (x) { x.classList.toggle("on", x.getAttribute("data-s") === store); }); render(); };
+      b.setAttribute("data-s", k); bar.appendChild(b);
+    });
+    $("q").oninput = function () { q = norm(this.value); render(); };
+  }
+
+  function card(o) {
+    var a = document.createElement("a"); a.className = "card"; a.href = o.link; a.target = "_blank"; a.rel = "noopener sponsored nofollow";
+    var ph = document.createElement("div"); ph.className = "ph";
+    if (o.image) { var img = document.createElement("img"); img.src = o.image; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer"; ph.appendChild(img); }
+    var st = document.createElement("span"); st.className = "store " + o.store; st.textContent = STORES[o.store] || ""; ph.appendChild(st);
+    var info = document.createElement("div"); info.className = "info";
+    var n = document.createElement("div"); n.className = "name"; n.textContent = o.name; info.appendChild(n);
+    var bits = [];
+    if (o.rating) bits.push("★ " + Number(o.rating).toFixed(1).replace(".", ","));
+    if (o.sold) bits.push(o.sold + " vendidos");
+    if (bits.length) { var m = document.createElement("div"); m.className = "meta"; m.textContent = bits.join(" · "); info.appendChild(m); }
+    var p = brl(o.price); if (p) { var pr = document.createElement("div"); pr.className = "price"; pr.textContent = p; info.appendChild(pr); }
+    var go = document.createElement("div"); go.className = "go"; go.textContent = "Ver oferta"; info.appendChild(go);
+    a.appendChild(ph); a.appendChild(info);
+    return a;
+  }
+
+  function render() {
+    var list = data.filter(function (o) {
+      return (cat === "Todas" || o.category === cat) && (!store || o.store === store) && (!q || norm(o.name).indexOf(q) >= 0);
+    });
+    var g = $("grid"); g.textContent = "";
+    if (!list.length) { var e = document.createElement("div"); e.className = "empty"; e.textContent = data.length ? "Nada encontrado com esse filtro." : "Novas ofertas chegando em breve."; g.appendChild(e); }
+    list.forEach(function (o) { g.appendChild(card(o)); });
+    $("count").textContent = list.length + (list.length === 1 ? " oferta" : " ofertas");
+  }
+
+  function start(d) {
+    data = (d && d.offers) || [];
+    if (d && d.updated) { try { $("upd").textContent = new Date(d.updated).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (e) {} }
+    if (d && d.page_url) $("fb").href = d.page_url;
+    render();
+  }
+
+  chips();
+  if (window.__OFFERS__) start(window.__OFFERS__);
+  else fetch("offers.json?" + Date.now()).then(function (r) { return r.json(); }).then(start).catch(function () { start(null); });
+})();
+</script>
+</body>
+</html>
