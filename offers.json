@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:47:20Z",
+ "updated": "2026-12-21T01:57:20Z",
  "page_url": "https://www.facebook.com/profile.php?id=61596270148862",
  "offers": [
   {
@@ -4084,6 +4084,17 @@
    "category": "Moda"
   },
   {
+   "id": "58262815707",
+   "store": "shopee",
+   "name": "Caneca Harry Potter Chapéu Seletor Presente Geek Frases Icônicas",
+   "price": 33.15,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mrj96cm50pvp5f",
+   "link": "https://s.shopee.com.br/115QOO4l3w",
+   "rating": 4.8,
+   "sold": 601,
+   "category": "Geek"
+  },
+  {
    "id": "23098514593",
    "store": "shopee",
    "name": "Aspirador de Pó Vertical com Fio Electrolux 1100W 2 em 1 Filtro HEPA Azul (STK13A)",
@@ -4126,17 +4137,6 @@
    "rating": 4.8,
    "sold": 591,
    "category": "Games"
-  },
-  {
-   "id": "58262815707",
-   "store": "shopee",
-   "name": "Caneca Harry Potter Chapéu Seletor Presente Geek Frases Icônicas",
-   "price": 33.15,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mrj96cm50pvp5f",
-   "link": "https://s.shopee.com.br/5qAaDgwuWw",
-   "rating": 4.8,
-   "sold": 579,
-   "category": "Geek"
   },
   {
    "id": "22194727361",
@@ -4425,17 +4425,6 @@
    "category": "Moda"
   },
   {
-   "id": "58257283686",
-   "store": "shopee",
-   "name": "Caneca Gamer Estilo Grand Theft Auto VI Personalizada 325ml Presente Criativo Geek Alta…",
-   "price": 24.92,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mqnf9jjtlb0jc2",
-   "link": "https://s.shopee.com.br/6VQH0uuNB8",
-   "rating": 4.9,
-   "sold": 459,
-   "category": "Geek"
-  },
-  {
    "id": "58206607088",
    "store": "shopee",
    "name": "Aspirador de Pó Portátil 3 em 1 USB Recarregável sem Fio para Carro, Casa e Teclado",
@@ -4456,6 +4445,17 @@
    "rating": 4.8,
    "sold": 440,
    "category": "Moda"
+  },
+  {
+   "id": "58257283686",
+   "store": "shopee",
+   "name": "Caneca Gamer Estilo Grand Theft Auto VI Personalizada 325ml Presente Criativo Geek Alta…",
+   "price": 24.92,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mqnf9jjtlb0jc2",
+   "link": "https://s.shopee.com.br/LpjbA7IPs",
+   "rating": 4.9,
+   "sold": 437,
+   "category": "Geek"
   },
   {
    "id": "22498292338",
@@ -4667,6 +4667,17 @@
    "category": "Tecnologia"
   },
   {
+   "id": "58202095210",
+   "store": "shopee",
+   "name": "Caneca Porcelana One Piece Luffy Zoro Chopper boca em baixo Criativo Divertida Geek…",
+   "price": 29.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mt5daacmy87b56",
+   "link": "https://s.shopee.com.br/qm0C55OOx",
+   "rating": 4.9,
+   "sold": 340,
+   "category": "Geek"
+  },
+  {
    "id": "58211194578",
    "store": "shopee",
    "name": "Moletom New York City Masculino Canguru Blusa de Frio com Capuz Bolso e Cordão Unisex P…",
@@ -4687,17 +4698,6 @@
    "rating": 4.9,
    "sold": 333,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "58202095210",
-   "store": "shopee",
-   "name": "Caneca Porcelana One Piece Luffy Zoro Chopper boca em baixo Criativo Divertida Geek…",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mt5daacmy87b56",
-   "link": "https://s.shopee.com.br/60U0PzwHC1",
-   "rating": 4.9,
-   "sold": 333,
-   "category": "Geek"
   },
   {
    "id": "18398299184",
@@ -4837,9 +4837,9 @@
    "name": "Caneca Luffy One Piece Oficial 500 ml Modelo Moma Presente Geek",
    "price": 69.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lx9x8zf9eufm31",
-   "link": "https://s.shopee.com.br/6L6qobv0W7",
+   "link": "https://s.shopee.com.br/W99nT6f4v",
    "rating": 5.0,
-   "sold": 274,
+   "sold": 276,
    "category": "Geek"
   },
   {
@@ -4854,6 +4854,17 @@
    "category": "Games"
   },
   {
+   "id": "22298089846",
+   "store": "shopee",
+   "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 170ml",
+   "price": 47.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81zuk-mko8hg3mi9s26d",
+   "link": "https://s.shopee.com.br/4LLsMVNgOW",
+   "rating": 4.9,
+   "sold": 263,
+   "category": "Geek"
+  },
+  {
    "id": "58200581108",
    "store": "shopee",
    "name": "Luminária Abajur Lampião Mine pixelado com Suporte de Parede Decorativa + bateria extra…",
@@ -4862,17 +4873,6 @@
    "link": "https://s.shopee.com.br/AAJZNgSt8c",
    "rating": 4.9,
    "sold": 263,
-   "category": "Geek"
-  },
-  {
-   "id": "22298089846",
-   "store": "shopee",
-   "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 170ml",
-   "price": 47.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81zuk-mko8hg3mi9s26d",
-   "link": "https://s.shopee.com.br/6AnQcIvdr2",
-   "rating": 4.9,
-   "sold": 259,
    "category": "Geek"
   },
   {
@@ -5019,6 +5019,17 @@
    "category": "Moda"
   },
   {
+   "id": "58218762991",
+   "store": "shopee",
+   "name": "Caneca 450ml Preta Alça Formato Revólver Pistola Presente Criativo Geek Edição Especial",
+   "price": 47.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfsnxwgx6o3ce",
+   "link": "https://s.shopee.com.br/2LanypzgMK",
+   "rating": 4.6,
+   "sold": 227,
+   "category": "Geek"
+  },
+  {
    "id": "23699667509",
    "store": "shopee",
    "name": "Camiseta Feminina Oversized BTS 2026 Arirang Tour, Estampa Frente e Verso Kpop,…",
@@ -5041,17 +5052,6 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "23597376897",
-   "store": "shopee",
-   "name": "Caneca Homem Aranha 3D Oficial Marvel 400 ml Presente Geek",
-   "price": 79.9,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7rcby-lsk9pfs0w5bs44",
-   "link": "https://s.shopee.com.br/9V3saQix5k",
-   "rating": 4.9,
-   "sold": 222,
-   "category": "Geek"
-  },
-  {
    "id": "58220823051",
    "store": "shopee",
    "name": "Mixer Elétrico de Mão Startools 200W 120V com Copo de 700ml Incluso para Bater, Triturar…",
@@ -5063,13 +5063,13 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "58218762991",
+   "id": "23597376897",
    "store": "shopee",
-   "name": "Caneca 450ml Preta Alça Formato Revólver Pistola Presente Criativo Geek Edição Especial",
-   "price": 47.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfsnxwgx6o3ce",
-   "link": "https://s.shopee.com.br/9pgiz2hgPq",
-   "rating": 4.6,
+   "name": "Caneca Homem Aranha 3D Oficial Marvel 400 ml Presente Geek",
+   "price": 79.9,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7rcby-lsk9pfs0w5bs44",
+   "link": "https://s.shopee.com.br/1CtCY8Z5q",
+   "rating": 4.9,
    "sold": 217,
    "category": "Geek"
   },
@@ -5156,9 +5156,9 @@
    "name": "Caderno Diário Harry Potter Couro Decorado Senha Papelaria Geek Presente Nerd Filme 96…",
    "price": 79.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mm0rcl25vaio54",
-   "link": "https://s.shopee.com.br/5LEJco2kYJ",
+   "link": "https://s.shopee.com.br/9V3yW378JI",
    "rating": 4.9,
-   "sold": 194,
+   "sold": 195,
    "category": "Geek"
   },
   {
@@ -5250,6 +5250,17 @@
    "category": "Eletrodomésticos"
   },
   {
+   "id": "58221894776",
+   "store": "shopee",
+   "name": "Kit 2 Chaveiros Casal Banguela e Fúria da Luz Geek Fofo Colecionável Como Treinar Seu…",
+   "price": 23.37,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820mf-muxpnqagxybn13",
+   "link": "https://s.shopee.com.br/AKd5VZHDiS",
+   "rating": 4.9,
+   "sold": 178,
+   "category": "Geek"
+  },
+  {
    "id": "23399659694",
    "store": "shopee",
    "name": "Luminária GTA 6 Decoração gamer LED Mesa Exclusiva Jogo Presente Geek Premium Totem…",
@@ -5257,6 +5268,17 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mr6hduos6w3r6a",
    "link": "https://s.shopee.com.br/A009BNTWTb",
    "rating": 4.8,
+   "sold": 177,
+   "category": "Geek"
+  },
+  {
+   "id": "58218757375",
+   "store": "shopee",
+   "name": "Caneca Gamer Geek Preta Joystick 3D 8 Controles Porcelana 350ml",
+   "price": 44.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mtfs8nsohmgydf",
+   "link": "https://s.shopee.com.br/2VuEB8z31N",
+   "rating": 4.6,
    "sold": 177,
    "category": "Geek"
   },
@@ -5272,25 +5294,14 @@
    "category": "Games"
   },
   {
-   "id": "58221894776",
+   "id": "23694488557",
    "store": "shopee",
-   "name": "Kit 2 Chaveiros Casal Banguela e Fúria da Luz Geek Fofo Colecionável Como Treinar Seu…",
-   "price": 23.37,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820mf-muxpnqagxybn13",
-   "link": "https://s.shopee.com.br/7KzO0TLwFp",
-   "rating": 4.9,
-   "sold": 174,
-   "category": "Geek"
-  },
-  {
-   "id": "58218757375",
-   "store": "shopee",
-   "name": "Caneca Gamer Geek Preta Joystick 3D 8 Controles Porcelana 350ml",
-   "price": 44.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mtfs8nsohmgydf",
-   "link": "https://s.shopee.com.br/AAJZNegPjw",
-   "rating": 4.6,
-   "sold": 172,
+   "name": "Caneca Harry Potter Personalizada Com Nome + Colher Porcelana 325ml Presente Geek",
+   "price": 55.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvnxcqdulblv6d",
+   "link": "https://s.shopee.com.br/1W1gzJ2r3H",
+   "rating": 5.0,
+   "sold": 170,
    "category": "Geek"
   },
   {
@@ -5316,28 +5327,6 @@
    "category": "Celulares"
   },
   {
-   "id": "23694488557",
-   "store": "shopee",
-   "name": "Caneca Harry Potter Personalizada Com Nome + Colher Porcelana 325ml Presente Geek",
-   "price": 55.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvnxcqdulblv6d",
-   "link": "https://s.shopee.com.br/8VBLOaml7i",
-   "rating": 5.0,
-   "sold": 169,
-   "category": "Geek"
-  },
-  {
-   "id": "22399165729",
-   "store": "shopee",
-   "name": "Caneca Personalizada Bob Esponja Desenho Animado(vários modelos)",
-   "price": 28.47,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-821fu-mgmrl80aw93j57",
-   "link": "https://s.shopee.com.br/70MXbpbLt0",
-   "rating": 4.9,
-   "sold": 165,
-   "category": "Geek"
-  },
-  {
    "id": "22398929943",
    "store": "shopee",
    "name": "Webcam Câmera Full Hd 1080p Microfone Pc Notebook Home Office",
@@ -5354,9 +5343,9 @@
    "name": "Caneca Friends Central Perk Com Fundo Temático Porcelana Café Geek Séries",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mrxwc0vvj6rrb3",
-   "link": "https://s.shopee.com.br/9KkSO7jaQj",
+   "link": "https://s.shopee.com.br/BWJOr7vkt",
    "rating": 5.0,
-   "sold": 161,
+   "sold": 159,
    "category": "Geek"
   },
   {
@@ -5382,14 +5371,25 @@
    "category": "Eletrodomésticos"
   },
   {
+   "id": "22399165729",
+   "store": "shopee",
+   "name": "Caneca Personalizada Bob Esponja Desenho Animado(vários modelos)",
+   "price": 28.47,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-821fu-mgmrl80aw93j57",
+   "link": "https://s.shopee.com.br/4B2SACOJjX",
+   "rating": 4.9,
+   "sold": 157,
+   "category": "Geek"
+  },
+  {
    "id": "23994353797",
    "store": "shopee",
    "name": "Camiseta South Park Men's 1997 Infantil ao Plus Comédia Central Assassina Kenny 90S…",
    "price": 17.94,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824gw-me47qq4zwruva2",
-   "link": "https://s.shopee.com.br/9KkSO7As3S",
+   "link": "https://s.shopee.com.br/3g6BZGiICI",
    "rating": 5.0,
-   "sold": 157,
+   "sold": 154,
    "category": "Geek"
   },
   {
@@ -5415,17 +5415,6 @@
    "category": "Tecnologia"
   },
   {
-   "id": "23299338227",
-   "store": "shopee",
-   "name": "KIT FÃ -Tokyo Revengers - ANIME - OTAKU - NERD - GEEK - Bottons, Fotos, Ímã - CHAVEIRO -…",
-   "price": 65.1,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkfc3edjo1dtbd",
-   "link": "https://s.shopee.com.br/30qOqVcR2p",
-   "rating": 5.0,
-   "sold": 147,
-   "category": "Geek"
-  },
-  {
    "id": "22798851250",
    "store": "shopee",
    "name": "Smartphone Xiaomi POCO C85 com Android 15, Câmera 50MP, 6000mAh, NFC, Global, Lacrado",
@@ -5435,6 +5424,17 @@
    "rating": 4.9,
    "sold": 147,
    "category": "Celulares"
+  },
+  {
+   "id": "23299338227",
+   "store": "shopee",
+   "name": "KIT FÃ -Tokyo Revengers - ANIME - OTAKU - NERD - GEEK - Bottons, Fotos, Ímã - CHAVEIRO -…",
+   "price": 65.1,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkfc3edjo1dtbd",
+   "link": "https://s.shopee.com.br/1gL7BdoDId",
+   "rating": 5.0,
+   "sold": 144,
+   "category": "Geek"
   },
   {
    "id": "58269638144",
@@ -5519,9 +5519,9 @@
    "name": "Almofada Personalizada Harry Potter 30x40cm Decoração Nerd Magia Hogwarts Presente",
    "price": 29.89,
    "image": "https://cf.shopee.com.br/file/br-11134207-820me-msoh2ug7e0at67",
-   "link": "https://s.shopee.com.br/7KzO0Tv8Ul",
+   "link": "https://s.shopee.com.br/8poHip9ffE",
    "rating": 5.0,
-   "sold": 121,
+   "sold": 120,
    "category": "Geek"
   },
   {
@@ -5552,53 +5552,9 @@
    "name": "Casal Banguela e Fúria da Luz Geek Chaveiro Como Treinar Seu Dragão Trend",
    "price": 14.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mmqhudur3imf15",
-   "link": "https://s.shopee.com.br/6fjhDFOTbd",
+   "link": "https://s.shopee.com.br/BWJOstvLQ",
    "rating": 4.8,
-   "sold": 116,
-   "category": "Geek"
-  },
-  {
-   "id": "58220768563",
-   "store": "shopee",
-   "name": "Caneca Dragon Ball Z Vegeta Majin Buu Cell Freeza Super Saiyajin Personalizada Geek…",
-   "price": 29.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mugs9ypvctmo85",
-   "link": "https://s.shopee.com.br/A009BLh34v",
-   "rating": 4.8,
-   "sold": 115,
-   "category": "Geek"
-  },
-  {
-   "id": "58217536171",
-   "store": "shopee",
-   "name": "Kit 5 Heróis Decorativos Parede - Martelo Punho Mão Escudo Teia - Colecionável Geek Nerd…",
-   "price": 169.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-msoxmdflxjwnf4",
-   "link": "https://s.shopee.com.br/7VIoCmuV9m",
-   "rating": 5.0,
-   "sold": 113,
-   "category": "Geek"
-  },
-  {
-   "id": "51204758356",
-   "store": "shopee",
-   "name": "Portinha Decorativa Tom e Jerry Geek para Parede | Decoração Nerd Criativa Presente…",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjj47uusj1ty18",
-   "link": "https://s.shopee.com.br/7fcEP5tron",
-   "rating": 4.8,
-   "sold": 111,
-   "category": "Geek"
-  },
-  {
-   "id": "52671083972",
-   "store": "shopee",
-   "name": "Chaveiro Ordem Paranormal - A Vigilia Chibi Colecionável Geek Gamer RPG",
-   "price": 22.7,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mv250driswzk6b",
-   "link": "https://s.shopee.com.br/7AfxoAMZak",
-   "rating": 4.9,
-   "sold": 109,
+   "sold": 117,
    "category": "Geek"
   },
   {
@@ -5607,9 +5563,42 @@
    "name": "Camiseta unissex de algodão de alta qualidade｜Rick and Morty｜estampa frente e…",
    "price": 44.55,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mublih9rxate44",
-   "link": "https://s.shopee.com.br/5frA1MkkZ2",
+   "link": "https://s.shopee.com.br/8AYavWelRZ",
    "rating": 4.9,
-   "sold": 109,
+   "sold": 113,
+   "category": "Geek"
+  },
+  {
+   "id": "58217536171",
+   "store": "shopee",
+   "name": "Kit 5 Heróis Decorativos Parede - Martelo Punho Mão Escudo Teia - Colecionável Geek Nerd…",
+   "price": 169.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-msoxmdflxjwnf4",
+   "link": "https://s.shopee.com.br/9fNOiM6UyN",
+   "rating": 5.0,
+   "sold": 112,
+   "category": "Geek"
+  },
+  {
+   "id": "58220768563",
+   "store": "shopee",
+   "name": "Caneca Dragon Ball Z Vegeta Majin Buu Cell Freeza Super Saiyajin Personalizada Geek…",
+   "price": 29.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mugs9ypvctmo85",
+   "link": "https://s.shopee.com.br/20xxaE0x2I",
+   "rating": 4.8,
+   "sold": 111,
+   "category": "Geek"
+  },
+  {
+   "id": "58257725784",
+   "store": "shopee",
+   "name": "Kit Fã Alien Stage - 26 itens - Bottons, Broche, Chaveiro, Ímã, Mini fotos, Boton -…",
+   "price": 65.1,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mowp8ap0fz7p5a",
+   "link": "https://s.shopee.com.br/gSZzns1KT",
+   "rating": 5.0,
+   "sold": 108,
    "category": "Geek"
   },
   {
@@ -5635,6 +5624,17 @@
    "category": "Eletrodomésticos"
   },
   {
+   "id": "51204758356",
+   "store": "shopee",
+   "name": "Portinha Decorativa Tom e Jerry Geek para Parede | Decoração Nerd Criativa Presente…",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjj47uusj1ty18",
+   "link": "https://s.shopee.com.br/9pgouf5rdO",
+   "rating": 4.8,
+   "sold": 105,
+   "category": "Geek"
+  },
+  {
    "id": "20699443583",
    "store": "shopee",
    "name": "PC Gamer Completo Mancer, AMD RYZEN 5, 16GB DDR4, SSD 480GB, Fonte 400W 80 Plus",
@@ -5644,6 +5644,17 @@
    "rating": 4.8,
    "sold": 105,
    "category": "Tecnologia"
+  },
+  {
+   "id": "52671083972",
+   "store": "shopee",
+   "name": "Chaveiro Ordem Paranormal - A Vigilia Chibi Colecionável Geek Gamer RPG",
+   "price": 22.7,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mv250driswzk6b",
+   "link": "https://s.shopee.com.br/1CtCZuYgP",
+   "rating": 4.9,
+   "sold": 104,
+   "category": "Geek"
   },
   {
    "id": "22193539236",
@@ -5668,14 +5679,14 @@
    "category": "Geek"
   },
   {
-   "id": "58257725784",
+   "id": "19999589471",
    "store": "shopee",
-   "name": "Kit Fã Alien Stage - 26 itens - Bottons, Broche, Chaveiro, Ímã, Mini fotos, Boton -…",
-   "price": 65.1,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mowp8ap0fz7p5a",
-   "link": "https://s.shopee.com.br/3qPVq2ZGM2",
+   "name": "Caneca de Porcelana Capivara boca em baixo Criativo Divertida Geek Presente Café…",
+   "price": 29.9,
+   "image": "https://cf.shopee.com.br/file/br-11134201-820md-mvdw83t928e82c",
+   "link": "https://s.shopee.com.br/1LiGn03UOE",
    "rating": 5.0,
-   "sold": 102,
+   "sold": 101,
    "category": "Geek"
   },
   {
@@ -5684,8 +5695,19 @@
    "name": "Chaveiro Pokémon Articulado Eevee Eeveelution Action Figure Antiestresse Fidget Toy Geek…",
    "price": 19.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mt0ztlh2ha860c",
-   "link": "https://s.shopee.com.br/7pvebOK2Ew",
-   "rating": 5.0,
+   "link": "https://s.shopee.com.br/AUwVhsGaNV",
+   "rating": 4.9,
+   "sold": 101,
+   "category": "Geek"
+  },
+  {
+   "id": "23199557733",
+   "store": "shopee",
+   "name": "Camisa Camiseta Unissex Coraline Desenho Filme Geek 100% Algodão",
+   "price": 24.95,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8259q-mq804ssa1frj8a",
+   "link": "https://s.shopee.com.br/8AYXsnorA2",
+   "rating": 4.9,
    "sold": 100,
    "category": "Geek"
   },
@@ -5701,13 +5723,13 @@
    "category": "Tecnologia"
   },
   {
-   "id": "19999589471",
+   "id": "23694082644",
    "store": "shopee",
-   "name": "Caneca de Porcelana Capivara boca em baixo Criativo Divertida Geek Presente Café…",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/br-11134201-820md-mvdw83t928e82c",
-   "link": "https://s.shopee.com.br/80F4nfof8b",
-   "rating": 5.0,
+   "name": "Chaveiro Pokémon Pokébola – Geek Nerd Anime Pokeball",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820me-mw34greh2ccgdd",
+   "link": "https://s.shopee.com.br/115QOPqkeZ",
+   "rating": 4.9,
    "sold": 99,
    "category": "Geek"
   },
@@ -5734,34 +5756,23 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "58201100845",
-   "store": "shopee",
-   "name": "Camiseta Estampa Moda Geek T-shirt Desenho Monstros Algodao S.A. Universidade Blusa…",
-   "price": 34.93,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjdb36gv56p9a",
-   "link": "https://s.shopee.com.br/8VBOHPnaU4",
-   "rating": 4.9,
-   "sold": 99,
-   "category": "Geek"
-  },
-  {
-   "id": "23199557733",
-   "store": "shopee",
-   "name": "Camisa Camiseta Unissex Coraline Desenho Filme Geek 100% Algodão",
-   "price": 24.95,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8259q-mq804ssa1frj8a",
-   "link": "https://s.shopee.com.br/8AYXsnorA2",
-   "rating": 4.9,
-   "sold": 99,
-   "category": "Geek"
-  },
-  {
    "id": "22099316540",
    "store": "shopee",
    "name": "Caneca Bob Esponja Personalizada Com Nome Calça Quadrada Patrick 325ml",
    "price": 19.88,
    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk3wj9iab2ma66",
-   "link": "https://s.shopee.com.br/7Afxo8aiY3",
+   "link": "https://s.shopee.com.br/50bZ9jL92i",
+   "rating": 4.9,
+   "sold": 98,
+   "category": "Geek"
+  },
+  {
+   "id": "22297648064",
+   "store": "shopee",
+   "name": "Camiseta South Park Blusas Pretas e brancas Algodão Camisa Unissex T-Shirt",
+   "price": 39.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mt86bjmy524g2c",
+   "link": "https://s.shopee.com.br/2qX4ZjlStB",
    "rating": 4.9,
    "sold": 98,
    "category": "Geek"
@@ -5778,12 +5789,12 @@
    "category": "Celulares"
   },
   {
-   "id": "23694082644",
+   "id": "58201100845",
    "store": "shopee",
-   "name": "Chaveiro Pokémon Pokébola – Geek Nerd Anime Pokeball",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820me-mw34greh2ccgdd",
-   "link": "https://s.shopee.com.br/6q37PYNqGe",
+   "name": "Camiseta Estampa Moda Geek T-shirt Desenho Monstros Algodao S.A. Universidade Blusa…",
+   "price": 34.93,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjdb36gv56p9a",
+   "link": "https://s.shopee.com.br/8VBOHPnaU4",
    "rating": 4.9,
    "sold": 96,
    "category": "Geek"
@@ -5811,14 +5822,14 @@
    "category": "Games"
   },
   {
-   "id": "22297648064",
+   "id": "22593481099",
    "store": "shopee",
-   "name": "Camiseta South Park Blusas Pretas e brancas Algodão Camisa Unissex T-Shirt",
-   "price": 39.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mt86bjmy524g2c",
-   "link": "https://s.shopee.com.br/6VQH0uLenx",
+   "name": "Chaveiro Colecionável Spider-Man Geek",
+   "price": 13.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820md-mrchdgfkdgckaa",
+   "link": "https://s.shopee.com.br/8fUrWVNZ6I",
    "rating": 4.9,
-   "sold": 90,
+   "sold": 91,
    "category": "Geek"
   },
   {
@@ -5833,23 +5844,12 @@
    "category": "Games"
   },
   {
-   "id": "58268969495",
+   "id": "23699869075",
    "store": "shopee",
-   "name": "Chaveiros Gamers Vice Rockstar Geek | 30, 20, 10, 5, 1 | Para Chaves, Mochila e mais",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mtj03y2eqrk268",
-   "link": "https://s.shopee.com.br/3g65djZth1",
-   "rating": 4.9,
-   "sold": 90,
-   "category": "Geek"
-  },
-  {
-   "id": "58260310471",
-   "store": "shopee",
-   "name": "Chaveiros Zelda Escudo Hylian (Hylian Shield) | Coração (Heart Container) | Triforce…",
-   "price": 24.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mt354mx1qhhi7e",
-   "link": "https://s.shopee.com.br/70MXbrNCvj",
+   "name": "Caneca Bocão Rick and Morty",
+   "price": 29.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mu04usqg1gxt34",
+   "link": "https://s.shopee.com.br/3qPblYZ7og",
    "rating": 5.0,
    "sold": 89,
    "category": "Geek"
@@ -5882,20 +5882,20 @@
    "name": "Chaveiro Articulado Impressão 3D Premium - Giratina Lugia Charizard Vaporeon Mewtwo Mew…",
    "price": 19.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mt0zgeope3uvdf",
-   "link": "https://s.shopee.com.br/3VmfRQaX1w",
+   "link": "https://s.shopee.com.br/qm0C6rNzU",
    "rating": 5.0,
-   "sold": 86,
+   "sold": 85,
    "category": "Geek"
   },
   {
-   "id": "22593481099",
+   "id": "22294456875",
    "store": "shopee",
-   "name": "Chaveiro Colecionável Spider-Man Geek",
-   "price": 13.57,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820md-mrchdgfkdgckaa",
-   "link": "https://s.shopee.com.br/907esLl8st",
+   "name": "Caneca Branca Bob Esponja Como viver comigo",
+   "price": 38.7,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824i2-mf2vnem7uryk24",
+   "link": "https://s.shopee.com.br/2gDeNRU1mM",
    "rating": 4.9,
-   "sold": 86,
+   "sold": 84,
    "category": "Geek"
   },
   {
@@ -5910,12 +5910,23 @@
    "category": "Geek"
   },
   {
-   "id": "23699869075",
+   "id": "58260310471",
    "store": "shopee",
-   "name": "Caneca Bocão Rick and Morty",
-   "price": 29.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mu04usqg1gxt34",
-   "link": "https://s.shopee.com.br/1qeRSJi5Y8",
+   "name": "Chaveiros Zelda Escudo Hylian (Hylian Shield) | Coração (Heart Container) | Triforce…",
+   "price": 24.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mt354mx1qhhi7e",
+   "link": "https://s.shopee.com.br/W99nUsefW",
+   "rating": 5.0,
+   "sold": 83,
+   "category": "Geek"
+  },
+  {
+   "id": "58215646619",
+   "store": "shopee",
+   "name": "Camisa Camiseta Unissex Coraline Desenho Filme Geek 100% Algodão Confortável",
+   "price": 24.74,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825av-mriyw5okawp0db",
+   "link": "https://s.shopee.com.br/AKd2Smgbld",
    "rating": 5.0,
    "sold": 83,
    "category": "Geek"
@@ -5937,19 +5948,8 @@
    "name": "Caneca - Séries - Bob esponja Colorida",
    "price": 24.43,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsbm7hri0u2j75",
-   "link": "https://s.shopee.com.br/8fUlatV0VM",
+   "link": "https://s.shopee.com.br/5AuzM2KVhl",
    "rating": 4.9,
-   "sold": 82,
-   "category": "Geek"
-  },
-  {
-   "id": "23699325462",
-   "store": "shopee",
-   "name": "Camiseta Popular Vintage South Park Men's 1997 Comédia Central Assassina Kenny 90S Slim…",
-   "price": 19.99,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-82602-mk81zbom1xxje7",
-   "link": "https://s.shopee.com.br/6L6qobMI8u",
-   "rating": 4.7,
    "sold": 82,
    "category": "Geek"
   },
@@ -5965,14 +5965,25 @@
    "category": "Celulares"
   },
   {
-   "id": "22294456875",
+   "id": "58220151056",
    "store": "shopee",
-   "name": "Caneca Branca Bob Esponja Como viver comigo",
-   "price": 38.7,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824i2-mf2vnem7uryk24",
-   "link": "https://s.shopee.com.br/8AYUzyWuWL",
-   "rating": 4.9,
+   "name": "Camiseta Masculina Rick and Morty Portal Verde Preta Estampada Geek Nerd Streetwear P ao…",
+   "price": 28.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mu3xvvmek8w280",
+   "link": "https://s.shopee.com.br/80FAjDfOmW",
+   "rating": 5.0,
    "sold": 81,
+   "category": "Geek"
+  },
+  {
+   "id": "22798670832",
+   "store": "shopee",
+   "name": "Camiseta Premium 100% Algodão South Park Men´s Desenho Básico Vintage Envio Rápido em…",
+   "price": 27.55,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1u-mbdtme4qjbdv6c",
+   "link": "https://s.shopee.com.br/3qPblZherL",
+   "rating": 4.9,
+   "sold": 80,
    "category": "Geek"
   },
   {
@@ -5987,17 +5998,6 @@
    "category": "Geek"
   },
   {
-   "id": "58220151056",
-   "store": "shopee",
-   "name": "Camiseta Masculina Rick and Morty Portal Verde Preta Estampada Geek Nerd Streetwear P ao…",
-   "price": 28.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mu3xvvmek8w280",
-   "link": "https://s.shopee.com.br/6AnQcHiqY7",
-   "rating": 5.0,
-   "sold": 79,
-   "category": "Geek"
-  },
-  {
    "id": "25296438329",
    "store": "shopee",
    "name": "Usado Kingston Digital A400 SSD 120gb 240GB 480GB SATA 3 2.5 Polegada Unidade De Estado…",
@@ -6007,6 +6007,17 @@
    "rating": 4.9,
    "sold": 79,
    "category": "Tecnologia"
+  },
+  {
+   "id": "23699325462",
+   "store": "shopee",
+   "name": "Camiseta Popular Vintage South Park Men's 1997 Comédia Central Assassina Kenny 90S Slim…",
+   "price": 19.99,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-82602-mk81zbom1xxje7",
+   "link": "https://s.shopee.com.br/2gDeNQm6E8",
+   "rating": 4.7,
+   "sold": 79,
+   "category": "Geek"
   },
   {
    "id": "23594955080",
@@ -6031,17 +6042,6 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "58215646619",
-   "store": "shopee",
-   "name": "Camisa Camiseta Unissex Coraline Desenho Filme Geek 100% Algodão Confortável",
-   "price": 24.74,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825av-mriyw5okawp0db",
-   "link": "https://s.shopee.com.br/AKd2Smgbld",
-   "rating": 5.0,
-   "sold": 77,
-   "category": "Geek"
-  },
-  {
    "id": "23594795810",
    "store": "shopee",
    "name": "KIT 1 a 4 Quadros Decorativos Harry Potter Decoração Geek Exclusiva",
@@ -6058,19 +6058,8 @@
    "name": "Kit Chaveiros Marvel em MDF 5cm Geek Colecionável Acessório para Chaves e Mochila",
    "price": 14.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mspjvqozbldx1c",
-   "link": "https://s.shopee.com.br/1Crm8NYoi",
+   "link": "https://s.shopee.com.br/7pvkWyQjnF",
    "rating": 5.0,
-   "sold": 75,
-   "category": "Geek"
-  },
-  {
-   "id": "22798670832",
-   "store": "shopee",
-   "name": "Camiseta Premium 100% Algodão South Park Men´s Desenho Básico Vintage Envio Rápido em…",
-   "price": 27.55,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1u-mbdtme4qjbdv6c",
-   "link": "https://s.shopee.com.br/9V3saQAEiV",
-   "rating": 4.9,
    "sold": 75,
    "category": "Geek"
   },
@@ -6097,14 +6086,14 @@
    "category": "Geek"
   },
   {
-   "id": "58251608751",
+   "id": "29245801534",
    "store": "shopee",
-   "name": "Caneca Xicara Porcelana Bob Esponja Calça Quadrada Personalizada Com SEU NOME",
-   "price": 27.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhz8whdqo9hi42",
-   "link": "https://s.shopee.com.br/6q37PWbzDx",
-   "rating": 4.9,
-   "sold": 74,
+   "name": "KIT FÃ - Twisted-Wonderland - ANIME - OTAKU - NERD - GEEK - Bottons, Fotos, Ímã -…",
+   "price": 65.1,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mt5xcrw4hamc3d",
+   "link": "https://s.shopee.com.br/LpjbBtI0V",
+   "rating": 5.0,
+   "sold": 73,
    "category": "Geek"
   },
   {
@@ -6117,17 +6106,6 @@
    "rating": 4.8,
    "sold": 72,
    "category": "Tecnologia"
-  },
-  {
-   "id": "29245801534",
-   "store": "shopee",
-   "name": "KIT FÃ - Twisted-Wonderland - ANIME - OTAKU - NERD - GEEK - Bottons, Fotos, Ímã -…",
-   "price": 65.1,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mt5xcrw4hamc3d",
-   "link": "https://s.shopee.com.br/7VIoCmLIuq",
-   "rating": 5.0,
-   "sold": 71,
-   "category": "Geek"
   },
   {
    "id": "58202886399",
@@ -6174,17 +6152,6 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "58215861085",
-   "store": "shopee",
-   "name": "Chaveiro Fúria da Noite e Fúria da Luz 3D | Fofinho | Geek Colecionável",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134201-820lh-mto8wv2t96v7a6",
-   "link": "https://s.shopee.com.br/8Kry57ngEp",
-   "rating": 5.0,
-   "sold": 69,
-   "category": "Geek"
-  },
-  {
    "id": "58214334999",
    "store": "shopee",
    "name": "Luminária Abajur Street Lamp Harry Potter LED USB Decoração Geek Quarto Mesa Presente",
@@ -6201,7 +6168,7 @@
    "name": "Caneca Gengar Gastly Haunter Pokémon Fantasma Geek 325ml",
    "price": 44.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mpjh8wcvnmdd16",
-   "link": "https://s.shopee.com.br/AKczZxfmP1",
+   "link": "https://s.shopee.com.br/1gL7Bc2DiG",
    "rating": 5.0,
    "sold": 69,
    "category": "Geek"
@@ -6215,6 +6182,17 @@
    "link": "https://s.shopee.com.br/5qASFH7zXM",
    "rating": 4.9,
    "sold": 69,
+   "category": "Geek"
+  },
+  {
+   "id": "58251608751",
+   "store": "shopee",
+   "name": "Caneca Xicara Porcelana Bob Esponja Calça Quadrada Personalizada Com SEU NOME",
+   "price": 27.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhz8whdqo9hi42",
+   "link": "https://s.shopee.com.br/40j1xtOx4U",
+   "rating": 4.9,
+   "sold": 68,
    "category": "Geek"
   },
   {
@@ -6251,35 +6229,13 @@
    "category": "Tecnologia"
   },
   {
-   "id": "23596960328",
-   "store": "shopee",
-   "name": "Tag de Mala Emborrachado Porta identificação Geek Nerd Diversos Modelos",
-   "price": 17.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lm4zrqvnsj07a1",
-   "link": "https://s.shopee.com.br/5frA1PSHdb",
-   "rating": 5.0,
-   "sold": 65,
-   "category": "Geek"
-  },
-  {
    "id": "23499485793",
    "store": "shopee",
    "name": "Caneca Gengar Quengar Meme Pokemon Engraçada Geek Nerd Presente Criativo Caneca De…",
    "price": 32.49,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mokdhr99gd8g14",
-   "link": "https://s.shopee.com.br/70MaUefxdk",
+   "link": "https://s.shopee.com.br/AAJfJEVrT9",
    "rating": 5.0,
-   "sold": 65,
-   "category": "Geek"
-  },
-  {
-   "id": "58270235072",
-   "store": "shopee",
-   "name": "Chaveiro Garchomp Articulado Impressão 3D Premium - Dragão Fidget Toy Antiestresse…",
-   "price": 19.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mu5cbsgkj85fc1",
-   "link": "https://s.shopee.com.br/9AR54ekVXu",
-   "rating": 4.8,
    "sold": 65,
    "category": "Geek"
   },
@@ -6306,12 +6262,23 @@
    "category": "Tecnologia"
   },
   {
+   "id": "58215861085",
+   "store": "shopee",
+   "name": "Chaveiro Fúria da Noite e Fúria da Luz 3D | Fofinho | Geek Colecionável",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mwx7k1wtfr40c6",
+   "link": "https://s.shopee.com.br/80FAjHQ6SE",
+   "rating": 5.0,
+   "sold": 64,
+   "category": "Geek"
+  },
+  {
    "id": "22697354600",
    "store": "shopee",
    "name": "Quadro chaveiro Friends, decoração série, nerd, geek Porta chaves de parede",
    "price": 22.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0hke3z5gjfh74",
-   "link": "https://s.shopee.com.br/2LamYQEg58",
+   "link": "https://s.shopee.com.br/8AYavaPT7H",
    "rating": 4.9,
    "sold": 64,
    "category": "Geek"
@@ -6328,6 +6295,28 @@
    "category": "Geek"
   },
   {
+   "id": "12875365797",
+   "store": "shopee",
+   "name": "Caneca 3D Darth Vader Star Wars Oficial Disney Presente Criativo Geek",
+   "price": 92.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3fkk8m5var9ad",
+   "link": "https://s.shopee.com.br/80FAjFe6re",
+   "rating": 4.9,
+   "sold": 64,
+   "category": "Geek"
+  },
+  {
+   "id": "58270235072",
+   "store": "shopee",
+   "name": "Chaveiro Garchomp Articulado Impressão 3D Premium - Dragão Fidget Toy Antiestresse…",
+   "price": 19.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mu5cbsgkj85fc1",
+   "link": "https://s.shopee.com.br/9AR87QLf5N",
+   "rating": 4.8,
+   "sold": 64,
+   "category": "Geek"
+  },
+  {
    "id": "22597276119",
    "store": "shopee",
    "name": "Projetor HY300 Original Portátil Smart Android 11 4K Ultra HD HDMI Wifi Bluetooth Alto…",
@@ -6339,6 +6328,17 @@
    "category": "Tecnologia"
   },
   {
+   "id": "23596960328",
+   "store": "shopee",
+   "name": "Tag de Mala Emborrachado Porta identificação Geek Nerd Diversos Modelos",
+   "price": 17.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lm4zrqvnsj07a1",
+   "link": "https://s.shopee.com.br/9KkYJjL1kM",
+   "rating": 5.0,
+   "sold": 63,
+   "category": "Geek"
+  },
+  {
    "id": "22595036653",
    "store": "shopee",
    "name": "Copo Suporte para Lata Monster com Tampa + Chaveiro | Impressão 3D | Caneca…",
@@ -6346,28 +6346,6 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mpvg1ugkjqbn88",
    "link": "https://s.shopee.com.br/1qeD6J10ls",
    "rating": 4.9,
-   "sold": 63,
-   "category": "Geek"
-  },
-  {
-   "id": "12875365797",
-   "store": "shopee",
-   "name": "Caneca 3D Darth Vader Star Wars Oficial Disney Presente Criativo Geek",
-   "price": 92.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3fkk8m5var9ad",
-   "link": "https://s.shopee.com.br/1LiArQE2fR",
-   "rating": 4.9,
-   "sold": 63,
-   "category": "Geek"
-  },
-  {
-   "id": "58265636478",
-   "store": "shopee",
-   "name": "Chaveiro Pikachu Pokemon Presente Geek Mochila Chaves Coleção Gamer",
-   "price": 15.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mriws20y0pok33",
-   "link": "https://s.shopee.com.br/5VXjp6SuyW",
-   "rating": 4.7,
    "sold": 63,
    "category": "Geek"
   },
@@ -6394,6 +6372,28 @@
    "category": "Geek"
   },
   {
+   "id": "58265636478",
+   "store": "shopee",
+   "name": "Chaveiro Pikachu Pokemon Presente Geek Mochila Chaves Coleção Gamer",
+   "price": 15.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mriws20y0pok33",
+   "link": "https://s.shopee.com.br/AAJfJGHr3T",
+   "rating": 4.7,
+   "sold": 62,
+   "category": "Geek"
+  },
+  {
+   "id": "22397975549",
+   "store": "shopee",
+   "name": "Caneca Bob Esponja Personalizada Xícara 325ML Porcelana Super Branca Cerâmica Patrick",
+   "price": 28.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1g7od80js9d51",
+   "link": "https://s.shopee.com.br/3qPblaPaPd",
+   "rating": 4.9,
+   "sold": 60,
+   "category": "Geek"
+  },
+  {
    "id": "58252255229",
    "store": "shopee",
    "name": "Mixer de Mão Elétrico Novoon Alta Potência 250W/400W Leve, Ergonômico e Prático",
@@ -6403,17 +6403,6 @@
    "rating": 4.9,
    "sold": 58,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "58213292633",
-   "store": "shopee",
-   "name": "Caneca MaoMao | Diarios De Uma Apotecária | Anime Otaku Geek | 325ML | Porcelana ou…",
-   "price": 18.2,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mps2xkx34we867",
-   "link": "https://s.shopee.com.br/AUwPmGf942",
-   "rating": 4.9,
-   "sold": 58,
-   "category": "Geek"
   },
   {
    "id": "23999250285",
@@ -6427,12 +6416,12 @@
    "category": "Geek"
   },
   {
-   "id": "22397975549",
+   "id": "58213292633",
    "store": "shopee",
-   "name": "Caneca Bob Esponja Personalizada Xícara 325ML Porcelana Super Branca Cerâmica Patrick",
-   "price": 28.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1g7od80js9d51",
-   "link": "https://s.shopee.com.br/A009BLPvnk",
+   "name": "Caneca MaoMao | Diarios De Uma Apotecária | Anime Otaku Geek | 325ML | Porcelana ou…",
+   "price": 18.2,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mps2xkx34we867",
+   "link": "https://s.shopee.com.br/2BHNmX0JhL",
    "rating": 4.9,
    "sold": 56,
    "category": "Geek"
@@ -6449,14 +6438,14 @@
    "category": "Tecnologia"
   },
   {
-   "id": "18898296690",
+   "id": "55569186708",
    "store": "shopee",
-   "name": "Pink e Cérebro Bonecos Decorativos 3D Geek Grande 25cm | Personagens Clássicos TV |…",
-   "price": 54.9,
-   "image": "https://cf.shopee.com.br/file/br-11134201-820lc-mqxi27nzocg4cc",
-   "link": "https://s.shopee.com.br/7AfxoAvlpk",
-   "rating": 4.7,
-   "sold": 56,
+   "name": "Caneca de Cerâmica Personalizada Personagem Rick Sanchez — Rick and Morty Bocão",
+   "price": 24.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mu9lx6louoldfe",
+   "link": "https://s.shopee.com.br/1W1gzGi0YO",
+   "rating": 5.0,
+   "sold": 55,
    "category": "Geek"
   },
   {
@@ -6482,25 +6471,25 @@
    "category": "Tecnologia"
   },
   {
-   "id": "58264111374",
+   "id": "18898296690",
    "store": "shopee",
-   "name": "Chaveiro Terror Halloween Colecionável Mini Boneco Geek Chaveiro Para Mochila Chaves",
-   "price": 16.32,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mqklxappwveq98",
-   "link": "https://s.shopee.com.br/80F7gVowuj",
+   "name": "Pink e Cérebro Bonecos Decorativos 3D Geek Grande 25cm | Personagens Clássicos TV |…",
+   "price": 54.9,
+   "image": "https://cf.shopee.com.br/file/br-11134201-820lc-mqxi27nzocg4cc",
+   "link": "https://s.shopee.com.br/8fUrWWAJ0D",
    "rating": 4.7,
    "sold": 55,
    "category": "Geek"
   },
   {
-   "id": "58253662795",
+   "id": "58257877236",
    "store": "shopee",
-   "name": "Caneca Harry Potter Personalizada Temática Magia Hogwarts Cerâmica 325ml - Presente…",
-   "price": 37.01,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjps8idung8y76",
-   "link": "https://s.shopee.com.br/7pvhUBcmwr",
-   "rating": 4.9,
-   "sold": 53,
+   "name": "Caneca Homem-Aranha | Xícara 325ML Spider Man Porcelana Branca | Presente geek nerd…",
+   "price": 27.93,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mmfzwfdkxybo36",
+   "link": "https://s.shopee.com.br/9fNOiJXlU4",
+   "rating": 5.0,
+   "sold": 54,
    "category": "Geek"
   },
   {
@@ -6509,9 +6498,31 @@
    "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 120ml",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m9-ml6m65w4lc0497",
-   "link": "https://s.shopee.com.br/8fUlatm7mn",
+   "link": "https://s.shopee.com.br/30qUm3Sl6O",
+   "rating": 4.7,
+   "sold": 54,
+   "category": "Geek"
+  },
+  {
+   "id": "58264111374",
+   "store": "shopee",
+   "name": "Chaveiro Terror Halloween Colecionável Mini Boneco Geek Chaveiro Para Mochila Chaves",
+   "price": 16.32,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mqklxappwveq98",
+   "link": "https://s.shopee.com.br/8Ks17tOpmG",
    "rating": 4.7,
    "sold": 53,
+   "category": "Geek"
+  },
+  {
+   "id": "17040515749",
+   "store": "shopee",
+   "name": "Chaveiros de Borracha Anime Demon Slayer Personagens, Geek, Nerd, ANIMES MUITOS MODELOS",
+   "price": 11.99,
+   "image": "https://cf.shopee.com.br/file/522ef600a73f4d470977fd99027adbc5",
+   "link": "https://s.shopee.com.br/A00F6xIUOQ",
+   "rating": 5.0,
+   "sold": 52,
    "category": "Geek"
   },
   {
@@ -6521,6 +6532,28 @@
    "price": 42.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtpm5mcpe0ozca",
    "link": "https://s.shopee.com.br/A001CtffZB",
+   "rating": 4.9,
+   "sold": 52,
+   "category": "Geek"
+  },
+  {
+   "id": "22898886092",
+   "store": "shopee",
+   "name": "Canecas Geek Divertidas|Criativa Presente Café Chá|Colecionáveis|Bob Esponja, Patrick,…",
+   "price": 92.91,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81zu4-mko8z6n2jitdd6",
+   "link": "https://s.shopee.com.br/4qI8xQLmNj",
+   "rating": 4.9,
+   "sold": 52,
+   "category": "Geek"
+  },
+  {
+   "id": "58253662795",
+   "store": "shopee",
+   "name": "Caneca Harry Potter Personalizada Temática Magia Hogwarts Cerâmica 325ml - Presente…",
+   "price": 37.01,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjps8idung8y76",
+   "link": "https://s.shopee.com.br/AKd5VXVE88",
    "rating": 4.9,
    "sold": 52,
    "category": "Geek"
@@ -6537,46 +6570,24 @@
    "category": "Geek"
   },
   {
-   "id": "58257877236",
-   "store": "shopee",
-   "name": "Caneca Homem-Aranha | Xícara 325ML Spider Man Porcelana Branca | Presente geek nerd…",
-   "price": 27.93,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mmfzwfdkxybo36",
-   "link": "https://s.shopee.com.br/70MZCkwqOM",
-   "rating": 5.0,
-   "sold": 51,
-   "category": "Geek"
-  },
-  {
-   "id": "17040515749",
-   "store": "shopee",
-   "name": "Chaveiros de Borracha Anime Demon Slayer Personagens, Geek, Nerd, ANIMES MUITOS MODELOS",
-   "price": 11.99,
-   "image": "https://cf.shopee.com.br/file/522ef600a73f4d470977fd99027adbc5",
-   "link": "https://s.shopee.com.br/7fcEP5KfZv",
-   "rating": 5.0,
-   "sold": 51,
-   "category": "Geek"
-  },
-  {
    "id": "16063623301",
    "store": "shopee",
    "name": "Caneca Harry Potter 3D Chapéu Seletor Produto Oficial Presente Criativo Geek Decoração",
    "price": 99.99,
    "image": "https://cf.shopee.com.br/file/80edf8305ff034bd5483a4ac7e01ff2f",
-   "link": "https://s.shopee.com.br/7fcHHsdQHo",
+   "link": "https://s.shopee.com.br/8AYavYdTWh",
    "rating": 5.0,
    "sold": 51,
    "category": "Geek"
   },
   {
-   "id": "22898886092",
+   "id": "58267037044",
    "store": "shopee",
-   "name": "Canecas Geek Divertidas|Criativa Presente Café Chá|Colecionáveis|Bob Esponja, Patrick,…",
-   "price": 92.91,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81zu4-mko8z6n2jitdd6",
-   "link": "https://s.shopee.com.br/8KrvCHnOSh",
-   "rating": 4.9,
+   "name": "Minifiguras Star Wars Bonecos Colecionáveis Darth Vader Yoda Luke Skywalker Presente…",
+   "price": 15.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lh-ms48j6v5gp39b1",
+   "link": "https://s.shopee.com.br/9AR87R8OzK",
+   "rating": 5.0,
    "sold": 51,
    "category": "Geek"
   },
@@ -6592,14 +6603,14 @@
    "category": "Geek"
   },
   {
-   "id": "22294378982",
+   "id": "22994323295",
    "store": "shopee",
-   "name": "Caneca Edward Cullen Crepúsculo Meme Personalizada Premium Crepúsculo Caneca Divertida…",
-   "price": 27.9,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824hp-me0f2nmztfr708",
-   "link": "https://s.shopee.com.br/8poBnClURo",
-   "rating": 5.0,
-   "sold": 50,
+   "name": "CAMISETA GEEK Style T-shirt Dragon Ball Z Goku Desenho Personagem Camisa Premium TREND…",
+   "price": 26.45,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1m-m56bkk2uhpamd4",
+   "link": "https://s.shopee.com.br/8Kry56oDp3",
+   "rating": 4.9,
+   "sold": 51,
    "category": "Geek"
   },
   {
@@ -6614,23 +6625,12 @@
    "category": "Geek"
   },
   {
-   "id": "58267037044",
+   "id": "58268969495",
    "store": "shopee",
-   "name": "Minifiguras Star Wars Bonecos Colecionáveis Darth Vader Yoda Luke Skywalker Presente…",
-   "price": 15.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lh-ms48j6v5gp39b1",
-   "link": "https://s.shopee.com.br/70MXbrwPAj",
-   "rating": 5.0,
-   "sold": 50,
-   "category": "Geek"
-  },
-  {
-   "id": "22994323295",
-   "store": "shopee",
-   "name": "CAMISETA GEEK Style T-shirt Dragon Ball Z Goku Desenho Personagem Camisa Premium TREND…",
-   "price": 26.45,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1m-m56bkk2uhpamd4",
-   "link": "https://s.shopee.com.br/8Kry56oDp3",
+   "name": "Chaveiros Gamers Vice Rockstar Geek | 30, 20, 10, 5, 1 | Para Chaves, Mochila e mais",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mtj03y2eqrk268",
+   "link": "https://s.shopee.com.br/1BOqaiq7Ja",
    "rating": 4.9,
    "sold": 50,
    "category": "Geek"
@@ -6658,25 +6658,25 @@
    "category": "Geek"
   },
   {
-   "id": "58211293105",
-   "store": "shopee",
-   "name": "Caneca Dragon Ball Goku e Vegeta Anime 325ml Cerâmica Personalizada Presente Geek Otaku…",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mommdnzneo058a",
-   "link": "https://s.shopee.com.br/9AR2BokDlu",
-   "rating": 4.9,
-   "sold": 48,
-   "category": "Geek"
-  },
-  {
    "id": "20361041889",
    "store": "shopee",
    "name": "Chaveiros Emborrachados Geek Nerd Colecionável Fãs de Naruto em Alto Relevo",
    "price": 13.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-22110-tqtkbzwoonjv59",
-   "link": "https://s.shopee.com.br/6AnQcKQNci",
+   "link": "https://s.shopee.com.br/9V3yW2KOPP",
    "rating": 4.9,
    "sold": 48,
+   "category": "Geek"
+  },
+  {
+   "id": "58211293105",
+   "store": "shopee",
+   "name": "Caneca Dragon Ball Goku e Vegeta Anime 325ml Cerâmica Personalizada Presente Geek Otaku…",
+   "price": 29.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mommdnzneo058a",
+   "link": "https://s.shopee.com.br/8poHimawAl",
+   "rating": 4.9,
+   "sold": 47,
    "category": "Geek"
   },
   {
@@ -6691,14 +6691,14 @@
    "category": "Geek"
   },
   {
-   "id": "22393975228",
+   "id": "22294378982",
    "store": "shopee",
-   "name": "Caneca Desenho - Rick And Morty #16",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j6bqh5gbi12b",
-   "link": "https://s.shopee.com.br/115KSmlGEv",
-   "rating": 4.8,
-   "sold": 47,
+   "name": "Caneca Edward Cullen Crepúsculo Meme Personalizada Premium Crepúsculo Caneca Divertida…",
+   "price": 27.9,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824hp-me0f2nmztfr708",
+   "link": "https://s.shopee.com.br/9AR87OZfUn",
+   "rating": 5.0,
+   "sold": 46,
    "category": "Geek"
   },
   {
@@ -6718,18 +6718,7 @@
    "name": "Chaveiros Emborrachados Geek Nerd Fãs do Desenho South Park Kyle Kenny Cartman Stan",
    "price": 13.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lij17rpntmeo06",
-   "link": "https://s.shopee.com.br/5LEJcnTYJV",
-   "rating": 4.9,
-   "sold": 45,
-   "category": "Geek"
-  },
-  {
-   "id": "58216804461",
-   "store": "shopee",
-   "name": "Camiseta Do Rick Camisa Masculina Streetwear Rick And Morty 100% Algodão Envio Imediato",
-   "price": 30.32,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825b8-ms9yc91vk4qw24",
-   "link": "https://s.shopee.com.br/60U0PyjTt4",
+   "link": "https://s.shopee.com.br/9fNOiLJl4O",
    "rating": 4.9,
    "sold": 44,
    "category": "Geek"
@@ -6742,6 +6731,28 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mvz42gpb2801f9",
    "link": "https://s.shopee.com.br/1W1cediioc",
    "rating": 4.9,
+   "sold": 44,
+   "category": "Geek"
+  },
+  {
+   "id": "58215755391",
+   "store": "shopee",
+   "name": "Camiseta Premium Homem Anime Heróis Desenho Geek Aranha Otaku Estampada Masculina…",
+   "price": 26.9,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-82587-mrkn82tinuh06c",
+   "link": "https://s.shopee.com.br/80F7gUpUV1",
+   "rating": 4.9,
+   "sold": 44,
+   "category": "Geek"
+  },
+  {
+   "id": "22393975228",
+   "store": "shopee",
+   "name": "Caneca Desenho - Rick And Morty #16",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j6bqh5gbi12b",
+   "link": "https://s.shopee.com.br/4LLsMTXDnj",
+   "rating": 4.8,
    "sold": 44,
    "category": "Geek"
   },
@@ -6779,13 +6790,13 @@
    "category": "Geek"
   },
   {
-   "id": "19599868924",
+   "id": "23819231119",
    "store": "shopee",
-   "name": "Caneca Porcelana Homem-Aranha e Spider Gwen - Marvel Geek Namorados Kit",
-   "price": 36.01,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb4fwsp296pb5",
-   "link": "https://s.shopee.com.br/1W1b3jDPKS",
-   "rating": 4.9,
+   "name": "Chaveiros Emborrachados Geek Nerd Pokémon ALTA Qualidade Colecionável Borracha",
+   "price": 13.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-23010-wz95z89mxgmv9f",
+   "link": "https://s.shopee.com.br/8poHioMvlL",
+   "rating": 5.0,
    "sold": 42,
    "category": "Geek"
   },
@@ -6812,28 +6823,6 @@
    "category": "Geek"
   },
   {
-   "id": "23819231119",
-   "store": "shopee",
-   "name": "Chaveiros Emborrachados Geek Nerd Pokémon ALTA Qualidade Colecionável Borracha",
-   "price": 13.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-23010-wz95z89mxgmv9f",
-   "link": "https://s.shopee.com.br/8AYXsooJZk",
-   "rating": 5.0,
-   "sold": 41,
-   "category": "Geek"
-  },
-  {
-   "id": "55569186708",
-   "store": "shopee",
-   "name": "Caneca de Cerâmica Personalizada Personagem Rick Sanchez — Rick and Morty Bocão",
-   "price": 24.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mu9lx6louoldfe",
-   "link": "https://s.shopee.com.br/2qWye9eHWU",
-   "rating": 5.0,
-   "sold": 41,
-   "category": "Geek"
-  },
-  {
    "id": "41631851919",
    "store": "shopee",
    "name": "Luminária Harry Com Nome Personalizado Decoração Geek Hermione Rony Presente Fã Série…",
@@ -6841,6 +6830,28 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-820md-mpnrpy8j6eww94",
    "link": "https://s.shopee.com.br/20xuXUTSTt",
    "rating": 5.0,
+   "sold": 41,
+   "category": "Geek"
+  },
+  {
+   "id": "19599868924",
+   "store": "shopee",
+   "name": "Caneca Porcelana Homem-Aranha e Spider Gwen - Marvel Geek Namorados Kit",
+   "price": 36.01,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb4fwsp296pb5",
+   "link": "https://s.shopee.com.br/8VBRKAcCqj",
+   "rating": 4.9,
+   "sold": 41,
+   "category": "Geek"
+  },
+  {
+   "id": "58216804461",
+   "store": "shopee",
+   "name": "Camiseta Do Rick Camisa Masculina Streetwear Rick And Morty 100% Algodão Envio Imediato",
+   "price": 30.32,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825b8-ms9yc91vk4qw24",
+   "link": "https://s.shopee.com.br/AUwVhoVshz",
+   "rating": 4.9,
    "sold": 41,
    "category": "Geek"
   },
@@ -6878,14 +6889,25 @@
    "category": "Geek"
   },
   {
-   "id": "58218847917",
+   "id": "21275251875",
    "store": "shopee",
-   "name": "Camiseta Jerry Estampa Desenho Animado Retrô do Personagem Clássico, T-Shirt Unissex…",
-   "price": 34.98,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwahzyw45sle1f",
-   "link": "https://s.shopee.com.br/907esKlgTF",
-   "rating": 5.0,
-   "sold": 39,
+   "name": "Mini Chaveiro Jokenpô Fidget Toy Anti Estresse Geek 3,5cm. Chaveiro Anti estresse.",
+   "price": 22.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mor622gclwjq4c",
+   "link": "https://s.shopee.com.br/9pgoueJ7jR",
+   "rating": 4.8,
+   "sold": 40,
+   "category": "Geek"
+  },
+  {
+   "id": "23998729319",
+   "store": "shopee",
+   "name": "Kit com 2 canecas de porcelana Star Wars caneca nerd criativa presente geek",
+   "price": 32.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m4-ml6m6xtot6vb47",
+   "link": "https://s.shopee.com.br/5frFx0Lj5z",
+   "rating": 4.7,
+   "sold": 40,
    "category": "Geek"
   },
   {
@@ -6900,14 +6922,14 @@
    "category": "Geek"
   },
   {
-   "id": "21275251875",
+   "id": "58218847917",
    "store": "shopee",
-   "name": "Mini Chaveiro Jokenpô Fidget Toy Anti Estresse Geek 3,5cm. Chaveiro Anti estresse.",
-   "price": 22.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mor622gclwjq4c",
-   "link": "https://s.shopee.com.br/5qAaDiReIc",
-   "rating": 4.8,
-   "sold": 39,
+   "name": "Camiseta Jerry Estampa Desenho Animado Retrô do Personagem Clássico, T-Shirt Unissex…",
+   "price": 34.98,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwahzyw45sle1f",
+   "link": "https://s.shopee.com.br/907esKlgTF",
+   "rating": 5.0,
+   "sold": 38,
    "category": "Geek"
   },
   {
@@ -6922,28 +6944,6 @@
    "category": "Geek"
   },
   {
-   "id": "58215755391",
-   "store": "shopee",
-   "name": "Camiseta Premium Homem Anime Heróis Desenho Geek Aranha Otaku Estampada Masculina…",
-   "price": 26.9,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-82587-mrkn82tinuh06c",
-   "link": "https://s.shopee.com.br/80F7gUpUV1",
-   "rating": 4.9,
-   "sold": 38,
-   "category": "Geek"
-  },
-  {
-   "id": "23998729319",
-   "store": "shopee",
-   "name": "Kit com 2 canecas de porcelana Star Wars caneca nerd criativa presente geek",
-   "price": 32.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m4-ml6m6xtot6vb47",
-   "link": "https://s.shopee.com.br/LpiAkiMCD",
-   "rating": 4.6,
-   "sold": 38,
-   "category": "Geek"
-  },
-  {
    "id": "22198965859",
    "store": "shopee",
    "name": "Quadro Decorativo Pokémon Van Ghost Arte Geek Quarto Sala Decoração Parede 1 Peça",
@@ -6952,6 +6952,17 @@
    "link": "https://s.shopee.com.br/8poEg2Pqb8",
    "rating": 4.7,
    "sold": 37,
+   "category": "Geek"
+  },
+  {
+   "id": "58204817040",
+   "store": "shopee",
+   "name": "Chaveiro FNAF Premium – Escolha seu Animatrônico: Freddy, Bonnie, Chica ou Foxy –…",
+   "price": 16.8,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mtzxiluh613526",
+   "link": "https://s.shopee.com.br/907hv7MIQK",
+   "rating": 4.9,
+   "sold": 36,
    "category": "Geek"
   },
   {
@@ -6977,12 +6988,23 @@
    "category": "Geek"
   },
   {
+   "id": "58216382153",
+   "store": "shopee",
+   "name": "Caneca Diários de Uma Apotecária | Anime Otaku Geek Icons Chibi Fofos | 325ML |…",
+   "price": 18.2,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-ms08fdy642kk52",
+   "link": "https://s.shopee.com.br/AUwVhqUanB",
+   "rating": 5.0,
+   "sold": 35,
+   "category": "Geek"
+  },
+  {
    "id": "58267590144",
    "store": "shopee",
    "name": "Boneco Geek Decoração Nerd Bat Ornamento Herói Morcego Personagem Criativo Enfeite…",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mv646zwemi9s7d",
-   "link": "https://s.shopee.com.br/7fcFzyuJ2Q",
+   "link": "https://s.shopee.com.br/80FAjICqM9",
    "rating": 4.9,
    "sold": 35,
    "category": "Geek"
@@ -7010,17 +7032,6 @@
    "category": "Geek"
   },
   {
-   "id": "58204817040",
-   "store": "shopee",
-   "name": "Chaveiro FNAF Premium – Escolha seu Animatrônico: Freddy, Bonnie, Chica ou Foxy –…",
-   "price": 16.8,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mtzxiluh613526",
-   "link": "https://s.shopee.com.br/60U0Q1R0xh",
-   "rating": 4.9,
-   "sold": 34,
-   "category": "Geek"
-  },
-  {
    "id": "22799679761",
    "store": "shopee",
    "name": "Chaveiro Dragon Ball Goku Bastão Emborrachado Original Geek Anime",
@@ -7032,14 +7043,36 @@
    "category": "Geek"
   },
   {
-   "id": "58216382153",
+   "id": "22299683200",
    "store": "shopee",
-   "name": "Caneca Diários de Uma Apotecária | Anime Otaku Geek Icons Chibi Fofos | 325ML |…",
-   "price": 18.2,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-ms08fdy642kk52",
-   "link": "https://s.shopee.com.br/7KzQtGegxm",
-   "rating": 5.0,
+   "name": "Chaveiro Pistol* com Coldre Removível Miniatura Tático Porta Chaves Engate Cinto Gamer…",
+   "price": 17.8,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mup1okiff66b6d",
+   "link": "https://s.shopee.com.br/7fcKKfRN8C",
+   "rating": 4.8,
    "sold": 33,
+   "category": "Geek"
+  },
+  {
+   "id": "58207690649",
+   "store": "shopee",
+   "name": "Totoro Action Figure Boneco 3D | Geek Ghibli Nerd Decoração Festa Amigurumi Presente…",
+   "price": 32.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mr99n8j4icjp56",
+   "link": "https://s.shopee.com.br/70MdXSGeO7",
+   "rating": 4.9,
+   "sold": 32,
+   "category": "Geek"
+  },
+  {
+   "id": "21098100242",
+   "store": "shopee",
+   "name": "Cartela 6 Buttons Pokémon Fofo Broche Pins Bóton Anime Geek Nerd Presente Mochila Bolsa",
+   "price": 17.6,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m855b99nu6lt99",
+   "link": "https://s.shopee.com.br/6VQMwXIYP4",
+   "rating": 4.9,
+   "sold": 32,
    "category": "Geek"
   },
   {
@@ -7048,20 +7081,20 @@
    "name": "👉 Kit Porta Copos Geek Heróis 6 Unidades – Decoração Gamer Nerd | Presente Criativo",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mmrviol20feoce",
-   "link": "https://s.shopee.com.br/7AfzP3wD3P",
+   "link": "https://s.shopee.com.br/7pvkWzDThC",
    "rating": 4.9,
-   "sold": 33,
+   "sold": 31,
    "category": "Geek"
   },
   {
-   "id": "22299683200",
+   "id": "58217540111",
    "store": "shopee",
-   "name": "Chaveiro Pistol* com Coldre Removível Miniatura Tático Porta Chaves Engate Cinto Gamer…",
-   "price": 17.8,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mup1okiff66b6d",
-   "link": "https://s.shopee.com.br/2VuCkjE2kB",
+   "name": "Camiseta Unissex 'Rick And Morty' Licença Merchandise Desenho Animado Street Wear Casual…",
+   "price": 29.97,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-msown3vq2mfb1f",
+   "link": "https://s.shopee.com.br/8fUrWRcrQi",
    "rating": 4.8,
-   "sold": 32,
+   "sold": 31,
    "category": "Geek"
   },
   {
@@ -7076,23 +7109,12 @@
    "category": "Geek"
   },
   {
-   "id": "58217540111",
+   "id": "21998129981",
    "store": "shopee",
-   "name": "Camiseta Unissex 'Rick And Morty' Licença Merchandise Desenho Animado Street Wear Casual…",
-   "price": 29.97,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-msown3vq2mfb1f",
-   "link": "https://s.shopee.com.br/5VXjp3lNu3",
-   "rating": 5.0,
-   "sold": 30,
-   "category": "Geek"
-  },
-  {
-   "id": "47611216921",
-   "store": "shopee",
-   "name": "Chaveiro ET Alien Articulado 3D Boneco Alienígena - Enfeite p/ Chaves Mochila Bolsa…",
-   "price": 12.89,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l8-musfomd55tz72d",
-   "link": "https://s.shopee.com.br/LpiAkMI8o",
+   "name": "Caneca Rick Personagem Rick And Morty Com Boca Em Baixo Personalizada",
+   "price": 24.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihashe8ckqq42",
+   "link": "https://s.shopee.com.br/3VmlMwaOUa",
    "rating": 5.0,
    "sold": 30,
    "category": "Geek"
@@ -7109,34 +7131,23 @@
    "category": "Geek"
   },
   {
-   "id": "58207690649",
+   "id": "58208317724",
    "store": "shopee",
-   "name": "Totoro Action Figure Boneco 3D | Geek Ghibli Nerd Decoração Festa Amigurumi Presente…",
-   "price": 32.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mr99n8j4icjp56",
-   "link": "https://s.shopee.com.br/1gL5lCdHUL",
+   "name": "Yoshi Action Figure Mario Boneco 3D | Geek Nerd Decoração Festa Amigurumi Presente…",
+   "price": 36.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2e5fqo1iis7d",
+   "link": "https://s.shopee.com.br/8AYavbCD1A",
    "rating": 4.9,
    "sold": 30,
    "category": "Geek"
   },
   {
-   "id": "58259592825",
+   "id": "58259731285",
    "store": "shopee",
-   "name": "Lotso Action Figure Boneco 3D | Ursinho Toy Story Geek Nerd Decoração Amigurumi Presente…",
-   "price": 42.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mpd6vmy04d8hcd",
-   "link": "https://s.shopee.com.br/60U20v0eQC",
-   "rating": 4.9,
-   "sold": 30,
-   "category": "Geek"
-  },
-  {
-   "id": "57754445557",
-   "store": "shopee",
-   "name": "Camiseta infantil Homem aranha MENINO MENINA desenho Geek",
-   "price": 22.95,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjbsj732djwj57",
-   "link": "https://s.shopee.com.br/9AR54dl38G",
+   "name": "Caneca Mágica Goku Dragon Ball Z - Personalizada - Presente Criativo - Geek 325ml",
+   "price": 49.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mnkozqrvi1oi7a",
+   "link": "https://s.shopee.com.br/9pgoucX897",
    "rating": 4.9,
    "sold": 30,
    "category": "Geek"
@@ -7153,12 +7164,23 @@
    "category": "Geek"
   },
   {
-   "id": "58259731285",
+   "id": "47611216921",
    "store": "shopee",
-   "name": "Caneca Mágica Goku Dragon Ball Z - Personalizada - Presente Criativo - Geek 325ml",
-   "price": 49.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mnkozqrvi1oi7a",
-   "link": "https://s.shopee.com.br/7Ag0gxfKIn",
+   "name": "Chaveiro ET Alien Articulado 3D Boneco Alienígena - Enfeite p/ Chaves Mochila Bolsa…",
+   "price": 12.89,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l8-musfomd55tz72d",
+   "link": "https://s.shopee.com.br/7VIu8MS0TD",
+   "rating": 5.0,
+   "sold": 29,
+   "category": "Geek"
+  },
+  {
+   "id": "58259592825",
+   "store": "shopee",
+   "name": "Lotso Action Figure Boneco 3D | Ursinho Toy Story Geek Nerd Decoração Amigurumi Presente…",
+   "price": 42.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mpd6vmy04d8hcd",
+   "link": "https://s.shopee.com.br/7fcKKgE72B",
    "rating": 4.9,
    "sold": 29,
    "category": "Geek"
@@ -7186,39 +7208,6 @@
    "category": "Geek"
   },
   {
-   "id": "21998129981",
-   "store": "shopee",
-   "name": "Caneca Rick Personagem Rick And Morty Com Boca Em Baixo Personalizada",
-   "price": 24.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihashe8ckqq42",
-   "link": "https://s.shopee.com.br/qluGTltZu",
-   "rating": 5.0,
-   "sold": 28,
-   "category": "Geek"
-  },
-  {
-   "id": "58208317724",
-   "store": "shopee",
-   "name": "Yoshi Action Figure Mario Boneco 3D | Geek Nerd Decoração Festa Amigurumi Presente…",
-   "price": 36.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2e5fqo1iis7d",
-   "link": "https://s.shopee.com.br/7VIpnfuwNN",
-   "rating": 4.9,
-   "sold": 28,
-   "category": "Geek"
-  },
-  {
-   "id": "22199520722",
-   "store": "shopee",
-   "name": "Camiseta Feminina Casual Blusa Estampa Desenho Animado Coraline Filme de Terror T-shirt…",
-   "price": 29.95,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-823ok-molci7q3rgnj57",
-   "link": "https://s.shopee.com.br/8poEg1mJoE",
-   "rating": 4.9,
-   "sold": 28,
-   "category": "Geek"
-  },
-  {
    "id": "22795183305",
    "store": "shopee",
    "name": "Camisa Camiseta Unissex Coraline Desenho Especial Filme Geek 100% Algodão",
@@ -7226,17 +7215,17 @@
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b9-msej7tpskt1h44",
    "link": "https://s.shopee.com.br/AAJcGThF6c",
    "rating": 4.9,
-   "sold": 28,
+   "sold": 29,
    "category": "Geek"
   },
   {
-   "id": "22498875821",
+   "id": "57754445557",
    "store": "shopee",
-   "name": "Camiseta Premium South Park Banda de Rock Friends Amigos Kyle Desenho Animado Camisa…",
-   "price": 27.55,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824j0-me5s6203dddx2c",
-   "link": "https://s.shopee.com.br/60U0PzNYos",
-   "rating": 4.8,
+   "name": "Camiseta infantil Homem aranha MENINO MENINA desenho Geek",
+   "price": 22.95,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjbsj732djwj57",
+   "link": "https://s.shopee.com.br/9AR54dl38G",
+   "rating": 4.9,
    "sold": 28,
    "category": "Geek"
   },
@@ -7257,8 +7246,30 @@
    "name": "Caneca Rick And Morty Star Wars Com Nome Caixa Personalizada",
    "price": 29.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-maotnecyoccv2f",
-   "link": "https://s.shopee.com.br/gSU4AmWut",
+   "link": "https://s.shopee.com.br/3LTLAdb1pZ",
    "rating": 5.0,
+   "sold": 27,
+   "category": "Geek"
+  },
+  {
+   "id": "23697289918",
+   "store": "shopee",
+   "name": "Chaveiro Borrachado de Série Rick Geek Nerd",
+   "price": 11.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqjfabemxr8f33",
+   "link": "https://s.shopee.com.br/7KzTw3SdoA",
+   "rating": 5.0,
+   "sold": 27,
+   "category": "Geek"
+  },
+  {
+   "id": "22199520722",
+   "store": "shopee",
+   "name": "Camiseta Feminina Casual Blusa Estampa Desenho Animado Coraline Filme de Terror T-shirt…",
+   "price": 29.95,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-823ok-molci7q3rgnj57",
+   "link": "https://s.shopee.com.br/8poEg1mJoE",
+   "rating": 4.9,
    "sold": 27,
    "category": "Geek"
   },
@@ -7279,8 +7290,30 @@
    "name": "Chaveiro Micropipeta de Laboratório – Mini Pipeta Científica para Mochila, Chaves ou…",
    "price": 15.92,
    "image": "https://cf.shopee.com.br/file/br-11134207-820li-mlzq4r4yisqv38",
-   "link": "https://s.shopee.com.br/6fjio8y74G",
+   "link": "https://s.shopee.com.br/8Ks17uBZgF",
    "rating": 5.0,
+   "sold": 26,
+   "category": "Geek"
+  },
+  {
+   "id": "13397226538",
+   "store": "shopee",
+   "name": "Caneca personalizada os simpsons presente xícara cerâmica premium 325ml",
+   "price": 26.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mptmhuuf34e9ea",
+   "link": "https://s.shopee.com.br/8Ks17oirfZ",
+   "rating": 5.0,
+   "sold": 26,
+   "category": "Geek"
+  },
+  {
+   "id": "23593891980",
+   "store": "shopee",
+   "name": "Camiseta Camisa Algodao South Park Personagens Desenho Animado Serie Unissex",
+   "price": 89.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8do4g7obv2pcf",
+   "link": "https://s.shopee.com.br/3B9uyLkCDH",
+   "rating": 4.9,
    "sold": 26,
    "category": "Geek"
   },
@@ -7301,42 +7334,20 @@
    "name": "Caneca Xícara Bob Esponja Desenho Personalizada Com Seu Nome",
    "price": 31.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-ms1cpbfoy8lic6",
-   "link": "https://s.shopee.com.br/AKczZxOf7q",
+   "link": "https://s.shopee.com.br/3LTLAfRUQY",
    "rating": 4.9,
    "sold": 26,
    "category": "Geek"
   },
   {
-   "id": "23697289918",
+   "id": "22498875821",
    "store": "shopee",
-   "name": "Chaveiro Borrachado de Série Rick Geek Nerd",
-   "price": 11.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqjfabemxr8f33",
-   "link": "https://s.shopee.com.br/BWHyRMvTl",
-   "rating": 5.0,
-   "sold": 25,
-   "category": "Geek"
-  },
-  {
-   "id": "13397226538",
-   "store": "shopee",
-   "name": "Caneca personalizada os simpsons presente xícara cerâmica premium 325ml",
-   "price": 26.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mptmhuuf34e9ea",
-   "link": "https://s.shopee.com.br/AAJZNchDpG",
-   "rating": 5.0,
-   "sold": 25,
-   "category": "Geek"
-  },
-  {
-   "id": "23593891980",
-   "store": "shopee",
-   "name": "Camiseta Camisa Algodao South Park Personagens Desenho Animado Serie Unissex",
-   "price": 89.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8do4g7obv2pcf",
-   "link": "https://s.shopee.com.br/6AnQcIMvTv",
-   "rating": 4.9,
-   "sold": 25,
+   "name": "Camiseta Premium South Park Banda de Rock Friends Amigos Kyle Desenho Animado Camisa…",
+   "price": 27.55,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824j0-me5s6203dddx2c",
+   "link": "https://s.shopee.com.br/30qUm2kpYE",
+   "rating": 4.8,
+   "sold": 26,
    "category": "Geek"
   },
   {
@@ -7345,7 +7356,7 @@
    "name": "Xícara Stardew Valley 8-bit Aesthetic - presente Geek Fazendinha nerd lofi kawaii",
    "price": 47.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820li-mrq6c8zj5ssl30",
-   "link": "https://s.shopee.com.br/1BOpAHfBVI",
+   "link": "https://s.shopee.com.br/6L6wkEJBk3",
    "rating": 4.9,
    "sold": 25,
    "category": "Geek"
@@ -7406,39 +7417,6 @@
    "category": "Geek"
   },
   {
-   "id": "22095228369",
-   "store": "shopee",
-   "name": "ET Alien Mostrando o Dedo do Meio 8 Cm Decoração Geek Nerd Presente Criativo",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-msum5cennaisa4",
-   "link": "https://s.shopee.com.br/qlylfgSBG",
-   "rating": 5.0,
-   "sold": 23,
-   "category": "Geek"
-  },
-  {
-   "id": "23194317623",
-   "store": "shopee",
-   "name": "Caneca Rick And Morty Ceramica Personalizada 325ml Cabeca Rosto Icone Figuras Pimenta…",
-   "price": 39.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg62gs3gfdde5",
-   "link": "https://s.shopee.com.br/1W1b3hjME6",
-   "rating": 5.0,
-   "sold": 23,
-   "category": "Geek"
-  },
-  {
-   "id": "21098100242",
-   "store": "shopee",
-   "name": "Cartela 6 Buttons Pokémon Fofo Broche Pins Bóton Anime Geek Nerd Presente Mochila Bolsa",
-   "price": 17.6,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m855b99nu6lt99",
-   "link": "https://s.shopee.com.br/115OxyfoqH",
-   "rating": 4.9,
-   "sold": 23,
-   "category": "Geek"
-  },
-  {
    "id": "58259189845",
    "store": "shopee",
    "name": "Quadro Decorativo Geek 3D Estilo Homem-Aranha – Arte de Parede Minimalista Preto",
@@ -7447,6 +7425,28 @@
    "link": "https://s.shopee.com.br/9fNLfZMfuL",
    "rating": 4.8,
    "sold": 23,
+   "category": "Geek"
+  },
+  {
+   "id": "22095228369",
+   "store": "shopee",
+   "name": "ET Alien Mostrando o Dedo do Meio 8 Cm Decoração Geek Nerd Presente Criativo",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lx-msum5cennaisa4",
+   "link": "https://s.shopee.com.br/5VXpkhMMQu",
+   "rating": 5.0,
+   "sold": 22,
+   "category": "Geek"
+  },
+  {
+   "id": "23194317623",
+   "store": "shopee",
+   "name": "Caneca Rick And Morty Ceramica Personalizada 325ml Cabeca Rosto Icone Figuras Pimenta…",
+   "price": 39.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg62gs3gfdde5",
+   "link": "https://s.shopee.com.br/2qX4ZicvqW",
+   "rating": 5.0,
+   "sold": 22,
    "category": "Geek"
   },
   {
@@ -7466,7 +7466,7 @@
    "name": "Mini Fantasma Dedo do Meio Impressão 3D Enfeite Halloween Decoração Geek Nerd…",
    "price": 13.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mudydkyegr9c7e",
-   "link": "https://s.shopee.com.br/BWHyRizXC",
+   "link": "https://s.shopee.com.br/4qI8xTOtmq",
    "rating": 4.7,
    "sold": 22,
    "category": "Geek"
@@ -7480,6 +7480,28 @@
    "link": "https://s.shopee.com.br/2BGqPGMxjw",
    "rating": 4.6,
    "sold": 22,
+   "category": "Geek"
+  },
+  {
+   "id": "58269313604",
+   "store": "shopee",
+   "name": "[Camiseta Premium em Algodão Puro]VOR Camiseta Natal em Família Os Simpsons Camisa…",
+   "price": 44.38,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-82587-mtpxfuidngg81e",
+   "link": "https://s.shopee.com.br/2BHNmUNwKa",
+   "rating": 5.0,
+   "sold": 21,
+   "category": "Geek"
+  },
+  {
+   "id": "18598321472",
+   "store": "shopee",
+   "name": "Camiseta robô Futurama salvar o planeta matar todos os humanos camisa algodão Blusa do P…",
+   "price": 28.29,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824hy-mf7fluvbpf6434",
+   "link": "https://s.shopee.com.br/6q3DL5AEt0",
+   "rating": 4.9,
+   "sold": 21,
    "category": "Geek"
   },
   {
@@ -7499,31 +7521,9 @@
    "name": "Caneca do Bob Esponja Presentes Criativos Geek Colecionáveis Kit 2 Canecas 170ml…",
    "price": 47.91,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-moo0ka328q2rf2",
-   "link": "https://s.shopee.com.br/115KSnyC4A",
+   "link": "https://s.shopee.com.br/7KzTw1CGJS",
    "rating": 4.9,
    "sold": 21,
-   "category": "Geek"
-  },
-  {
-   "id": "58269313604",
-   "store": "shopee",
-   "name": "[Camiseta Premium em Algodão Puro]VOR Camiseta Natal em Família Os Simpsons Camisa…",
-   "price": 44.38,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-82587-mtpxfuidngg81e",
-   "link": "https://s.shopee.com.br/8VBLOZ5ALp",
-   "rating": 5.0,
-   "sold": 20,
-   "category": "Geek"
-  },
-  {
-   "id": "18598321472",
-   "store": "shopee",
-   "name": "Camiseta robô Futurama salvar o planeta matar todos os humanos camisa algodão Blusa do P…",
-   "price": 28.29,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824hy-mf7fluvbpf6434",
-   "link": "https://s.shopee.com.br/7KzO0Qrwsq",
-   "rating": 4.9,
-   "sold": 19,
    "category": "Geek"
   },
   {
@@ -7532,7 +7532,18 @@
    "name": "Luminária Led 3d Cerebro Para Presente Criativo Neurologista Abajur Geek Amigo Nerd…",
    "price": 78.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8hxek5m4jkh88",
-   "link": "https://s.shopee.com.br/1Crm8jcsB",
+   "link": "https://s.shopee.com.br/4fyilAPX7p",
+   "rating": 4.9,
+   "sold": 20,
+   "category": "Geek"
+  },
+  {
+   "id": "22793827235",
+   "store": "shopee",
+   "name": "Caneca Xícara Bob Esponja Personalizada Com Seu Nome",
+   "price": 28.8,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ido7misc3uce",
+   "link": "https://s.shopee.com.br/7Ag3jiCteL",
    "rating": 4.9,
    "sold": 19,
    "category": "Geek"
@@ -7571,36 +7582,14 @@
    "category": "Geek"
   },
   {
-   "id": "58250492989",
+   "id": "22895185962",
    "store": "shopee",
-   "name": "Moletom Canguru Blusa De Frio South Park Crimson Dawn Anime Carton Unissex - Darknezz",
-   "price": 84.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwfmv54yx34d5",
-   "link": "https://s.shopee.com.br/5frA1NOpUq",
-   "rating": 4.9,
-   "sold": 17,
-   "category": "Geek"
-  },
-  {
-   "id": "22793827235",
-   "store": "shopee",
-   "name": "Caneca Xícara Bob Esponja Personalizada Com Seu Nome",
-   "price": 28.8,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ido7misc3uce",
-   "link": "https://s.shopee.com.br/9KkSO7ST9g",
-   "rating": 4.9,
-   "sold": 17,
-   "category": "Geek"
-  },
-  {
-   "id": "58253762081",
-   "store": "shopee",
-   "name": "Camiseta Infantil Streetwear Exclusiva Meninos Estampa Tartaruga Ninja | Blusa Desenho…",
-   "price": 28.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mtbitqj43g1s2d",
-   "link": "https://s.shopee.com.br/9pglrriVmS",
-   "rating": 4.9,
-   "sold": 16,
+   "name": "Caneca Maggie 400ML Bob Esponja Patrick licenciada",
+   "price": 66.0,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825a2-mszsxnzu2vwq26",
+   "link": "https://s.shopee.com.br/5frFwxIbhA",
+   "rating": 5.0,
+   "sold": 18,
    "category": "Geek"
   },
   {
@@ -7609,7 +7598,29 @@
    "name": "Caneca Xicara Bob Esponja",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1o8l7sqmj2g25",
-   "link": "https://s.shopee.com.br/AAJZNePISn",
+   "link": "https://s.shopee.com.br/3VmlMyQr5b",
+   "rating": 4.9,
+   "sold": 17,
+   "category": "Geek"
+  },
+  {
+   "id": "19497787076",
+   "store": "shopee",
+   "name": "Caneca Branca Rick And Morty com ou Sem Saquinho",
+   "price": 29.17,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc0mv2l27n8939",
+   "link": "https://s.shopee.com.br/3B9uyKbfAc",
+   "rating": 5.0,
+   "sold": 16,
+   "category": "Geek"
+  },
+  {
+   "id": "58250492989",
+   "store": "shopee",
+   "name": "Moletom Canguru Blusa De Frio South Park Crimson Dawn Anime Carton Unissex - Darknezz",
+   "price": 84.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwfmv54yx34d5",
+   "link": "https://s.shopee.com.br/4fyil6eUAa",
    "rating": 4.9,
    "sold": 16,
    "category": "Geek"
@@ -7631,7 +7642,7 @@
    "name": "Camiseta Do Rick Camisa Masculina Streetwear Rick And Morty 100% Algodão Envio Imediato",
    "price": 33.42,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8259q-mqf4aoit5xxd44",
-   "link": "https://s.shopee.com.br/7pvebLcVAX",
+   "link": "https://s.shopee.com.br/907hv3bako",
    "rating": 4.9,
    "sold": 16,
    "category": "Geek"
@@ -7659,6 +7670,17 @@
    "category": "Geek"
   },
   {
+   "id": "23198671075",
+   "store": "shopee",
+   "name": "Camiseta Rick and Morty Mini-Serie Camisa 100% Algodão Unissex Confortável Masculina…",
+   "price": 29.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-muka67enylfm51",
+   "link": "https://s.shopee.com.br/7pvkWug27j",
+   "rating": 4.8,
+   "sold": 16,
+   "category": "Geek"
+  },
+  {
    "id": "55868494634",
    "store": "shopee",
    "name": "Holder para Photocard 3D Frente e Verso | Chaveiro, Colar ou Pingente para Bolsa | Porta…",
@@ -7670,14 +7692,14 @@
    "category": "Geek"
   },
   {
-   "id": "19497787076",
+   "id": "22999305949",
    "store": "shopee",
-   "name": "Caneca Branca Rick And Morty com ou Sem Saquinho",
-   "price": 29.17,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc0mv2l27n8939",
-   "link": "https://s.shopee.com.br/2Vu8FXfYCK",
-   "rating": 5.0,
-   "sold": 15,
+   "name": "Camiseta X-Men Xavier Scool Super Heróis Desenhos Filmes Nerd Geek.",
+   "price": 33.84,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msodxn2dcglg1c",
+   "link": "https://s.shopee.com.br/70MaUetIXB",
+   "rating": 4.7,
+   "sold": 16,
    "category": "Geek"
   },
   {
@@ -7703,34 +7725,12 @@
    "category": "Geek"
   },
   {
-   "id": "23198671075",
-   "store": "shopee",
-   "name": "Camiseta Rick and Morty Mini-Serie Camisa 100% Algodão Unissex Confortável Masculina…",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lj-muka67enylfm51",
-   "link": "https://s.shopee.com.br/8fUlasZKTq",
-   "rating": 4.8,
-   "sold": 15,
-   "category": "Geek"
-  },
-  {
-   "id": "22999305949",
-   "store": "shopee",
-   "name": "Camiseta X-Men Xavier Scool Super Heróis Desenhos Filmes Nerd Geek.",
-   "price": 33.84,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msodxn2dcglg1c",
-   "link": "https://s.shopee.com.br/70MaUetIXB",
-   "rating": 4.7,
-   "sold": 15,
-   "category": "Geek"
-  },
-  {
    "id": "23294371029",
    "store": "shopee",
    "name": "Camiseta Básica Camisa South Park Bt175",
    "price": 29.94,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824hs-meadx73tjvnqfa",
-   "link": "https://s.shopee.com.br/5qAaDgOC9t",
+   "link": "https://s.shopee.com.br/4qI8xPdqpd",
    "rating": 4.7,
    "sold": 15,
    "category": "Geek"
@@ -7747,17 +7747,6 @@
    "category": "Geek"
   },
   {
-   "id": "22895185962",
-   "store": "shopee",
-   "name": "Caneca Maggie 400ML Bob Esponja Patrick licenciada",
-   "price": 66.0,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825a2-mszsxnzu2vwq26",
-   "link": "https://s.shopee.com.br/1CnGy2060",
-   "rating": 5.0,
-   "sold": 14,
-   "category": "Geek"
-  },
-  {
    "id": "23294409939",
    "store": "shopee",
    "name": "Kit 10 Mini Quadros Decorativos Super Heróis Geek Marvel & DC Ícones dos Quadrinhos –…",
@@ -7769,6 +7758,17 @@
    "category": "Geek"
   },
   {
+   "id": "58253762081",
+   "store": "shopee",
+   "name": "Camiseta Infantil Streetwear Exclusiva Meninos Estampa Tartaruga Ninja | Blusa Desenho…",
+   "price": 28.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mtbitqj43g1s2d",
+   "link": "https://s.shopee.com.br/9pglrriVmS",
+   "rating": 4.9,
+   "sold": 14,
+   "category": "Geek"
+  },
+  {
    "id": "22498957239",
    "store": "shopee",
    "name": "Caneca 3D Bob Esponja 450ml – Bob Esponja Calça Quadrada, Presente Geek, Caneca Divertida",
@@ -7776,28 +7776,6 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfhdkte3fxtx75",
    "link": "https://s.shopee.com.br/40ieUVVTQG",
    "rating": 4.9,
-   "sold": 14,
-   "category": "Geek"
-  },
-  {
-   "id": "58211323221",
-   "store": "shopee",
-   "name": "Camiseta-Camisa Rick And Morty John Wick Adulto e infantil GTA 100% Algodão Blusa unissex",
-   "price": 29.95,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-823pv-monzlketh9n376",
-   "link": "https://s.shopee.com.br/5qAaDfk7E5",
-   "rating": 4.9,
-   "sold": 14,
-   "category": "Geek"
-  },
-  {
-   "id": "58207496334",
-   "store": "shopee",
-   "name": "Kit 20 Canecas Adesivadas do Bob Esponja e Patrick para Festas Lembrancinhas de…",
-   "price": 32.0,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8262m-mm7in3qaza4g7b",
-   "link": "https://s.shopee.com.br/8VBLOaVdqR",
-   "rating": 4.8,
    "sold": 14,
    "category": "Geek"
   },
@@ -7818,7 +7796,7 @@
    "name": "Action Figure Batman Knight Cavaleiro das Trevas Boneco Colecionável DC Presente Geek…",
    "price": 34.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mrfcmjf4wlc4fe",
-   "link": "https://s.shopee.com.br/1LiFMaeYAJ",
+   "link": "https://s.shopee.com.br/60U6LcKSPx",
    "rating": 4.5,
    "sold": 14,
    "category": "Geek"
@@ -7851,7 +7829,7 @@
    "name": "10 Caneca BOB ESPONJA Infantil Plástico Lembrancinha de Aniversario Personalizada Kit…",
    "price": 49.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meez2seikc1tee",
-   "link": "https://s.shopee.com.br/8poBnCUNAP",
+   "link": "https://s.shopee.com.br/4fyil7MPig",
    "rating": 5.0,
    "sold": 13,
    "category": "Geek"
@@ -7862,9 +7840,64 @@
    "name": "Bob Esponja Calça Quadrada Caneca de Cerâmica Casal Copo de Água de Alto Valor Feminino…",
    "price": 94.6,
    "image": "https://cf.shopee.com.br/file/sg-11134201-823q6-mogppjb0bymkd7",
-   "link": "https://s.shopee.com.br/9V3saQRpoj",
+   "link": "https://s.shopee.com.br/6fjn8nEnfG",
    "rating": 5.0,
    "sold": 13,
+   "category": "Geek"
+  },
+  {
+   "id": "58211323221",
+   "store": "shopee",
+   "name": "Camiseta-Camisa Rick And Morty John Wick Adulto e infantil GTA 100% Algodão Blusa unissex",
+   "price": 29.95,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-823pv-monzlketh9n376",
+   "link": "https://s.shopee.com.br/8Ks17pe86c",
+   "rating": 4.9,
+   "sold": 13,
+   "category": "Geek"
+  },
+  {
+   "id": "58206170457",
+   "store": "shopee",
+   "name": "Kit 2 Canecas Porcelana 170ml Bob Esponja Personagens Infantis Empilháveis Decorativas",
+   "price": 66.41,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mldq5dyitafbe1",
+   "link": "https://s.shopee.com.br/70MdXPDWzI",
+   "rating": 4.8,
+   "sold": 13,
+   "category": "Geek"
+  },
+  {
+   "id": "58207496334",
+   "store": "shopee",
+   "name": "Kit 20 Canecas Adesivadas do Bob Esponja e Patrick para Festas Lembrancinhas de…",
+   "price": 32.0,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8262m-mm7in3qaza4g7b",
+   "link": "https://s.shopee.com.br/3g6BZHQDka",
+   "rating": 4.8,
+   "sold": 13,
+   "category": "Geek"
+  },
+  {
+   "id": "58251050319",
+   "store": "shopee",
+   "name": "Camiseta Blusa Premium Feminina Desenho Coragem o Cão Covarde Cartoon 100% Algodão 30.1",
+   "price": 28.95,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mwhw9i43wjya57",
+   "link": "https://s.shopee.com.br/8fUoTimx9D",
+   "rating": 5.0,
+   "sold": 12,
+   "category": "Geek"
+  },
+  {
+   "id": "20298148779",
+   "store": "shopee",
+   "name": "Camiseta Popular Vintage South Park Men's 1997 Comédia Central Assassina Kenny 90S Slim…",
+   "price": 29.95,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7rfhj-m9ous2xc32ng33",
+   "link": "https://s.shopee.com.br/5AuzM1ca9j",
+   "rating": 4.9,
+   "sold": 12,
    "category": "Geek"
   },
   {
@@ -7884,18 +7917,7 @@
    "name": "Hello Kitty Action Figure Boneca 3D | Geek Nerd Decoração Festa Amigurumi Presente…",
    "price": 34.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mpc68b15ltz45d",
-   "link": "https://s.shopee.com.br/2BHMM7bNTO",
-   "rating": 5.0,
-   "sold": 11,
-   "category": "Geek"
-  },
-  {
-   "id": "58251050319",
-   "store": "shopee",
-   "name": "Camiseta Blusa Premium Feminina Desenho Coragem o Cão Covarde Cartoon 100% Algodão 30.1",
-   "price": 28.95,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mwhw9i43wjya57",
-   "link": "https://s.shopee.com.br/8fUoTimx9D",
+   "link": "https://s.shopee.com.br/6q3DL9HHj2",
    "rating": 5.0,
    "sold": 11,
    "category": "Geek"
@@ -7912,68 +7934,24 @@
    "category": "Geek"
   },
   {
-   "id": "23098237031",
-   "store": "shopee",
-   "name": "Camiseta camisa blusa Infantil Juvenil Rick And Morty 100% Algodão",
-   "price": 22.49,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7rd4h-m6rf2su7mp70fc",
-   "link": "https://s.shopee.com.br/7VIoCjdlqV",
-   "rating": 5.0,
-   "sold": 11,
-   "category": "Geek"
-  },
-  {
-   "id": "58202483826",
-   "store": "shopee",
-   "name": "Camiseta Rick And Morty Nave Espacial Geek Cartoon Frente E Verso Blusa Camisa 100%…",
-   "price": 41.32,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-81zv4-mit0keobma6c2a",
-   "link": "https://s.shopee.com.br/70MXboffrQ",
-   "rating": 4.9,
-   "sold": 11,
-   "category": "Geek"
-  },
-  {
-   "id": "20298148779",
-   "store": "shopee",
-   "name": "Camiseta Popular Vintage South Park Men's 1997 Comédia Central Assassina Kenny 90S Slim…",
-   "price": 29.95,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7rfhj-m9ous2xc32ng33",
-   "link": "https://s.shopee.com.br/5VXjp4PSpr",
-   "rating": 4.9,
-   "sold": 11,
-   "category": "Geek"
-  },
-  {
    "id": "23392952725",
    "store": "shopee",
    "name": "Caneca Branca Bob Esponja Como viver comigo",
    "price": 28.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-821gh-mgi3cd7tlq1ad2",
-   "link": "https://s.shopee.com.br/BWDTH1Ml3",
+   "link": "https://s.shopee.com.br/5qAg9GHyMD",
    "rating": 4.9,
    "sold": 11,
    "category": "Geek"
   },
   {
-   "id": "22397250431",
+   "id": "22198687177",
    "store": "shopee",
-   "name": "Camiseta Rick and Morty unissex 100% ALGODÃO Cores neon Verde, Amarelo, Pink para luz…",
-   "price": 39.6,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqi4dj8msyzjb9",
-   "link": "https://s.shopee.com.br/8AYUzxbEUp",
+   "name": "Camiseta Femenina Desenho Rick And Morty Blusa 100%Algodão",
+   "price": 28.77,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra3f-mbfabw07b2t1c1",
+   "link": "https://s.shopee.com.br/5LEPYJpYCG",
    "rating": 4.9,
-   "sold": 11,
-   "category": "Geek"
-  },
-  {
-   "id": "58206170457",
-   "store": "shopee",
-   "name": "Kit 2 Canecas Porcelana 170ml Bob Esponja Personagens Infantis Empilháveis Decorativas",
-   "price": 66.41,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mldq5dyitafbe1",
-   "link": "https://s.shopee.com.br/AUwPmGO1mt",
-   "rating": 4.8,
    "sold": 11,
    "category": "Geek"
   },
@@ -7983,20 +7961,75 @@
    "name": "Caneca Desenho - Rick And Morty #5",
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j641jup62qb5",
-   "link": "https://s.shopee.com.br/1gL1G0iit7",
+   "link": "https://s.shopee.com.br/3g6BZFZl9f",
    "rating": 4.8,
    "sold": 11,
    "category": "Geek"
   },
   {
-   "id": "58265530386",
+   "id": "19198887184",
    "store": "shopee",
-   "name": "Esqueleto Decorativo com Caneca Trabalhando Até o Osso Figura Sentada Enfeite Mesa…",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mssr40llocuec9",
-   "link": "https://s.shopee.com.br/8AYUzyo1nc",
+   "name": "Puff Formato Controle Super Nintendo Geek & nerd Decorativo Presente Sala Quarto.",
+   "price": 159.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkzm13hq7hiq47",
+   "link": "https://s.shopee.com.br/7Ag3jlG138",
    "rating": 4.8,
    "sold": 11,
+   "category": "Geek"
+  },
+  {
+   "id": "22993632914",
+   "store": "shopee",
+   "name": "Camiseta Scooby Doo Blusa De Desenho Geek Style Camisa 100% Algodão",
+   "price": 39.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81zty-mku5huz03gub6b",
+   "link": "https://s.shopee.com.br/6L6thQvpsz",
+   "rating": 4.8,
+   "sold": 11,
+   "category": "Geek"
+  },
+  {
+   "id": "19197988900",
+   "store": "shopee",
+   "name": "Caneca Temática Bob Esponja 3d Porcelana Personalizada Presente Criativo Cerâmica",
+   "price": 49.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m324b73oaznp5c",
+   "link": "https://s.shopee.com.br/6VQMwUFR0P",
+   "rating": 4.6,
+   "sold": 11,
+   "category": "Geek"
+  },
+  {
+   "id": "23098237031",
+   "store": "shopee",
+   "name": "Camiseta camisa blusa Infantil Juvenil Rick And Morty 100% Algodão",
+   "price": 22.49,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7rd4h-m6rf2su7mp70fc",
+   "link": "https://s.shopee.com.br/6fjn8lkTUO",
+   "rating": 5.0,
+   "sold": 10,
+   "category": "Geek"
+  },
+  {
+   "id": "58202483826",
+   "store": "shopee",
+   "name": "Camiseta Rick And Morty Nave Espacial Geek Cartoon Frente E Verso Blusa Camisa 100%…",
+   "price": 41.32,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-81zv4-mit0keobma6c2a",
+   "link": "https://s.shopee.com.br/6q3DL4jq9R",
+   "rating": 4.9,
+   "sold": 10,
+   "category": "Geek"
+  },
+  {
+   "id": "22397250431",
+   "store": "shopee",
+   "name": "Camiseta Rick and Morty unissex 100% ALGODÃO Cores neon Verde, Amarelo, Pink para luz…",
+   "price": 39.6,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqi4dj8msyzjb9",
+   "link": "https://s.shopee.com.br/60U6LXn0qS",
+   "rating": 4.9,
+   "sold": 10,
    "category": "Geek"
   },
   {
@@ -8016,29 +8049,18 @@
    "name": "Camiseta Homer Style Com Dog Camisa 100%Algodão Desenho Os Simpsons",
    "price": 28.77,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7ra0g-mbfn73bj05bp41",
-   "link": "https://s.shopee.com.br/AAJZNcyoy7",
+   "link": "https://s.shopee.com.br/1qeXNsPD0U",
    "rating": 4.8,
    "sold": 10,
    "category": "Geek"
   },
   {
-   "id": "19198887184",
+   "id": "58265530386",
    "store": "shopee",
-   "name": "Puff Formato Controle Super Nintendo Geek & nerd Decorativo Presente Sala Quarto.",
-   "price": 159.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lkzm13hq7hiq47",
-   "link": "https://s.shopee.com.br/1qeVxVce9M",
-   "rating": 4.8,
-   "sold": 10,
-   "category": "Geek"
-  },
-  {
-   "id": "22993632914",
-   "store": "shopee",
-   "name": "Camiseta Scooby Doo Blusa De Desenho Geek Style Camisa 100% Algodão",
-   "price": 39.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81zty-mku5huz03gub6b",
-   "link": "https://s.shopee.com.br/6L6thQvpsz",
+   "name": "Esqueleto Decorativo com Caneca Trabalhando Até o Osso Figura Sentada Enfeite Mesa…",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mssr40llocuec9",
+   "link": "https://s.shopee.com.br/1qeXNv1aNJ",
    "rating": 4.8,
    "sold": 10,
    "category": "Geek"
@@ -8049,7 +8071,7 @@
    "name": "Camiseta Premium Desenho Animado Moda South Park Elenco Personagens Camisa Premium Envio…",
    "price": 27.55,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824je-me5s7sfyesxu0c",
-   "link": "https://s.shopee.com.br/3VmfROX4tf",
+   "link": "https://s.shopee.com.br/W99nRuLd1",
    "rating": 4.8,
    "sold": 10,
    "category": "Geek"
@@ -8060,19 +8082,19 @@
    "name": "camiseta premium south park 100% Algodão Frase EU SOU GORDO VOCÊ É FEIO, EU POSSO FAZER…",
    "price": 28.76,
    "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mqy27zhoz8xza1",
-   "link": "https://s.shopee.com.br/7pvebMGa6L",
+   "link": "https://s.shopee.com.br/4B2SABgOBZ",
    "rating": 4.7,
    "sold": 10,
    "category": "Geek"
   },
   {
-   "id": "19197988900",
+   "id": "58258371744",
    "store": "shopee",
-   "name": "Caneca Temática Bob Esponja 3d Porcelana Personalizada Presente Criativo Cerâmica",
-   "price": 49.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m324b73oaznp5c",
-   "link": "https://s.shopee.com.br/50bW6yRZno",
-   "rating": 4.6,
+   "name": "Camiseta Estampada Cars Carros Blusa McQueen Algodao Desenho Animado Hudson Hornet…",
+   "price": 34.93,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mmrvq0d6iubl2d",
+   "link": "https://s.shopee.com.br/9fNLfYj97R",
+   "rating": 4.7,
    "sold": 10,
    "category": "Geek"
   },
@@ -8104,8 +8126,30 @@
    "name": "Caneca Rick And Morty Ceramica Personalizada 325ml Portal Verde Desenho Animado Geek…",
    "price": 26.34,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg5gvo6jl4p7c",
-   "link": "https://s.shopee.com.br/3g65dgb6ph",
+   "link": "https://s.shopee.com.br/1gL7BZhNDT",
    "rating": 5.0,
+   "sold": 9,
+   "category": "Geek"
+  },
+  {
+   "id": "58222412397",
+   "store": "shopee",
+   "name": "Pote vaso quebrável Legend of Zelda Ocarina of Time Switch 2 Jogo Presente Link…",
+   "price": 102.94,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mv7kh59fbldt29",
+   "link": "https://s.shopee.com.br/6AnWXvJp4y",
+   "rating": 5.0,
+   "sold": 9,
+   "category": "Geek"
+  },
+  {
+   "id": "19297614594",
+   "store": "shopee",
+   "name": "Caneca de Porcelana Desenho (Similar) Rick and Morty Cartoon VARIOS MODELOS",
+   "price": 26.92,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqngskn9u0pz33",
+   "link": "https://s.shopee.com.br/30qUm1cIVb",
+   "rating": 4.9,
    "sold": 9,
    "category": "Geek"
   },
@@ -8115,18 +8159,18 @@
    "name": "Camiseta Friends Desenhos Rick and Morty , Uma Familia da Pesada , Futurama ,Familía…",
    "price": 29.36,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7ra0l-mbfnratogsnue9",
-   "link": "https://s.shopee.com.br/7VIoCjrJXt",
+   "link": "https://s.shopee.com.br/5VXpkXi4GP",
    "rating": 4.9,
    "sold": 9,
    "category": "Geek"
   },
   {
-   "id": "22198687177",
+   "id": "58267342697",
    "store": "shopee",
-   "name": "Camiseta Femenina Desenho Rick And Morty Blusa 100%Algodão",
-   "price": 28.77,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra3f-mbfabw07b2t1c1",
-   "link": "https://s.shopee.com.br/8poBnBYh8t",
+   "name": "Camiseta Feminina Estampada \" CAROLINE \" Estampa em DTF, 100% Algodão, Camisa Geek,…",
+   "price": 56.0,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825bd-mslfvnheigw7ed",
+   "link": "https://s.shopee.com.br/6AnTV7wTDy",
    "rating": 4.9,
    "sold": 9,
    "category": "Geek"
@@ -8143,23 +8187,12 @@
    "category": "Geek"
   },
   {
-   "id": "58258371744",
-   "store": "shopee",
-   "name": "Camiseta Estampada Cars Carros Blusa McQueen Algodao Desenho Animado Hudson Hornet…",
-   "price": 34.93,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mmrvq0d6iubl2d",
-   "link": "https://s.shopee.com.br/9fNLfYj97R",
-   "rating": 4.7,
-   "sold": 9,
-   "category": "Geek"
-  },
-  {
    "id": "23293566438",
    "store": "shopee",
    "name": "Camiseta Homer Simpson com Cachorro Unissex 100% Algodão P ao GG e Opção Lisa Preta",
    "price": 23.3,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3fkj1dkoawob5",
-   "link": "https://s.shopee.com.br/8AYUzx6R1n",
+   "link": "https://s.shopee.com.br/2VuEB6Mfeg",
    "rating": 4.6,
    "sold": 9,
    "category": "Geek"
@@ -8170,7 +8203,7 @@
    "name": "Kit Fã Hatsune Miku - FANMADE Garota anime Cantora Cultura pop nerd geek Vocaloid cute…",
    "price": 39.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mng2qxq7r8qoe3",
-   "link": "https://s.shopee.com.br/W98N3hirE",
+   "link": "https://s.shopee.com.br/5qAg9JL5l0",
    "rating": 4.6,
    "sold": 9,
    "category": "Geek"
@@ -8181,29 +8214,7 @@
    "name": "Camiseta Unissex Branca de Algodão Puro, Com Personagens de South Park, para Dia - a - Dia",
    "price": 28.93,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258t-mrrbidhuql8n14",
-   "link": "https://s.shopee.com.br/7Afxo8J7SH",
-   "rating": 5.0,
-   "sold": 8,
-   "category": "Geek"
-  },
-  {
-   "id": "58254442332",
-   "store": "shopee",
-   "name": "Camiseta Unissex Estampa Rick and Morty, camiseta casual de verão, Alta Qualidade,…",
-   "price": 29.95,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8262p-mk66svmj00zp35",
-   "link": "https://s.shopee.com.br/5LEJckm1F0",
-   "rating": 5.0,
-   "sold": 8,
-   "category": "Geek"
-  },
-  {
-   "id": "58267342697",
-   "store": "shopee",
-   "name": "Camiseta Feminina Estampada \" CAROLINE \" Estampa em DTF, 100% Algodão, Camisa Geek,…",
-   "price": 24.08,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825bd-mslfvnheigw7ed",
-   "link": "https://s.shopee.com.br/6AnTV7wTDy",
+   "link": "https://s.shopee.com.br/qm0C3t4wz",
    "rating": 5.0,
    "sold": 8,
    "category": "Geek"
@@ -8214,19 +8225,8 @@
    "name": "Camiseta Animada T-shirt Unissex ''SOUTH PARK'' Premium 2026 Alta Qualidade Envio…",
    "price": 33.21,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mt1frmacz11g71",
-   "link": "https://s.shopee.com.br/7VIoCkHqmJ",
+   "link": "https://s.shopee.com.br/4VfIYnf7Vf",
    "rating": 5.0,
-   "sold": 8,
-   "category": "Geek"
-  },
-  {
-   "id": "19297614594",
-   "store": "shopee",
-   "name": "Caneca de Porcelana Desenho (Similar) Rick and Morty Cartoon VARIOS MODELOS",
-   "price": 26.92,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqngskn9u0pz33",
-   "link": "https://s.shopee.com.br/2Lai3EgBXJ",
-   "rating": 4.9,
    "sold": 8,
    "category": "Geek"
   },
@@ -8236,18 +8236,7 @@
    "name": "Camiseta Rick And Morty Cores Neon ( Verde, Amarela, Pink ) Luz Negra 100% Algodão",
    "price": 39.6,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lshkye6thn3878",
-   "link": "https://s.shopee.com.br/7KzO0QePBS",
-   "rating": 4.9,
-   "sold": 8,
-   "category": "Geek"
-  },
-  {
-   "id": "22993937841",
-   "store": "shopee",
-   "name": "Caneca Rick And Morty COM NOME - Vários Modelos",
-   "price": 29.61,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ysq1b1qe612d",
-   "link": "https://s.shopee.com.br/1LiArOjzZ5",
+   "link": "https://s.shopee.com.br/9AR87MaxPr",
    "rating": 4.9,
    "sold": 8,
    "category": "Geek"
@@ -8269,7 +8258,7 @@
    "name": "Chaveiro Super Nintendo Console Retro 3D – Gamer, Geek, Presente Nerd",
    "price": 14.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f7e82i67m9e1",
-   "link": "https://s.shopee.com.br/gSYZMh5WF",
+   "link": "https://s.shopee.com.br/5LEPYOMzlt",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8280,7 +8269,7 @@
    "name": "[Camiseta Premium em Algodão Puro]GXG 2026 Camisa-camiseta Rick And Morty Blusa Unissex…",
    "price": 44.92,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rasi-mai34ooqyumo92",
-   "link": "https://s.shopee.com.br/AKczZwSz6G",
+   "link": "https://s.shopee.com.br/6AnWXqmNVV",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8291,7 +8280,7 @@
    "name": "Caneca Xícara Personalizada Bob Esponja Especial Presente Namorado | Namorada",
    "price": 16.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mpp7snq1pp1c54",
-   "link": "https://s.shopee.com.br/9pgiz2QZ8p",
+   "link": "https://s.shopee.com.br/7fcKKdAzdU",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8302,7 +8291,18 @@
    "name": "[Camiseta Premium em Algodão Puro] TITO Anime Rick and Morty Geek Retro Desenho Estampa…",
    "price": 29.98,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b4-mu62b6pk7gn59f",
-   "link": "https://s.shopee.com.br/9KkSO6Wn8A",
+   "link": "https://s.shopee.com.br/4VfIYmsitH",
+   "rating": 5.0,
+   "sold": 7,
+   "category": "Geek"
+  },
+  {
+   "id": "58254442332",
+   "store": "shopee",
+   "name": "Camiseta Unissex Estampa Rick and Morty, camiseta casual de verão, Alta Qualidade,…",
+   "price": 29.95,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8262p-mk66svmj00zp35",
+   "link": "https://s.shopee.com.br/8VBRK8dUlf",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8313,7 +8313,7 @@
    "name": "20 Caneca BOB ESPONJA Lembrancinha Festa Aniversário Copo Infantil Personalizada",
    "price": 86.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meez2sin9ibmbe",
-   "link": "https://s.shopee.com.br/8KrvCHWHBO",
+   "link": "https://s.shopee.com.br/2qX4ZkTORP",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8324,7 +8324,7 @@
    "name": "Camisa Camiseta Estampada Série Mágico Oz Futurama Bender Masculina Feminina Plus Size…",
    "price": 29.95,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mplozc3ccoozea",
-   "link": "https://s.shopee.com.br/7fcEP2qgCw",
+   "link": "https://s.shopee.com.br/7pvkWv6QrE",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8335,7 +8335,7 @@
    "name": "Caneca Rick And Morty COM NOME - Vários Modelos",
    "price": 29.61,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxyfmauedvi7e3",
-   "link": "https://s.shopee.com.br/2BHHqvgosI",
+   "link": "https://s.shopee.com.br/2BHNmUfTCS",
    "rating": 5.0,
    "sold": 7,
    "category": "Geek"
@@ -8374,12 +8374,23 @@
    "category": "Geek"
   },
   {
+   "id": "22993937841",
+   "store": "shopee",
+   "name": "Caneca Rick And Morty COM NOME - Vários Modelos",
+   "price": 29.61,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ysq1b1qe612d",
+   "link": "https://s.shopee.com.br/2gDeNPdZBV",
+   "rating": 4.9,
+   "sold": 7,
+   "category": "Geek"
+  },
+  {
    "id": "58205031140",
    "store": "shopee",
    "name": "Camiseta Frente e Verso Os Simpsons Homer Mafioso Chefão Camisa de Desenho 100% Algodão",
    "price": 41.32,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82615-mkkbskhv7j7p79",
-   "link": "https://s.shopee.com.br/8fUlas4X0w",
+   "link": "https://s.shopee.com.br/2gDeNPM2Jl",
    "rating": 4.9,
    "sold": 7,
    "category": "Geek"
@@ -8390,19 +8401,19 @@
    "name": "Camiseta 100% Algodão South Park Personagens Premium Camisa Fio 30.1 Moda Envio Rápido",
    "price": 28.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824j5-me5s8l39qu4ked",
-   "link": "https://s.shopee.com.br/6q37PWKO8F",
+   "link": "https://s.shopee.com.br/1BOqafroH5",
    "rating": 4.9,
    "sold": 7,
    "category": "Geek"
   },
   {
-   "id": "58254614738",
+   "id": "20498296634",
    "store": "shopee",
-   "name": "Camiseta Tom e Jerry Premium Unissex Desenho Rato e Gato Geek 100% Algodão Lançamento",
-   "price": 35.96,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkaz11uz69du46",
-   "link": "https://s.shopee.com.br/5LEMVazdul",
-   "rating": 4.8,
+   "name": "LINDA CAMISA CARTMAN SOUTH PARK ENVIO IMEDIATO ADULTO E INFANTIL UNISSEX ALGODAAO",
+   "price": 39.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7unv9eqcjl33",
+   "link": "https://s.shopee.com.br/115QOMsRc2",
+   "rating": 4.9,
    "sold": 7,
    "category": "Geek"
   },
@@ -8423,7 +8434,7 @@
    "name": "Camiseta Masculina Algodão Tradicional, Adulto, Infantil Os Simpsons Camisa de Criança",
    "price": 25.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwv-mcarxl51gaxn44",
-   "link": "https://s.shopee.com.br/907bzU3GKy",
+   "link": "https://s.shopee.com.br/2LanynNIzf",
    "rating": 4.8,
    "sold": 7,
    "category": "Geek"
@@ -8434,7 +8445,7 @@
    "name": "Camiseta Masculina Algodão Tradicional, Adulto, Infantil Os Simpsons Camisa de Criança…",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-820lk-mnowwhpi9betab",
-   "link": "https://s.shopee.com.br/80F4ne74Mk",
+   "link": "https://s.shopee.com.br/20xxaBOZfZ",
    "rating": 4.8,
    "sold": 7,
    "category": "Geek"
@@ -8445,7 +8456,7 @@
    "name": "Camiseta Camisa Blusa Infantil e Adulta Família 100% Algodão os Simpsons",
    "price": 29.6,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mr1nugdb8s9147",
-   "link": "https://s.shopee.com.br/8KrvCG5ngm",
+   "link": "https://s.shopee.com.br/1gL7BZPqLT",
    "rating": 4.7,
    "sold": 7,
    "category": "Geek"
@@ -8456,8 +8467,19 @@
    "name": "Caneca Desenho - Rick And Morty #17",
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j6bqh5hq2h29",
-   "link": "https://s.shopee.com.br/2gDYRqeurT",
+   "link": "https://s.shopee.com.br/1LiGmxidtN",
    "rating": 4.7,
+   "sold": 7,
+   "category": "Geek"
+  },
+  {
+   "id": "58261319027",
+   "store": "shopee",
+   "name": "Kit 2 Canecas Porcelana 170ml Bob Esponja Personagens Infantis Empilháveis Decorativas…",
+   "price": 50.79,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820mb-moo0ka319lvp92",
+   "link": "https://s.shopee.com.br/5VXpkeJF2B",
+   "rating": 4.5,
    "sold": 7,
    "category": "Geek"
   },
@@ -8467,7 +8489,7 @@
    "name": "Camiseta Rick and Morty Aventura Neon Desenho Camisa Basica e Oversized Algodão",
    "price": 26.53,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8260s-mjq37zx7j18h46",
-   "link": "https://s.shopee.com.br/6q37PVgJCR",
+   "link": "https://s.shopee.com.br/7KzTvzhw8a",
    "rating": 5.0,
    "sold": 6,
    "category": "Geek"
@@ -8478,18 +8500,7 @@
    "name": "Camiseta do Rick and Morty Aventura na Galáxia Algodão Premium Blusa Infantil Juvenil e…",
    "price": 22.84,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mtk6n1u8mdxfcd",
-   "link": "https://s.shopee.com.br/80F4nebrpm",
-   "rating": 5.0,
-   "sold": 6,
-   "category": "Geek"
-  },
-  {
-   "id": "58269001197",
-   "store": "shopee",
-   "name": "Camiseta Tom e Jerry Desenho Divertida Geek Casual Camisa Personagem Vintage 100% Algodão",
-   "price": 32.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mtjk1zmolm9ve4",
-   "link": "https://s.shopee.com.br/7Ag0gxsfCC",
+   "link": "https://s.shopee.com.br/5qAg9EneBP",
    "rating": 5.0,
    "sold": 6,
    "category": "Geek"
@@ -8511,7 +8522,7 @@
    "name": "Camisa Os Simpsons GTA Springfield Infantil Criança Blusa Camiseta de Desenho 100% Algodão",
    "price": 40.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825ao-mslnl80yi2o2e4",
-   "link": "https://s.shopee.com.br/9AR2Bn2d01",
+   "link": "https://s.shopee.com.br/2qX4ZiLOym",
    "rating": 5.0,
    "sold": 6,
    "category": "Geek"
@@ -8528,12 +8539,12 @@
    "category": "Geek"
   },
   {
-   "id": "20498296634",
+   "id": "54706324089",
    "store": "shopee",
-   "name": "LINDA CAMISA CARTMAN SOUTH PARK ENVIO IMEDIATO ADULTO E INFANTIL UNISSEX ALGODAAO",
-   "price": 39.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7unv9eqcjl33",
-   "link": "https://s.shopee.com.br/6fjhDDL1TC",
+   "name": "Camiseta Blusa Os Simpsons Homer e Marge 100% Algodao Casal Dupla",
+   "price": 28.11,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81zti-ml19ecbn5z4362",
+   "link": "https://s.shopee.com.br/1LiGmxR71N",
    "rating": 4.9,
    "sold": 6,
    "category": "Geek"
@@ -8544,8 +8555,19 @@
    "name": "Camisetas South Park Eric Cartman Stan Kyle Kenny Desenhos",
    "price": 48.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lj4ty2q9e4z41f",
-   "link": "https://s.shopee.com.br/7KzO0RIU7G",
+   "link": "https://s.shopee.com.br/4LLsMUfkqc",
    "rating": 4.9,
+   "sold": 6,
+   "category": "Geek"
+  },
+  {
+   "id": "58254614738",
+   "store": "shopee",
+   "name": "Camiseta Tom e Jerry Premium Unissex Desenho Rato e Gato Geek 100% Algodão Lançamento",
+   "price": 35.96,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkaz11uz69du46",
+   "link": "https://s.shopee.com.br/5LEMVazdul",
+   "rating": 4.8,
    "sold": 6,
    "category": "Geek"
   },
@@ -8555,7 +8577,7 @@
    "name": "Camiseta Masculina Algodão Tradicional, Adulto, Infantil Os Simpsons",
    "price": 23.65,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b8-mra8hb63bqww8f",
-   "link": "https://s.shopee.com.br/1gL1G0VBDd",
+   "link": "https://s.shopee.com.br/3VmlMwIrcy",
    "rating": 4.8,
    "sold": 6,
    "category": "Geek"
@@ -8566,30 +8588,8 @@
    "name": "Caneca Infantil Plástico Bob Esponja, Copo Infantil, Brinquedo Infantil, Produto Infantil",
    "price": 22.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mat4luhivvdbc2",
-   "link": "https://s.shopee.com.br/80F4nfXXrI",
+   "link": "https://s.shopee.com.br/3B9uyMS7lR",
    "rating": 4.8,
-   "sold": 6,
-   "category": "Geek"
-  },
-  {
-   "id": "22893191319",
-   "store": "shopee",
-   "name": "Caneca/Copo Rick and Morty - Rick Sanchez 3D Resina",
-   "price": 46.67,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lygpnwxcj2n9d3",
-   "link": "https://s.shopee.com.br/20xrechSDH",
-   "rating": 4.8,
-   "sold": 6,
-   "category": "Geek"
-  },
-  {
-   "id": "58262396296",
-   "store": "shopee",
-   "name": "Camiseta branca Personagens Sonic Variados Desenho Geek Gamer Estilo Unissex 100%…",
-   "price": 70.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mpdo2vl006bn84",
-   "link": "https://s.shopee.com.br/9V3vTFjmSQ",
-   "rating": 4.7,
    "sold": 6,
    "category": "Geek"
   },
@@ -8599,9 +8599,20 @@
    "name": "Moletom Canguru Blusa De Frio South Park Crimson Dawn Anime Carton Unissex - Darknezz",
    "price": 68.17,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8262w-mkyas9dbplhc8c",
-   "link": "https://s.shopee.com.br/3LTFF5XiEc",
+   "link": "https://s.shopee.com.br/Lpjb8uyxy",
    "rating": 4.5,
    "sold": 6,
+   "category": "Geek"
+  },
+  {
+   "id": "23199314820",
+   "store": "shopee",
+   "name": "Camiseta Experimento Rick And Morty Desenho Animação Camisa Basica e Oversized Unissex",
+   "price": 38.98,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8261l-mjq39dv7q8eccd",
+   "link": "https://s.shopee.com.br/70MdXNjCoU",
+   "rating": 5.0,
+   "sold": 5,
    "category": "Geek"
   },
   {
@@ -8610,7 +8621,7 @@
    "name": "Caneca Personagens Os Simpsons Personalizada",
    "price": 21.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m39cgsohzeu352",
-   "link": "https://s.shopee.com.br/A009BJhrAF",
+   "link": "https://s.shopee.com.br/8AYavVjV0Y",
    "rating": 5.0,
    "sold": 5,
    "category": "Geek"
@@ -8622,6 +8633,17 @@
    "price": 29.75,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-moooymrg2i2o8c",
    "link": "https://s.shopee.com.br/9V3OCEpWTu",
+   "rating": 5.0,
+   "sold": 5,
+   "category": "Geek"
+  },
+  {
+   "id": "58269001197",
+   "store": "shopee",
+   "name": "Camiseta Tom e Jerry Desenho Divertida Geek Casual Camisa Personagem Vintage 100% Algodão",
+   "price": 32.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mtjk1zmolm9ve4",
+   "link": "https://s.shopee.com.br/7Ag0gxsfCC",
    "rating": 5.0,
    "sold": 5,
    "category": "Geek"
@@ -8643,19 +8665,8 @@
    "name": "Camisa Bart Os Simpsons Blusa Camiseta de Séries 100% Algodão",
    "price": 40.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdxx-mc0tn4gho0ksc2",
-   "link": "https://s.shopee.com.br/W93rrZcaW",
+   "link": "https://s.shopee.com.br/4LLsMTFgwF",
    "rating": 5.0,
-   "sold": 5,
-   "category": "Geek"
-  },
-  {
-   "id": "54706324089",
-   "store": "shopee",
-   "name": "Camiseta Blusa Os Simpsons Homer e Marge 100% Algodao Casal Dupla",
-   "price": 28.11,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81zti-ml19ecbn5z4362",
-   "link": "https://s.shopee.com.br/A009BJzSJ4",
-   "rating": 4.9,
    "sold": 5,
    "category": "Geek"
   },
@@ -8676,19 +8687,30 @@
    "name": "Canecas colecionáveis Coleção bob esponja |Geek kit com 2 canecas Lula Molusco Sirigueijo",
    "price": 47.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mb-ml6kgxaftnnrab",
-   "link": "https://s.shopee.com.br/Lpdfa0jQ6",
+   "link": "https://s.shopee.com.br/5LEPYLJsN8",
    "rating": 4.8,
    "sold": 5,
    "category": "Geek"
   },
   {
-   "id": "58261319027",
+   "id": "22893191319",
    "store": "shopee",
-   "name": "Kit 2 Canecas Porcelana 170ml Bob Esponja Personagens Infantis Empilháveis Decorativas…",
-   "price": 50.79,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820mb-moo0ka319lvp92",
-   "link": "https://s.shopee.com.br/W93rt0659",
-   "rating": 4.5,
+   "name": "Caneca/Copo Rick and Morty - Rick Sanchez 3D Resina",
+   "price": 46.67,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lygpnwxcj2n9d3",
+   "link": "https://s.shopee.com.br/20xxaBg6XR",
+   "rating": 4.8,
+   "sold": 5,
+   "category": "Geek"
+  },
+  {
+   "id": "58262396296",
+   "store": "shopee",
+   "name": "Camiseta branca Personagens Sonic Variados Desenho Geek Gamer Estilo Unissex 100%…",
+   "price": 70.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mpdo2vl006bn84",
+   "link": "https://s.shopee.com.br/9V3vTFjmSQ",
+   "rating": 4.7,
    "sold": 5,
    "category": "Geek"
   },
@@ -8698,18 +8720,7 @@
    "name": "Chaveiro Brian Family Guy, Geek, Colecionável",
    "price": 19.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mv5jf6yhu32980",
-   "link": "https://s.shopee.com.br/2gDYRpNn2E",
-   "rating": 5.0,
-   "sold": 4,
-   "category": "Geek"
-  },
-  {
-   "id": "23199314820",
-   "store": "shopee",
-   "name": "Camiseta Experimento Rick And Morty Desenho Animação Camisa Basica e Oversized Unissex",
-   "price": 38.98,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8261l-mjq39dv7q8eccd",
-   "link": "https://s.shopee.com.br/7Afxo7f2WT",
+   "link": "https://s.shopee.com.br/8fUrWPUnhv",
    "rating": 5.0,
    "sold": 4,
    "category": "Geek"
@@ -8720,7 +8731,7 @@
    "name": "Camiseta Premium 100% Algodão South Park Men´s Desenho Básico Blusa Vintage Envio Rápido…",
    "price": 31.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mu6p5ent5i4hac",
-   "link": "https://s.shopee.com.br/5LEJclQ6Ao",
+   "link": "https://s.shopee.com.br/50bZ9idDUg",
    "rating": 5.0,
    "sold": 4,
    "category": "Geek"
@@ -8731,7 +8742,7 @@
    "name": "Caneca Morty Personagem Rick And Morty Bocão Com Boca Em Baixo Personalizado",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk40qm6y9pmrf8",
-   "link": "https://s.shopee.com.br/3qPVpzaTUi",
+   "link": "https://s.shopee.com.br/1qeXNsgjsU",
    "rating": 5.0,
    "sold": 4,
    "category": "Geek"
@@ -8742,40 +8753,7 @@
    "name": "Camiseta Unissex Premium De Algodão, Estampa Rick And Morty Quadrinhos Retrô, Cor Preta,…",
    "price": 29.39,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82599-mtovxeijr8qo81",
-   "link": "https://s.shopee.com.br/7fcEP2d8VU",
-   "rating": 5.0,
-   "sold": 4,
-   "category": "Geek"
-  },
-  {
-   "id": "23294255667",
-   "store": "shopee",
-   "name": "Caneca Os Simpsons Personalizada de Porcelana",
-   "price": 29.87,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mntco8orqww1fb",
-   "link": "https://s.shopee.com.br/8VBLOYnZCy",
-   "rating": 5.0,
-   "sold": 4,
-   "category": "Geek"
-  },
-  {
-   "id": "58222412397",
-   "store": "shopee",
-   "name": "Pote vaso quebrável Legend of Zelda Ocarina of Time Switch 2 Jogo Presente Link…",
-   "price": 102.94,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820li-mv7kh59fbldt29",
-   "link": "https://s.shopee.com.br/1W1fYtdupK",
-   "rating": 5.0,
-   "sold": 4,
-   "category": "Geek"
-  },
-  {
-   "id": "58254586027",
-   "store": "shopee",
-   "name": "Camiseta Masculina Bart Simpson Os Simpsons 100% Algodão Premium T-Shirt Camisa Homem",
-   "price": 27.06,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mka47kw2wo3m00",
-   "link": "https://s.shopee.com.br/1LiArOWRtb",
+   "link": "https://s.shopee.com.br/8poHikcE5l",
    "rating": 5.0,
    "sold": 4,
    "category": "Geek"
@@ -8792,12 +8770,23 @@
    "category": "Geek"
   },
   {
+   "id": "22393648025",
+   "store": "shopee",
+   "name": "Caneca Rick and Morty Com Cafe Sem Cafe Com Nome Caixa Personalizada",
+   "price": 19.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma4ydign448x58",
+   "link": "https://s.shopee.com.br/gSZzjlBFJ",
+   "rating": 5.0,
+   "sold": 4,
+   "category": "Geek"
+  },
+  {
    "id": "18597789102",
    "store": "shopee",
    "name": "Camiseta Modelo Novo Camisa Rick And Morty Exclusivo Granfina Shops Garanta a Já a Sua!",
    "price": 29.94,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz1pg4zb20t159",
-   "link": "https://s.shopee.com.br/8KrvCGab9o",
+   "link": "https://s.shopee.com.br/5VXpkcourJ",
    "rating": 4.8,
    "sold": 4,
    "category": "Geek"
@@ -8808,7 +8797,7 @@
    "name": "Caneca Personalizada Os Simpsons Varios Modelos",
    "price": 22.68,
    "image": "https://cf.shopee.com.br/file/1aa4b08c55413d05cd8b15b8be1e643c",
-   "link": "https://s.shopee.com.br/AKczZvgaUH",
+   "link": "https://s.shopee.com.br/8VBRK7iEKa",
    "rating": 4.8,
    "sold": 4,
    "category": "Geek"
@@ -8819,7 +8808,7 @@
    "name": "Camiseta Rick And Morty John Wick Unissex 100% Algodão Camisa Lançamento 2025 Plus Size…",
    "price": 29.94,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mjowou7lkbgg52",
-   "link": "https://s.shopee.com.br/AUwPmFSLlJ",
+   "link": "https://s.shopee.com.br/6L6wk9lkAY",
    "rating": 4.8,
    "sold": 4,
    "category": "Geek"
@@ -8830,7 +8819,7 @@
    "name": "Camiseta South Park Men's Desenho 1997 Kiss My Ass Frase Engraçada Camisa Premium Envio…",
    "price": 28.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-mculpfhu9yl0bb",
-   "link": "https://s.shopee.com.br/3qPVq0VoDh",
+   "link": "https://s.shopee.com.br/BWJOpvcIv",
    "rating": 4.8,
    "sold": 4,
    "category": "Geek"
@@ -8841,7 +8830,29 @@
    "name": "Camisa Camiseta Rick And Morty 100% Algodão Adulto e infantil Blusa unissex Envio rapido",
    "price": 35.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrhgdhvj2ntw16",
-   "link": "https://s.shopee.com.br/8KrzhPjub4",
+   "link": "https://s.shopee.com.br/4fyil5s5YK",
+   "rating": 4.8,
+   "sold": 4,
+   "category": "Geek"
+  },
+  {
+   "id": "54412568849",
+   "store": "shopee",
+   "name": "Camiseta Homem Aranha Longe Casa Camisa Traje 3d 2026 Manga Longa Cospaly Moda geek…",
+   "price": 59.46,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mpqo1ookmww05b",
+   "link": "https://s.shopee.com.br/9KkVGwkPnP",
+   "rating": 4.8,
+   "sold": 4,
+   "category": "Geek"
+  },
+  {
+   "id": "23794277329",
+   "store": "shopee",
+   "name": "Camiseta Premium South Park 1997 Killed Kenny Moda Desenho 100% Algodão Frases Meme",
+   "price": 28.76,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyd-mculp3i3tr2s8c",
+   "link": "https://s.shopee.com.br/20xxaCodaK",
    "rating": 4.8,
    "sold": 4,
    "category": "Geek"
@@ -8852,7 +8863,7 @@
    "name": "Camiseta Os Simpsons Masculina Desenho Animado Camisa Homer Simpson 100% Algodao Premium…",
    "price": 27.2,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258h-mra7inx77r44b3",
-   "link": "https://s.shopee.com.br/4B2MEbLf9O",
+   "link": "https://s.shopee.com.br/60U6LX9LYj",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
@@ -8863,7 +8874,7 @@
    "name": "Camiseta Os Simpsons Star Wars Luke Homer Leia Marge Darth Burns Blusa Camisa 100% Algodão",
    "price": 40.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825zv-mmhju4s9m136e0",
-   "link": "https://s.shopee.com.br/8poBnB3tfz",
+   "link": "https://s.shopee.com.br/3B9uyKK8Is",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
@@ -8880,23 +8891,12 @@
    "category": "Geek"
   },
   {
-   "id": "19599842478",
-   "store": "shopee",
-   "name": "Camiseta The Aliens Family Guy Futurama E.T. Paródia Blusa Camisa 100% Algodão",
-   "price": 42.35,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwe-mc63x5cz3wb2ae",
-   "link": "https://s.shopee.com.br/7pvebLq2rz",
-   "rating": 5.0,
-   "sold": 3,
-   "category": "Geek"
-  },
-  {
    "id": "23799132019",
    "store": "shopee",
    "name": "Camiseta Básica Bender v01 Futurama",
    "price": 39.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgpjvtxq8dfp69",
-   "link": "https://s.shopee.com.br/8poBnBmEqH",
+   "link": "https://s.shopee.com.br/80FAjE5nWN",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
@@ -8907,18 +8907,18 @@
    "name": "Camiseta Basica e OVERSIZED SuicideBoys South Park Dupla Americana Hip Hop Unissex",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1stsf5ghzwo9a",
-   "link": "https://s.shopee.com.br/3g65dhWRYe",
+   "link": "https://s.shopee.com.br/1CtCWwFds",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
   },
   {
-   "id": "22393648025",
+   "id": "23294255667",
    "store": "shopee",
-   "name": "Caneca Rick and Morty Com Cafe Sem Cafe Com Nome Caixa Personalizada",
-   "price": 19.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma4ydign448x58",
-   "link": "https://s.shopee.com.br/3LTFF4cNVf",
+   "name": "Caneca Os Simpsons Personalizada de Porcelana",
+   "price": 29.87,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mntco8orqww1fb",
+   "link": "https://s.shopee.com.br/80FAjCk8LX",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
@@ -8929,7 +8929,7 @@
    "name": "Camiseta Rick and Morty Lançamento Mini-Serie Camisa 100% Algodão Confortável Masculina…",
    "price": 33.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mukbpdot0h6pb6",
-   "link": "https://s.shopee.com.br/907bzUY3ns",
+   "link": "https://s.shopee.com.br/7VIu8IhInd",
    "rating": 5.0,
    "sold": 3,
    "category": "Geek"
@@ -8946,56 +8946,12 @@
    "category": "Geek"
   },
   {
-   "id": "23099021896",
-   "store": "shopee",
-   "name": "Camiseta Hollow Knight Unissex Jogo Indie Geek Streetwear Vintage Algodão Premium Envio…",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825ar-mfu23vnwagwff9",
-   "link": "https://s.shopee.com.br/6VQJtjvCY0",
-   "rating": 4.9,
-   "sold": 3,
-   "category": "Geek"
-  },
-  {
-   "id": "22897283077",
-   "store": "shopee",
-   "name": "Camiseta Rick And Morty Desenho Série Personagem Camisa Básica 100% Algodão Várias Cores…",
-   "price": 27.93,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqchgw0ocjkv86",
-   "link": "https://s.shopee.com.br/8VBLOZZxor",
-   "rating": 4.9,
-   "sold": 3,
-   "category": "Geek"
-  },
-  {
    "id": "18399208440",
    "store": "shopee",
    "name": "Camiseta Bart Simpson Desenho Os Simpsons 100% Algodão P ao GG e Opção Lisa Preta",
    "price": 23.63,
    "image": "https://cf.shopee.com.br/file/sg-11134207-7renp-m2jy325thtec8a",
-   "link": "https://s.shopee.com.br/LpdfYaFvV",
-   "rating": 4.8,
-   "sold": 3,
-   "category": "Geek"
-  },
-  {
-   "id": "23494177196",
-   "store": "shopee",
-   "name": "[Camiseta Premium em Algodão Puro]SISI Camiseta Basica Algodao South Park Banda Eric…",
-   "price": 44.92,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1v-mbgkvesc2pg6e7",
-   "link": "https://s.shopee.com.br/3B9p2mYLZd",
-   "rating": 4.8,
-   "sold": 3,
-   "category": "Geek"
-  },
-  {
-   "id": "54412568849",
-   "store": "shopee",
-   "name": "Camiseta Homem Aranha Longe Casa Camisa Traje 3d 2026 Manga Longa Cospaly Moda geek…",
-   "price": 59.46,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mpqo1ookmww05b",
-   "link": "https://s.shopee.com.br/9KkVGwkPnP",
+   "link": "https://s.shopee.com.br/4qI8xODmvM",
    "rating": 4.8,
    "sold": 3,
    "category": "Geek"
@@ -9006,7 +8962,7 @@
    "name": "Caneca Desenho - Rick And Morty #8",
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j641jutds2d5",
-   "link": "https://s.shopee.com.br/3B9p2ld0qW",
+   "link": "https://s.shopee.com.br/2VuEB6eCWY",
    "rating": 4.8,
    "sold": 3,
    "category": "Geek"
@@ -9028,7 +8984,7 @@
    "name": "Camiseta Masculina Algodão Tradicional, Adulto, Infantil Os Simpsons",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258t-metz717m9oua5c",
-   "link": "https://s.shopee.com.br/1W1b3hVoYc",
+   "link": "https://s.shopee.com.br/3LTLAdJUxx",
    "rating": 4.8,
    "sold": 3,
    "category": "Geek"
@@ -9039,18 +8995,29 @@
    "name": "Kit 20 Canecas Adesivadas do Bob Esponja e Patrick para Festas Lembrancinhas de…",
    "price": 36.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mieqzq2jwvsx35",
-   "link": "https://s.shopee.com.br/9fNImjRCTm",
+   "link": "https://s.shopee.com.br/6q3DL6EAKJ",
    "rating": 4.7,
    "sold": 3,
    "category": "Geek"
   },
   {
-   "id": "23098953522",
+   "id": "19599842478",
    "store": "shopee",
-   "name": "TOP SUPER Kit canecas Bob Esponja NÃO É ADESIVO Polímero plástico NÃO QUEBRA…",
-   "price": 45.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbfzf5d1c05bf",
-   "link": "https://s.shopee.com.br/1BOkf6xYjD",
+   "name": "Camiseta The Aliens Family Guy Futurama E.T. Paródia Blusa Camisa 100% Algodão",
+   "price": 42.35,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwe-mc63x5cz3wb2ae",
+   "link": "https://s.shopee.com.br/5frFwrPQl1",
+   "rating": 5.0,
+   "sold": 2,
+   "category": "Geek"
+  },
+  {
+   "id": "58254586027",
+   "store": "shopee",
+   "name": "Camiseta Masculina Bart Simpson Os Simpsons 100% Algodão Premium T-Shirt Camisa Homem",
+   "price": 27.06,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mka47kw2wo3m00",
+   "link": "https://s.shopee.com.br/3qPblYHax4",
    "rating": 5.0,
    "sold": 2,
    "category": "Geek"
@@ -9061,18 +9028,7 @@
    "name": "Kit 6 a 30 Canecas plastica 390 ml Bob Esponja Patrick Adesivada – Lembrancinha de…",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mu9n1edhjhfnda",
-   "link": "https://s.shopee.com.br/20xreduO2S",
-   "rating": 5.0,
-   "sold": 2,
-   "category": "Geek"
-  },
-  {
-   "id": "58268039169",
-   "store": "shopee",
-   "name": "Camiseta Estampada Carros Sally McQueen Matte T-shirt Desenho Animado Cars Camisa Geek…",
-   "price": 29.94,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-82580-mt2o6n27hfkad4",
-   "link": "https://s.shopee.com.br/A00C4AhsRb",
+   "link": "https://s.shopee.com.br/6L6wkBG4LM",
    "rating": 5.0,
    "sold": 2,
    "category": "Geek"
@@ -9083,7 +9039,7 @@
    "name": "Camiseta/camisa Infantil/Juvenil Os Simpsons Bart Simpson Em Algodão",
    "price": 29.95,
    "image": "https://cf.shopee.com.br/file/br-11134201-820ls-mqye7ugqaxvp2e",
-   "link": "https://s.shopee.com.br/20xrecTuXn",
+   "link": "https://s.shopee.com.br/4VfIYmF3bG",
    "rating": 5.0,
    "sold": 2,
    "category": "Geek"
@@ -9105,7 +9061,7 @@
    "name": "Camisa Os Simpsons Homer Poderoso Chefão Blusa Camiseta de Séries 100% Algodão",
    "price": 42.35,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvx-mc0t9radsthqad",
-   "link": "https://s.shopee.com.br/1BOkf5X5Ei",
+   "link": "https://s.shopee.com.br/50bZ9hD9aR",
    "rating": 5.0,
    "sold": 2,
    "category": "Geek"
@@ -9116,7 +9072,18 @@
    "name": "Caneca Family Guy Uma Familia Da Pesada - Xícara Personalizada 325ML Porcelana Cerâmica",
    "price": 31.79,
    "image": "https://cf.shopee.com.br/file/9180fdb4bd8a965eb717b943862927cc",
-   "link": "https://s.shopee.com.br/8AYUzuGvYW",
+   "link": "https://s.shopee.com.br/5frFwqhQvS",
+   "rating": 4.9,
+   "sold": 2,
+   "category": "Geek"
+  },
+  {
+   "id": "23099021896",
+   "store": "shopee",
+   "name": "Camiseta Hollow Knight Unissex Jogo Indie Geek Streetwear Vintage Algodão Premium Envio…",
+   "price": 29.9,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825ar-mfu23vnwagwff9",
+   "link": "https://s.shopee.com.br/6VQJtjvCY0",
    "rating": 4.9,
    "sold": 2,
    "category": "Geek"
@@ -9127,18 +9094,7 @@
    "name": "Moletom Canguru Os Simpsons Homer Mafioso Chefão Camisa Frente E Verso Desenho",
    "price": 75.45,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8261x-mkojbw23pedef1",
-   "link": "https://s.shopee.com.br/2BHHqvTHCo",
-   "rating": 4.9,
-   "sold": 2,
-   "category": "Geek"
-  },
-  {
-   "id": "18899188873",
-   "store": "shopee",
-   "name": "Caneca Porcelana S Rick And Morty Rym Rick E Morty Serie S 325ml - Presente Personalizado",
-   "price": 29.9,
-   "image": "https://cf.shopee.com.br/file/br-11134201-7r98o-m00hzjgthoo510",
-   "link": "https://s.shopee.com.br/30qOqSdeBV",
+   "link": "https://s.shopee.com.br/40j1xrGxc9",
    "rating": 4.9,
    "sold": 2,
    "category": "Geek"
@@ -9149,8 +9105,30 @@
    "name": "Camiseta Rick And Morty Desenho Cientista Blusa 100% Algodão Unissex ENTREGA RÁPIDA",
    "price": 28.93,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8261m-mle3izzwf5zc27",
-   "link": "https://s.shopee.com.br/AAJZNdTcRH",
+   "link": "https://s.shopee.com.br/6VQMwSl6pb",
    "rating": 4.9,
+   "sold": 2,
+   "category": "Geek"
+  },
+  {
+   "id": "58203702867",
+   "store": "shopee",
+   "name": "Camiseta Premium 100%Algodão Thundercats Lion Olho De Tandera Desenhos Geek Streetwear…",
+   "price": 28.61,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-8261c-mjq5hd6drz7q66",
+   "link": "https://s.shopee.com.br/7pvhUBq7qO",
+   "rating": 4.9,
+   "sold": 2,
+   "category": "Geek"
+  },
+  {
+   "id": "23494177196",
+   "store": "shopee",
+   "name": "[Camiseta Premium em Algodão Puro]SISI Camiseta Basica Algodao South Park Banda Eric…",
+   "price": 44.92,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-7ra1v-mbgkvesc2pg6e7",
+   "link": "https://s.shopee.com.br/2BHNmVo0FN",
+   "rating": 4.8,
    "sold": 2,
    "category": "Geek"
   },
@@ -9160,18 +9138,7 @@
    "name": "Caneca Blue Lock Arte Exclusiva | Anime Otaku Geek | 325 ML | Porcelana ou Plástico",
    "price": 18.2,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mqw3f7z6apz942",
-   "link": "https://s.shopee.com.br/907bzVkr6t",
-   "rating": 4.8,
-   "sold": 2,
-   "category": "Geek"
-  },
-  {
-   "id": "23794277329",
-   "store": "shopee",
-   "name": "Camiseta Premium South Park 1997 Killed Kenny Moda Desenho 100% Algodão Frases Meme",
-   "price": 28.76,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyd-mculp3i3tr2s8c",
-   "link": "https://s.shopee.com.br/30qOqTYyua",
+   "link": "https://s.shopee.com.br/8Ks17rcqBg",
    "rating": 4.8,
    "sold": 2,
    "category": "Geek"
@@ -9204,7 +9171,7 @@
    "name": "Camiseta Bender Futurama Star Wars Geek Nerd Séries",
    "price": 49.9,
    "image": "https://cf.shopee.com.br/file/br-11134201-23020-b1ixvwxpxzmv06",
-   "link": "https://s.shopee.com.br/8AYUzxomCD",
+   "link": "https://s.shopee.com.br/8fUrWS3GAZ",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9215,7 +9182,7 @@
    "name": "Camiseta Masculina Treehouse Of Horror Os Simpsons Estampa Árvore Assombrada Confortável…",
    "price": 46.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82598-mu1uppmbv5dt00",
-   "link": "https://s.shopee.com.br/4VfCdDKOTQ",
+   "link": "https://s.shopee.com.br/5frFwvAcEd",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9232,12 +9199,23 @@
    "category": "Geek"
   },
   {
+   "id": "23098953522",
+   "store": "shopee",
+   "name": "TOP SUPER Kit canecas Bob Esponja NÃO É ADESIVO Polímero plástico NÃO QUEBRA…",
+   "price": 45.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbfzf5d1c05bf",
+   "link": "https://s.shopee.com.br/7VIu8KBcyV",
+   "rating": 5.0,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
    "id": "8157663678",
    "store": "shopee",
    "name": "Caneca Family Guy 325ml",
    "price": 34.83,
    "image": "https://cf.shopee.com.br/file/b537fa6417d41c3e21d79816df43f707",
-   "link": "https://s.shopee.com.br/7Afxo4XnSf",
+   "link": "https://s.shopee.com.br/7Ag3jbtOGF",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9248,7 +9226,18 @@
    "name": "Camiseta Masculina Estampa Personagens Rick and Morty Moderna Confortável Atemporal…",
    "price": 46.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b4-mqh4fhl20poh84",
-   "link": "https://s.shopee.com.br/9fNImiVWSC",
+   "link": "https://s.shopee.com.br/4LLsMTtMEE",
+   "rating": 5.0,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
+   "id": "46402205288",
+   "store": "shopee",
+   "name": "Chaveiro Kiko Quico Desenho 3D Premium Grande Emborrachado Resistente Colecionável…",
+   "price": 22.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mv87mruid0xv98",
+   "link": "https://s.shopee.com.br/8fUrWUB76U",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9259,7 +9248,7 @@
    "name": "Caneca Xícara Cerâmica Os Simpsons Homer Presente Oferta",
    "price": 39.92,
    "image": "https://cf.shopee.com.br/file/sg-11134201-23020-p9lg7zcf3tnvc3",
-   "link": "https://s.shopee.com.br/80F7gSYdBE",
+   "link": "https://s.shopee.com.br/5qAg9DsNkK",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9270,7 +9259,7 @@
    "name": "Camiseta Futurama Bender Kill All Humans Desenho Blusa Camisa 100% Algodão",
    "price": 39.56,
    "image": "https://cf.shopee.com.br/file/sg-11134201-820m6-mndc84if864g3d",
-   "link": "https://s.shopee.com.br/8KrvCGo8rG",
+   "link": "https://s.shopee.com.br/9pgouayono",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9292,7 +9281,7 @@
    "name": "[Camiseta Premium em Algodão Puro]SISI Camiseta Banda Metalica Rock Desenho Versao South…",
    "price": 44.92,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258a-mg1wenzbt5hp43",
-   "link": "https://s.shopee.com.br/2gDYRraFaY",
+   "link": "https://s.shopee.com.br/1qeXNtpGvP",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9303,7 +9292,18 @@
    "name": "Caneca Os Simpsons Personalizada C/ Nome + Caixa Presente - Xícara 325ML Porcelana",
    "price": 27.9,
    "image": "https://cf.shopee.com.br/file/fdaaa2ef924e78a54775b1967fe6233d",
-   "link": "https://s.shopee.com.br/2BHJRoYSWS",
+   "link": "https://s.shopee.com.br/6L6wk8qTjN",
+   "rating": 5.0,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
+   "id": "10723840037",
+   "store": "shopee",
+   "name": "Caneca Family Guy Uma Familia Da Pesada - Xícara Personalizada 325ML Porcelana Cerâmica…",
+   "price": 25.79,
+   "image": "https://cf.shopee.com.br/file/9d2ec5da3527a1a2fbebbb7f07e520c2",
+   "link": "https://s.shopee.com.br/9KkYJal8rs",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9314,7 +9314,7 @@
    "name": "[Camiseta Premium em Algodão Puro]GXG Camiseta Natal em Família Os Simpsons Camisa…",
    "price": 44.38,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825aa-mtojnvs00iyyd4",
-   "link": "https://s.shopee.com.br/BWDTFatGU",
+   "link": "https://s.shopee.com.br/5AuzM0CWFS",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9325,7 +9325,7 @@
    "name": "[Camiseta Premium em Algodão Puro]TT Camiseta Algodão Unissex Tshirt System of a Down…",
    "price": 44.38,
    "image": "https://cf.shopee.com.br/file/sg-11134201-81zvb-mj3xdft7qgavd0",
-   "link": "https://s.shopee.com.br/2qWyeAZcFb",
+   "link": "https://s.shopee.com.br/2LanyonMuQ",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9336,7 +9336,18 @@
    "name": "Caneca Mágica Rick and Morty",
    "price": 51.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lr-murj43gjj56q8d",
-   "link": "https://s.shopee.com.br/4VfCdDXw8u",
+   "link": "https://s.shopee.com.br/1BOqaejHEQ",
+   "rating": 5.0,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
+   "id": "58268039169",
+   "store": "shopee",
+   "name": "Camiseta Estampada Carros Sally McQueen Matte T-shirt Desenho Animado Cars Camisa Geek…",
+   "price": 29.94,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-82580-mt2o6n27hfkad4",
+   "link": "https://s.shopee.com.br/A00C4AhsRb",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9347,7 +9358,7 @@
    "name": "Camiseta Básica Desenho South Park Camisa 100% Algodão Streetwear Temos Plus Size…",
    "price": 23.63,
    "image": "https://cf.shopee.com.br/file/br-11134211-81z1k-meu5ojhqdgqr25",
-   "link": "https://s.shopee.com.br/70MXbpJknE",
+   "link": "https://s.shopee.com.br/gSZzktiHw",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9391,18 +9402,7 @@
    "name": "Camiseta Rick And Morty Cores Neon Luz Negra( Verde, Amarela, Pink )100%Algodão estampa…",
    "price": 29.95,
    "image": "https://cf.shopee.com.br/file/sg-11134201-823p8-monzhx9ddouk04",
-   "link": "https://s.shopee.com.br/A009BKUFmE",
-   "rating": 5.0,
-   "sold": 1,
-   "category": "Geek"
-  },
-  {
-   "id": "58203702867",
-   "store": "shopee",
-   "name": "Camiseta Premium 100%Algodão Thundercats Lion Olho De Tandera Desenhos Geek Streetwear…",
-   "price": 28.61,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-8261c-mjq5hd6drz7q66",
-   "link": "https://s.shopee.com.br/7pvhUBq7qO",
+   "link": "https://s.shopee.com.br/40j1xrucu8",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9424,7 +9424,7 @@
    "name": "Caneca Bocão Os Simpsons Homer Bart Marge Porcelana 325ml – Divirta-se com estilo!",
    "price": 35.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mmgajvut88w684",
-   "link": "https://s.shopee.com.br/9AR2Bml1rA",
+   "link": "https://s.shopee.com.br/A00F6scWHz",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9446,18 +9446,7 @@
    "name": "ADESIVO DTF UV OS SIMPSONS PARA CANECA BOCÃO 19X9CM",
    "price": 17.5,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82587-mrj37wyg1z47ab",
-   "link": "https://s.shopee.com.br/80F4ndpTDv",
-   "rating": 5.0,
-   "sold": 1,
-   "category": "Geek"
-  },
-  {
-   "id": "58222926855",
-   "store": "shopee",
-   "name": "Caneca Picles Rick Rick and Morty",
-   "price": 39.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mvgkj71p3gn61c",
-   "link": "https://s.shopee.com.br/4B2MEbZCos",
+   "link": "https://s.shopee.com.br/AAJfJBbsx0",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9468,7 +9457,7 @@
    "name": "Camiseta Inspector Bender - Futurama 100% Algodão Unissex",
    "price": 34.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mrz2tza6bsp0dc",
-   "link": "https://s.shopee.com.br/907bzUlbVK",
+   "link": "https://s.shopee.com.br/9AR87N1M9c",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9479,7 +9468,7 @@
    "name": "Camiseta Futurama Geek Serie Animada Ciencia Ficcao Camisa Preta Unissex Masculina…",
    "price": 65.9,
    "image": "https://cf.shopee.com.br/file/br-11134275-820li-mv9ny07s1zwh9d",
-   "link": "https://s.shopee.com.br/80F4nepPXA",
+   "link": "https://s.shopee.com.br/907hv41zUb",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9501,7 +9490,7 @@
    "name": "Caneca Os Simpsons Vários Modelos",
    "price": 20.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lf0at4nwdjxb9a",
-   "link": "https://s.shopee.com.br/9AR54bUBoR",
+   "link": "https://s.shopee.com.br/6AnWXpr74M",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9512,7 +9501,7 @@
    "name": "Camiseta Special Delivery Fry - Futurama 100% Algodão Unissex",
    "price": 34.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lz-mrz2ib2lzldz6c",
-   "link": "https://s.shopee.com.br/9AR2BnkyAN",
+   "link": "https://s.shopee.com.br/8poHil2cpa",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9523,7 +9512,7 @@
    "name": "Camiseta Bar do Moes Os Simpsons Blusa Camisa Filmes e Séries 100% Algodão",
    "price": 42.58,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824iz-mfkgv5kuwo3y9f",
-   "link": "https://s.shopee.com.br/115KSmXiZh",
+   "link": "https://s.shopee.com.br/5VXpkcBFZY",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9532,9 +9521,9 @@
    "id": "58262457876",
    "store": "shopee",
    "name": "Mini Boneco Family Guy Bloco de Construção Peter Stewie Quagmire e Outros",
-   "price": 18.9,
+   "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mwroqnryk83k53",
-   "link": "https://s.shopee.com.br/70MXbm3ITm",
+   "link": "https://s.shopee.com.br/4fyil1y2F7",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9545,7 +9534,7 @@
    "name": "Camisa Os Simpsons Homer Cerveja Blusa Camiseta de Séries 100% Algodão",
    "price": 40.76,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyt-mc0t7rm8rayhbf",
-   "link": "https://s.shopee.com.br/2Lai3ESdrp",
+   "link": "https://s.shopee.com.br/4B2SAAGKHA",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9578,7 +9567,7 @@
    "name": "Caneca De Chopp Duff Beer Barney Os Simpsons Vidro 475ml Copo Cerveja Personalizado",
    "price": 44.9,
    "image": "https://cf.shopee.com.br/file/br-11134201-23010-adlayomaddmvba",
-   "link": "https://s.shopee.com.br/907esIUp9O",
+   "link": "https://s.shopee.com.br/60U6LWrkPL",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9589,7 +9578,7 @@
    "name": "Caneca Desenho - Rick And Morty #4",
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j641junria08",
-   "link": "https://s.shopee.com.br/3B9rvaZ1pM",
+   "link": "https://s.shopee.com.br/BWJOon5GG",
    "rating": 5.0,
    "sold": 1,
    "category": "Geek"
@@ -9600,7 +9589,29 @@
    "name": "Caneca Porcelana os simpsons personalizada com nome",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/a41535c6e394ec849ff8b9828c2244f3",
-   "link": "https://s.shopee.com.br/907bzTlfC9",
+   "link": "https://s.shopee.com.br/9pgouZd9cy",
+   "rating": 4.9,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
+   "id": "22897283077",
+   "store": "shopee",
+   "name": "Camiseta Rick And Morty Desenho Série Personagem Camisa Básica 100% Algodão Várias Cores…",
+   "price": 27.93,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqchgw0ocjkv86",
+   "link": "https://s.shopee.com.br/5frFwvoHWM",
+   "rating": 4.9,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
+   "id": "18899188873",
+   "store": "shopee",
+   "name": "Caneca Porcelana S Rick And Morty Rym Rick E Morty Serie S 325ml - Presente Personalizado",
+   "price": 27.81,
+   "image": "https://cf.shopee.com.br/file/br-11134201-7r98o-m00hzjgthoo510",
+   "link": "https://s.shopee.com.br/2LanyneprX",
    "rating": 4.9,
    "sold": 1,
    "category": "Geek"
@@ -9622,7 +9633,7 @@
    "name": "Camiseta Peter Griffin Family Guy Familia da Pesada Geek 2",
    "price": 36.93,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdxh-mc9katptrb75d1",
-   "link": "https://s.shopee.com.br/9KkSO3hDPd",
+   "link": "https://s.shopee.com.br/6L6wk5MtPD",
    "rating": 4.8,
    "sold": 1,
    "category": "Geek"
@@ -9633,7 +9644,7 @@
    "name": "Caneca os simpsons, homer, bart, the simpsons personalizada presente, aniversário,…",
    "price": 42.08,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824g8-mfcmia39lhcf17",
-   "link": "https://s.shopee.com.br/8KrvCFoCXx",
+   "link": "https://s.shopee.com.br/AUwVhnacH2",
    "rating": 4.8,
    "sold": 1,
    "category": "Geek"
@@ -9644,7 +9655,7 @@
    "name": "Camiseta Frente e Verso Flaming Moes Os Simpsons Camisa de Séries 100% Algodão",
    "price": 41.32,
    "image": "https://cf.shopee.com.br/file/sg-11134201-823qf-mokf7hedjrpr2c",
-   "link": "https://s.shopee.com.br/1CnGwbWbT",
+   "link": "https://s.shopee.com.br/4fyil5EQGL",
    "rating": 4.8,
    "sold": 1,
    "category": "Geek"
@@ -9655,7 +9666,7 @@
    "name": "Camisa Amigos Bebendo Cerveja Homer Moes Lenny Barney Carl Os Simpsons Blusa Camiseta de…",
    "price": 42.35,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824io-me8w08vi0hs41f",
-   "link": "https://s.shopee.com.br/2Vu8FXS0Wq",
+   "link": "https://s.shopee.com.br/3g6BZFIEI3",
    "rating": 4.7,
    "sold": 1,
    "category": "Geek"
@@ -9672,12 +9683,23 @@
    "category": "Geek"
   },
   {
+   "id": "22798862170",
+   "store": "shopee",
+   "name": "Camiseta Premium South Park Suicide Boys Camisa 100% Algodão Moda Envio Rápido…",
+   "price": 28.76,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824hy-me5s9kwr8hz6a4",
+   "link": "https://s.shopee.com.br/1gL7BapuGM",
+   "rating": 4.6,
+   "sold": 1,
+   "category": "Geek"
+  },
+  {
    "id": "23297435943",
    "store": "shopee",
    "name": "Camiseta-Camisa Family Guy Blusa unissex e Babylook Plus Size 100% algodão T-shirt…",
    "price": 36.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltmgmxopmznj93",
-   "link": "https://s.shopee.com.br/9V3saMga4e",
+   "link": "https://s.shopee.com.br/6VQMwOMG4E",
    "rating": 4.5,
    "sold": 1,
    "category": "Geek"
@@ -9688,7 +9710,7 @@
    "name": "Caneca Porcelana Os Simpsons - Bart",
    "price": 29.67,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62cp6f5rliq57",
-   "link": "https://s.shopee.com.br/1gL2qtaMXL",
+   "link": "https://s.shopee.com.br/6VQMwRpqOO",
    "rating": null,
    "sold": 1,
    "category": "Geek"
@@ -9699,7 +9721,7 @@
    "name": "Caneca Personagens Os Simpsons",
    "price": 28.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-22100-ry8577cbz0iv42",
-   "link": "https://s.shopee.com.br/1LiCSHbdDF",
+   "link": "https://s.shopee.com.br/9V3yVxeQIw",
    "rating": null,
    "sold": 1,
    "category": "Geek"
@@ -9710,7 +9732,7 @@
    "name": "CANECA OS SIMPSONS SR FLANDERS COLEÇÃO",
    "price": 19.0,
    "image": "https://cf.shopee.com.br/file/787ef1d6ce10d68944cddb4416e90b37",
-   "link": "https://s.shopee.com.br/1qeT3CZjCM",
+   "link": "https://s.shopee.com.br/9KkYJef3dv",
    "rating": null,
    "sold": 1,
    "category": "Geek"
@@ -9721,7 +9743,7 @@
    "name": "Camisa Bender Futurama Meme Esferas Do Dragão Desenho Camiseta Unissex Oversized Algodão",
    "price": 38.43,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82603-mjsfbb8wk5c6f7",
-   "link": "https://s.shopee.com.br/8AYWar24Pc",
+   "link": "https://s.shopee.com.br/115QOMWRjI",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9743,7 +9765,7 @@
    "name": "Placa Decorativa MDF Uma Família da Pesada Quadro Parede Decoração",
    "price": 15.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mnynp0k9wpvlfa",
-   "link": "https://s.shopee.com.br/AAJZNc81bg",
+   "link": "https://s.shopee.com.br/8Ks17o9bAm",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9754,7 +9776,7 @@
    "name": "Camiseta Rick e Morty Futurama Camisa Algodão Rick Bender Genio Bebado Camisa Criativa…",
    "price": 34.78,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzi5njmddsph5c",
-   "link": "https://s.shopee.com.br/6fjhDCuUEm",
+   "link": "https://s.shopee.com.br/7VIu8J7hXC",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9771,23 +9793,12 @@
    "category": "Geek"
   },
   {
-   "id": "46402205288",
-   "store": "shopee",
-   "name": "Chaveiro Kiko Quico Desenho 3D Premium Grande Emborrachado Resistente Colecionável…",
-   "price": 22.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mv87mruid0xv98",
-   "link": "https://s.shopee.com.br/7KzO0SZXce",
-   "rating": 5.0,
-   "sold": null,
-   "category": "Geek"
-  },
-  {
    "id": "41704566112",
    "store": "shopee",
    "name": "Chaveiro KIKO Quico Desenho 3D Premium Boneco Turma do Chaves Grande Emborrachado…",
    "price": 23.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mv92pqakh2ps60",
-   "link": "https://s.shopee.com.br/7VIoClYuHh",
+   "link": "https://s.shopee.com.br/8poHinATlX",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9798,7 +9809,7 @@
    "name": "Quadro Poster Moldura Uma Família Da Pesada Star Wars Parodia A3",
    "price": 69.99,
    "image": "https://cf.shopee.com.br/file/5a183fae780bac0abfbc0eb14e08bba7",
-   "link": "https://s.shopee.com.br/9pgiz09IHa",
+   "link": "https://s.shopee.com.br/9V3yVx59nv",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9820,7 +9831,7 @@
    "name": "FUNKO POP TELEVISION FAMILY GUY - STEWIE GRIFFIN 1943 NOVO ORIGINAL",
    "price": 149.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-ms5wl02azdaecb",
-   "link": "https://s.shopee.com.br/7VIoChnrNT",
+   "link": "https://s.shopee.com.br/2qX4ZgdOco",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9831,7 +9842,7 @@
    "name": "Camiseta Camisa Family Guy Infantil e Adulta Blusa unissex 100% algodão 30.1 Varias…",
    "price": 36.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltmfuq3hzi953d",
-   "link": "https://s.shopee.com.br/115KSkCwJy",
+   "link": "https://s.shopee.com.br/6AnWXmNWk8",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9842,7 +9853,7 @@
    "name": "Caneca Family Guy Copo Xicara Personalizada Porcelana",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lupxg5pcjvc5fe",
-   "link": "https://s.shopee.com.br/8KrvCDTM60",
+   "link": "https://s.shopee.com.br/6L6wk4wYx8",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9859,23 +9870,12 @@
    "category": "Geek"
   },
   {
-   "id": "10723840037",
-   "store": "shopee",
-   "name": "Caneca Family Guy Uma Familia Da Pesada - Xícara Personalizada 325ML Porcelana Cerâmica…",
-   "price": 25.79,
-   "image": "https://cf.shopee.com.br/file/9d2ec5da3527a1a2fbebbb7f07e520c2",
-   "link": "https://s.shopee.com.br/9fNImfOHOO",
-   "rating": 5.0,
-   "sold": null,
-   "category": "Geek"
-  },
-  {
    "id": "8251204823",
    "store": "shopee",
    "name": "Caneca Os Simpsons - Xícara Personalizada 325ML Porcelana Cerâmica 100% AAA Cozinha…",
    "price": 31.79,
    "image": "https://cf.shopee.com.br/file/1eb9e1a8231dc981a3cb5963ee4b824a",
-   "link": "https://s.shopee.com.br/A00C48R17g",
+   "link": "https://s.shopee.com.br/7pvkWtklgm",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9908,7 +9908,7 @@
    "name": "Camiseta Homer Na Cerveja Desenho Os Simpsons Camisa 100%Algodão",
    "price": 23.3,
    "image": "https://cf.shopee.com.br/file/sg-11134207-7reoo-m2jq8arnsyr0f7",
-   "link": "https://s.shopee.com.br/gSU4AYzFf",
+   "link": "https://s.shopee.com.br/5LEPYJBsuX",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9919,7 +9919,7 @@
    "name": "Camiseta Masculina/Feminina Basica Treino / Family Guy / Academia Unissex Camisa Malha…",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lj7evm9mmuyd88",
-   "link": "https://s.shopee.com.br/A009BHeg3p",
+   "link": "https://s.shopee.com.br/7Ag3jcJiiQ",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9930,7 +9930,18 @@
    "name": "Caneca Homer Sapiens - Os Simpsons",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/3bef4a922ab1d9a889e37dd06601a60b",
-   "link": "https://s.shopee.com.br/9V3vTDSv8f",
+   "link": "https://s.shopee.com.br/70MdXMnwNh",
+   "rating": 5.0,
+   "sold": null,
+   "category": "Geek"
+  },
+  {
+   "id": "58222926855",
+   "store": "shopee",
+   "name": "Caneca Picles Rick Rick and Morty",
+   "price": 39.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mvgkj71p3gn61c",
+   "link": "https://s.shopee.com.br/W99nQloaM",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9941,7 +9952,7 @@
    "name": "Funko Pop Stewie Griffin 1943 Family Guy",
    "price": 179.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqxp7kr4sdmv43",
-   "link": "https://s.shopee.com.br/70MXbmplOO",
+   "link": "https://s.shopee.com.br/2gDeNNe1xn",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9952,7 +9963,7 @@
    "name": "Caneca Rick and Morty - Desenho Geek | Porcelana 325ml",
    "price": 29.89,
    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjotrcixa5mp33",
-   "link": "https://s.shopee.com.br/40iw2IZq9r",
+   "link": "https://s.shopee.com.br/1CtCVnibF",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9963,7 +9974,7 @@
    "name": "Camisetas South Park Kenny Live Die Repeat Desenhos",
    "price": 48.0,
    "image": "https://cf.shopee.com.br/file/0bfeeb009d64806bef5a8c4fc884f12b",
-   "link": "https://s.shopee.com.br/50bTE9RMr2",
+   "link": "https://s.shopee.com.br/2VuEB7mjZT",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9974,7 +9985,7 @@
    "name": "Caneca personalizada RICK AND MORTY - I'm Sorry But Your Opinion Means Very Little To Me…",
    "price": 35.06,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr6297iidb7xab",
-   "link": "https://s.shopee.com.br/4fycpWXIo3",
+   "link": "https://s.shopee.com.br/AUwVho9kIM",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -9985,7 +9996,7 @@
    "name": "Caneca Os Simpsons Porcelana Personalizada Frases",
    "price": 26.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0n6khla1pcw54",
-   "link": "https://s.shopee.com.br/1W1ceaazsG",
+   "link": "https://s.shopee.com.br/9fNOiGdmxx",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10018,7 +10029,7 @@
    "name": "Boneco Articulado Action Figure Mezco Toyz Family Guy - Brian Griffin - Família da Pesada",
    "price": 279.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mlphfy8ocj5x1f",
-   "link": "https://s.shopee.com.br/80F4ndYHgo",
+   "link": "https://s.shopee.com.br/4LLsMPzIv9",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10027,9 +10038,9 @@
    "id": "19099182812",
    "store": "shopee",
    "name": "Caneca Porcelana Porcelana Family Guy Stewie Los Odio A Todos, En Caja 325ml - Presente…",
-   "price": 29.9,
+   "price": 27.81,
    "image": "https://cf.shopee.com.br/file/br-11134201-7r98o-m00hvj9gimo14d",
-   "link": "https://s.shopee.com.br/AUwPmCL6hV",
+   "link": "https://s.shopee.com.br/AKd5VQhKq2",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10040,7 +10051,7 @@
    "name": "Caneca de Porcelana Family Guy - Stewie e Brian Cozinha Decoração",
    "price": 34.9,
    "image": "https://cf.shopee.com.br/file/1b05b0a3a97c6121286a752e0d7c9910",
-   "link": "https://s.shopee.com.br/9KkSO3PY4M",
+   "link": "https://s.shopee.com.br/9fNOiCjsBy",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10051,7 +10062,7 @@
    "name": "Caneca Family Guy - Porcelana 325ml",
    "price": 29.0,
    "image": "https://cf.shopee.com.br/file/09dd8eb3ca9967dd10adbc478ed20121",
-   "link": "https://s.shopee.com.br/BWDTCyRfc",
+   "link": "https://s.shopee.com.br/8fUrWMngDo",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10062,7 +10073,7 @@
    "name": "Camiseta Family Guy Unissex Blusa Desenho ESNTREGA RÁPIDA 100%Algodão M Oversized",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6fsr3kvrsdj10",
-   "link": "https://s.shopee.com.br/8fUlapjklh",
+   "link": "https://s.shopee.com.br/30qUlxZaAl",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10073,7 +10084,7 @@
    "name": "Camiseta Camisa Infantil Family Guy 100% Algodão 30.1 T-shirt Blusa unissex Varias…",
    "price": 36.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltmgwqmda04p0e",
-   "link": "https://s.shopee.com.br/6fjhD9rMpN",
+   "link": "https://s.shopee.com.br/3qPblUWPTy",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10095,7 +10106,7 @@
    "name": "Quadro Stewie Griffin Uma Família Da Pesada Poster Moldurado",
    "price": 32.45,
    "image": "https://cf.shopee.com.br/file/fdc2bc82861cdb8009fc8c2be3f17a06",
-   "link": "https://s.shopee.com.br/8fUlarDjeX",
+   "link": "https://s.shopee.com.br/8fUrWQ8KUw",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10106,7 +10117,7 @@
    "name": "Camiseta Frente e Verso Os Simpsons Bart Skate Camisa de Desenho 100% Algodão",
    "price": 41.32,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkkbq23v1cea66",
-   "link": "https://s.shopee.com.br/qluGTYLug",
+   "link": "https://s.shopee.com.br/5qAg9E9yte",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10117,7 +10128,7 @@
    "name": "Moletom Canguru Os Simpsons Bart Skate Camisa Frente E Verso Desenho",
    "price": 75.45,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mkojaujy9z474e",
-   "link": "https://s.shopee.com.br/40iw2IMIUN",
+   "link": "https://s.shopee.com.br/6VQMwS7RXq",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10128,7 +10139,7 @@
    "name": "Caneca Picles Rick Rick and Morty",
    "price": 37.05,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqfpxucnyrdra3",
-   "link": "https://s.shopee.com.br/5LEJckUlSC",
+   "link": "https://s.shopee.com.br/9V3yVyDYKC",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10139,7 +10150,7 @@
    "name": "Caneca Branca Desenho Rick And Morty",
    "price": 27.95,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rbl8-lokevdt7hhyi57",
-   "link": "https://s.shopee.com.br/5AutQRVOn6",
+   "link": "https://s.shopee.com.br/AAJfJCB0yG",
    "rating": 4.9,
    "sold": null,
    "category": "Geek"
@@ -10150,7 +10161,7 @@
    "name": "Caneca Rick And Morty Ceramica Personalizada 325ml Pickle Rick Picles Verde Meme Serie…",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg4v5ex8r8137",
-   "link": "https://s.shopee.com.br/4LLmQuYZTt",
+   "link": "https://s.shopee.com.br/115QOLjuZP",
    "rating": 4.9,
    "sold": null,
    "category": "Geek"
@@ -10161,7 +10172,7 @@
    "name": "Camiseta Infantil e Adulta Family Guy Desenho Animado 100% Algodão Blusa unissex 30.1…",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltmgh86ediwve7",
-   "link": "https://s.shopee.com.br/8AYUzulemW",
+   "link": "https://s.shopee.com.br/7pvkWqHBMc",
    "rating": 4.9,
    "sold": null,
    "category": "Geek"
@@ -10194,7 +10205,7 @@
    "name": "Caneca de Cerâmica Personalizada Os Simpsons 325ml",
    "price": 26.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lfu2xo6iz8u79d",
-   "link": "https://s.shopee.com.br/8AYUzwopsw",
+   "link": "https://s.shopee.com.br/AKd5VUbFc1",
    "rating": 4.8,
    "sold": null,
    "category": "Geek"
@@ -10205,7 +10216,7 @@
    "name": "Camisa Camiseta South Park Desenho 100% Algodão",
    "price": 29.94,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rbnb-m5x1vi9p3pe677",
-   "link": "https://s.shopee.com.br/5AutQSQjW5",
+   "link": "https://s.shopee.com.br/1LiGmyrAwG",
    "rating": 4.7,
    "sold": null,
    "category": "Geek"
@@ -10216,7 +10227,7 @@
    "name": "Camiseta South Park Blusas Pretas e brancas Algodão Camisa Unissex T-Shirt",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7renv-m81lq5ctsh794b",
-   "link": "https://s.shopee.com.br/4fycpXSdX0",
+   "link": "https://s.shopee.com.br/1W1gzHqXbJ",
    "rating": 4.6,
    "sold": null,
    "category": "Geek"
@@ -10225,20 +10236,9 @@
    "id": "19999186764",
    "store": "shopee",
    "name": "Caneca Porcelana S Rick And Morty S 325ml - Presente Personalizado",
-   "price": 29.99,
+   "price": 27.9,
    "image": "https://cf.shopee.com.br/file/br-11134201-7r98o-m00hejvv6zhhde",
-   "link": "https://s.shopee.com.br/4qI31pWfT4",
-   "rating": 4.6,
-   "sold": null,
-   "category": "Geek"
-  },
-  {
-   "id": "22798862170",
-   "store": "shopee",
-   "name": "Camiseta Premium South Park Suicide Boys Camisa 100% Algodão Moda Envio Rápido…",
-   "price": 28.76,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824hy-me5s9kwr8hz6a4",
-   "link": "https://s.shopee.com.br/4qI31qS0C3",
+   "link": "https://s.shopee.com.br/A00F6tBeJF",
    "rating": 4.6,
    "sold": null,
    "category": "Geek"
@@ -10260,7 +10260,7 @@
    "name": "Bonecos de Pelúcia Macios Periféricos de Animação Family Guy Presente Stewie Brian",
    "price": 27.14,
    "image": "https://cf.shopee.com.br/file/sg-11134201-822zp-mi5ty56q8f0nc4",
-   "link": "https://s.shopee.com.br/A009BHrsOW",
+   "link": "https://s.shopee.com.br/3g6BZC1qH5",
    "rating": 4.5,
    "sold": null,
    "category": "Geek"
@@ -10293,7 +10293,7 @@
    "name": "Camiseta infantil ou adulto até Plus size Family guy desenho tipo simpsons",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mmm7fmqba9z863",
-   "link": "https://s.shopee.com.br/AUwPmCcm2w",
+   "link": "https://s.shopee.com.br/7VIu8EIS2W",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10304,7 +10304,7 @@
    "name": "Baby Look Blusa Feminina ou Camiseta Unissex Family guy desenho tipo simpsons",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mnrobkatvf9e1b",
-   "link": "https://s.shopee.com.br/AAJZNae2iq",
+   "link": "https://s.shopee.com.br/70MdXJKM3P",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10315,7 +10315,7 @@
    "name": "Camiseta infantil ou adulto até Plus size Futurama robô desenho",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mmm7fmqbipdw61",
-   "link": "https://s.shopee.com.br/9pgiz1iQoh",
+   "link": "https://s.shopee.com.br/1CtCWaFl4",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10326,7 +10326,7 @@
    "name": "Camiseta infantil ou adulto até Plus size futurama desenho antigo engraçado",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mb-mmm7fmqbehok61",
-   "link": "https://s.shopee.com.br/907daNytil",
+   "link": "https://s.shopee.com.br/BWJOpZcQ7",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10348,7 +10348,7 @@
    "name": "Baby Look Blusa Feminina ou Camiseta Unissex futurama desenho antigo engraçado",
    "price": 49.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mnroi6i4e6f4de",
-   "link": "https://s.shopee.com.br/9AR3mgyGNm",
+   "link": "https://s.shopee.com.br/W99nRYLk9",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10370,7 +10370,7 @@
    "name": "Camiseta Peter Griffin Family Guy Familia da Pesada Geek",
    "price": 49.9,
    "image": "https://cf.shopee.com.br/file/br-11134201-23020-4lils1rmxzmvcf",
-   "link": "https://s.shopee.com.br/6AnQcFbGg0",
+   "link": "https://s.shopee.com.br/7fcKKXHohb",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10392,7 +10392,7 @@
    "name": "Camiseta Bender Futurama 16 KZN",
    "price": 89.96,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd6s-m7fn2n2015m4fc",
-   "link": "https://s.shopee.com.br/115KSnG3k3",
+   "link": "https://s.shopee.com.br/gSZzkXiPG",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10403,7 +10403,7 @@
    "name": "Camiseta Bender Futurama 07 KZN",
    "price": 68.91,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd4x-m7fn3fb6olbk1c",
-   "link": "https://s.shopee.com.br/8KrwnA1R4h",
+   "link": "https://s.shopee.com.br/qm0C3X54J",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10491,7 +10491,7 @@
    "name": "Camiseta Bender Futurama 12 KZN",
    "price": 89.96,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd5l-m7fn3nfmsmpcfc",
-   "link": "https://s.shopee.com.br/8VBMzT0nji",
+   "link": "https://s.shopee.com.br/1BOqafVoOL",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10623,7 +10623,7 @@
    "name": "Caneca Personalizada Peter Family Guy Meme",
    "price": 44.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqz5qy3xhu6da3",
-   "link": "https://s.shopee.com.br/AAJZNaMNNT",
+   "link": "https://s.shopee.com.br/AUwVhjghV5",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10634,7 +10634,7 @@
    "name": "Caneca Rick and Morty Wubba Lubba Dub-Dub – Presente Geek Sci-Fi – Cerâmica Premium…",
    "price": 36.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ll-muy7tlsgkav505",
-   "link": "https://s.shopee.com.br/50bTE8W285",
+   "link": "https://s.shopee.com.br/Lpjb7mRvL",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10645,7 +10645,7 @@
    "name": "Camiseta Family Guy JDM, Honda Prelude, Cultura Japonesa e Humor Automotivo",
    "price": 54.84,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mciovxevnj0hdf",
-   "link": "https://s.shopee.com.br/8KrvCDl1Rb",
+   "link": "https://s.shopee.com.br/3B9uyGYwpm",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10667,7 +10667,7 @@
    "name": "Caneca Porcelana Os Simpsons Sr Burns",
    "price": 30.52,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qwnhk5ft784e",
-   "link": "https://s.shopee.com.br/8Kry54XMVK",
+   "link": "https://s.shopee.com.br/5frFwut15J",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10678,7 +10678,7 @@
    "name": "Camiseta Masculina de Algodão Resistente - Estampa Futurama Bender Robot \"Mata Todos os…",
    "price": 28.95,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824j2-medruuzf9jwge4",
-   "link": "https://s.shopee.com.br/8VBLOZnVWJ",
+   "link": "https://s.shopee.com.br/AAJfJCxY7y",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10722,7 +10722,7 @@
    "name": "Caneca Porcelana Os Simpsons - Homer",
    "price": 29.67,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62gm3wvabaq40",
-   "link": "https://s.shopee.com.br/8AYWaqBcLh",
+   "link": "https://s.shopee.com.br/5VXpkbteQI",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10766,7 +10766,7 @@
    "name": "Caneca Family Guy Estilo Simpsons Porcelana Personalizada Desenho",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwlp3rwdxkza9d",
-   "link": "https://s.shopee.com.br/9AR2BkQBP7",
+   "link": "https://s.shopee.com.br/5VXpkXzje1",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10777,7 +10777,7 @@
    "name": "Caneca Family Guy Kill Bill Porcelana Personalizada",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwir8vb6r2462d",
-   "link": "https://s.shopee.com.br/8poBn8RS55",
+   "link": "https://s.shopee.com.br/6VQMwNvvcB",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10788,7 +10788,7 @@
    "name": "Quadro Decorativo familia da pesada",
    "price": 14.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lf6z0c9gvi0b57",
-   "link": "https://s.shopee.com.br/9fNImh9vcZ",
+   "link": "https://s.shopee.com.br/AKd5VU1z76",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10799,7 +10799,7 @@
    "name": "Caneca Family Guy cartoon Porcelana Personalizada Desenho",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwlqu7rqd94m63",
-   "link": "https://s.shopee.com.br/907bzRQok4",
+   "link": "https://s.shopee.com.br/5LEPYF0Myy",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10810,7 +10810,7 @@
    "name": "Caneca Family Guy Estilo Star Wars Porcelana Personalizada Desenho",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwlp3rwdurueab",
-   "link": "https://s.shopee.com.br/8fUlapS5Q2",
+   "link": "https://s.shopee.com.br/5frFwqz6J4",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10821,7 +10821,7 @@
    "name": "Caneca Family Guy Porcelana Personalizada Inspirada em Modern Family",
    "price": 41.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwkov63qq5z3d6",
-   "link": "https://s.shopee.com.br/6q37PSZ48d",
+   "link": "https://s.shopee.com.br/6AnWXlxCI5",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10832,7 +10832,7 @@
    "name": "Caneca Os Simpsons Estampada Porcelana Presente Variações Personagens",
    "price": 26.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mki6g7ab1rer6d",
-   "link": "https://s.shopee.com.br/8VBOHNWjAN",
+   "link": "https://s.shopee.com.br/5LEPYIuHlH",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10843,7 +10843,7 @@
    "name": "Caneca Os Simpsons - Xícara Personalizada 325ML Porcelana Cerâmica",
    "price": 31.79,
    "image": "https://cf.shopee.com.br/file/c241c615a09c9365e941faddfe3bc24f",
-   "link": "https://s.shopee.com.br/AAJcGRQNmj",
+   "link": "https://s.shopee.com.br/7fcKKalP1l",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10854,7 +10854,7 @@
    "name": "Funko POP! Television Family Guy Stewie Griffin 1943",
    "price": 169.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8257t-msondkf0yyo497",
-   "link": "https://s.shopee.com.br/6q37PTqOjP",
+   "link": "https://s.shopee.com.br/2BHNmSfvyk",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10865,7 +10865,7 @@
    "name": "Funko Pop Family Guy Stewie Griffin 1943",
    "price": 159.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtsbmfst8yyr2f",
-   "link": "https://s.shopee.com.br/6fjhDAr24M",
+   "link": "https://s.shopee.com.br/2LanylfIdl",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10887,7 +10887,7 @@
    "name": "Caneca Séries E Seriados Family Guy Uma Família Da Pesada",
    "price": 39.99,
    "image": "https://cf.shopee.com.br/file/f3f45848aebe12fe6dc3665bcb84d041",
-   "link": "https://s.shopee.com.br/9V3saMOujP",
+   "link": "https://s.shopee.com.br/9pgouVjEr1",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10909,7 +10909,7 @@
    "name": "Camiseta Unissex Estampa Personagens De Desenho Rick E Martin Stewie Family Guy Bart…",
    "price": 28.8,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b1-mfwzw2psfuh434",
-   "link": "https://s.shopee.com.br/9pgiyyfJOk",
+   "link": "https://s.shopee.com.br/6fjn8hLcjJ",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10931,7 +10931,7 @@
    "name": "Canecas Cerêmic/Porcelana - Branca - 325ml - Os Simpsons Bart Homer Lisa Marge",
    "price": 32.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljg0hkjbiun7f0",
-   "link": "https://s.shopee.com.br/AKd2SkPkRm",
+   "link": "https://s.shopee.com.br/7VIu8Hm2Mk",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10942,7 +10942,7 @@
    "name": "Caneca Branca Cerâmica/Porcelana 325ml Os Simpsons Homer dias da semana sextou",
    "price": 32.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkgtu4m5qq4p74",
-   "link": "https://s.shopee.com.br/AUwSf3P76p",
+   "link": "https://s.shopee.com.br/7KzTvymfhj",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10953,7 +10953,7 @@
    "name": "Caneca Duff - Os Simpsons",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/5655ff28e98557db3b0066f639dbf1f2",
-   "link": "https://s.shopee.com.br/9KkVGuTYTc",
+   "link": "https://s.shopee.com.br/7Ag3jfnJ2i",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10964,7 +10964,7 @@
    "name": "Camiseta Personalizada Desenho Rick and Morty e Futurama Bender 100% Algodão Unissex",
    "price": 28.73,
    "image": "https://cf.shopee.com.br/file/sg-11134201-825ac-mfwy5jx2ebkc80",
-   "link": "https://s.shopee.com.br/AAJZNdhA8f",
+   "link": "https://s.shopee.com.br/9V3yVz05Tm",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10975,7 +10975,7 @@
    "name": "Caneca Personalizada Jhonny Bravo desenho Funko 325ml",
    "price": 29.99,
    "image": "https://cf.shopee.com.br/file/6dc81fc577d5b14b7f7e4147d592a941",
-   "link": "https://s.shopee.com.br/6fjhDEc4ya",
+   "link": "https://s.shopee.com.br/9KkYJi8Zkg",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -10997,7 +10997,7 @@
    "name": "Quadro Stewie Griffin Uma Família Da Pesada Poster Moldurado",
    "price": 49.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rff0-m9eyjk9yqhgn23",
-   "link": "https://s.shopee.com.br/80F4ndGH0L",
+   "link": "https://s.shopee.com.br/8VBRK78xpp",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11085,7 +11085,7 @@
    "name": "Camiseta Masculina de Algodão de Alta Qualidade Homer The Don Os Simpsons Estampa Estilo…",
    "price": 43.56,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mr3ht8ytee4n40",
-   "link": "https://s.shopee.com.br/4LLmQuL1oP",
+   "link": "https://s.shopee.com.br/6AnWXq8iDk",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11118,7 +11118,7 @@
    "name": "Camiseta Friends Desenhos Rick and Morty , Uma Familia da Pesada , Futurama ,Familía…",
    "price": 79.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824g8-mfn1e5nsyxvue7",
-   "link": "https://s.shopee.com.br/AUwPmFftSl",
+   "link": "https://s.shopee.com.br/AUwVhowHS0",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11151,7 +11151,7 @@
    "name": "Stewie Griffin Maromba – Boneco Decorativo em Impressão 3D | Family Guy",
    "price": 54.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lw-mqy72rraedxgd5",
-   "link": "https://s.shopee.com.br/5qAaDd7jqh",
+   "link": "https://s.shopee.com.br/3qPblV1Cw6",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11162,7 +11162,7 @@
    "name": "Chaveiro de Pelúcia de 10cm do Stewie Griffin de Family Guy, Brinquedo Fofo e Macio",
    "price": 71.46,
    "image": "https://cf.shopee.com.br/file/sg-11134201-822xe-mob2d6f7adxn2d",
-   "link": "https://s.shopee.com.br/4LLmQtHRee",
+   "link": "https://s.shopee.com.br/AUwVhmNozM",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11173,7 +11173,7 @@
    "name": "DC3 Family Guy Stewie Griffin Plushie Bonito Desenho Animado Chaveiro De Pelúcia Bolsa…",
    "price": 39.44,
    "image": "https://cf.shopee.com.br/file/sg-11134201-823qi-mp0o59as33f017",
-   "link": "https://s.shopee.com.br/4qI31oFXdj",
+   "link": "https://s.shopee.com.br/AKd5VTOSKL",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11217,7 +11217,7 @@
    "name": "Boneco Stewie Griffin Artesanal Personalizado em biscuit",
    "price": 64.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9yj2wflczld2",
-   "link": "https://s.shopee.com.br/4qI31nJvrl",
+   "link": "https://s.shopee.com.br/1LiGmub7iH",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11239,7 +11239,7 @@
    "name": "Chaveiro Peter Griffin 3D Family Guy Personagem Geek Colecionável Presente Criativo",
    "price": 19.8,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mvl5d4e3x8g14d",
-   "link": "https://s.shopee.com.br/2qWye8N9hH",
+   "link": "https://s.shopee.com.br/9pgouYQMLA",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11250,7 +11250,7 @@
    "name": "Caneca Seja Forte Peter Griffin Family Guy Meme Divertida Branco",
    "price": 34.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258a-ms4g6syewkxs05",
-   "link": "https://s.shopee.com.br/9pgiyyNe3R",
+   "link": "https://s.shopee.com.br/9V3yVtkVWv",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11283,7 +11283,7 @@
    "name": "Camiseta/Family Guy Peter Griffin",
    "price": 104.97,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8259w-mu4ybx9t1nuw0d",
-   "link": "https://s.shopee.com.br/6VQH0ra006",
+   "link": "https://s.shopee.com.br/3VmlMsXg9s",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11338,7 +11338,7 @@
    "name": "Boneco Brian Griffin 13cm – Uma Família da Pesada – Colecionável em Impressão 3D PLA",
    "price": 35.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82629-mky140rjaxokcb",
-   "link": "https://s.shopee.com.br/2BHHquuUWd",
+   "link": "https://s.shopee.com.br/6VQMwRYJWO",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11393,7 +11393,7 @@
    "name": "Boneco Brian Griffin 13cm – Uma Família da Pesada – Colecionável em Impressão 3D PLA",
    "price": 35.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-81zu3-mktjfyh4f2td54",
-   "link": "https://s.shopee.com.br/8KrvCFX10q",
+   "link": "https://s.shopee.com.br/6L6wk8YwrN",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11404,7 +11404,7 @@
    "name": "Brian Griffin 13cm Boneco Decorativo - Uma Família Da Pesada - Presente Geek 3d",
    "price": 34.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mnf2a0nyn18g6d",
-   "link": "https://s.shopee.com.br/8VBLOYWNft",
+   "link": "https://s.shopee.com.br/6AnWXpZaCM",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11415,7 +11415,7 @@
    "name": "Boneco Articulado Action Figure The Loyal Subjects Family Guy - Brian Griffin - Família…",
    "price": 229.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mlphfy8lrtonaf",
-   "link": "https://s.shopee.com.br/8AYUzwXeLr",
+   "link": "https://s.shopee.com.br/4VfIYiyfaA",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11426,7 +11426,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Cartaz Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mp0075tdh4w0f8",
-   "link": "https://s.shopee.com.br/AKczZv7OGl",
+   "link": "https://s.shopee.com.br/A00F6s3Fn4",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11437,7 +11437,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Arte Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mp0075t863nq98",
-   "link": "https://s.shopee.com.br/8VBLOYEMzS",
+   "link": "https://s.shopee.com.br/AAJfJB2cS7",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11448,7 +11448,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Stewie Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mp00fobtrd39c7",
-   "link": "https://s.shopee.com.br/8AYUzwFdfM",
+   "link": "https://s.shopee.com.br/8AYavVAEVn",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11459,7 +11459,7 @@
    "name": "Caneca Personalizada Family Guy 325ml",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mr52p80b8wzo19",
-   "link": "https://s.shopee.com.br/6fjhD9ZhTa",
+   "link": "https://s.shopee.com.br/60U6LSxpd2",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11470,7 +11470,7 @@
    "name": "Caneca Rick and Morty Simpsons Family Guy South Park Hip Hop Crossover Geek Personagens…",
    "price": 25.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihq9ueg5f5t3b",
-   "link": "https://s.shopee.com.br/8VBLOWSil3",
+   "link": "https://s.shopee.com.br/5qAg99ySy7",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11503,7 +11503,7 @@
    "name": "Caneca Peter Griffin Family Guy (Família da Pesada)",
    "price": 38.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mpebsgzuf2fa4d",
-   "link": "https://s.shopee.com.br/1CnGtz50b",
+   "link": "https://s.shopee.com.br/8poHifn2sr",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11514,7 +11514,7 @@
    "name": "Caneca Family Guy (Família da Pesada)",
    "price": 38.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mped82zl5zi93d",
-   "link": "https://s.shopee.com.br/W93roxAzi",
+   "link": "https://s.shopee.com.br/907huymPXu",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11525,7 +11525,7 @@
    "name": "Camiseta Infantil e Adulta Family Guy Desenho Animado Blusa unissex 30.1 T-shirt…",
    "price": 36.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-824ji-mf0fgzc9vll7bd",
-   "link": "https://s.shopee.com.br/AKczZtdPNv",
+   "link": "https://s.shopee.com.br/7KzTvvJ5NV",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11536,7 +11536,7 @@
    "name": "Camiseta T-Shirt Unissex Desenhos Vilões Family Guy Simpson Gargamel Dick Vigarista…",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5zzm03ovmb6b1",
-   "link": "https://s.shopee.com.br/8poBn8j7Qi",
+   "link": "https://s.shopee.com.br/2gDeNLaqqf",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11558,7 +11558,7 @@
    "name": "Spoof House Family Guy Alien Joint Spoof Camiseta American vintage vintage algodão caído…",
    "price": 92.71,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8259l-mv7wt3fb2ux6ea",
-   "link": "https://s.shopee.com.br/7Afxo4pSoU",
+   "link": "https://s.shopee.com.br/3g6BZBX2ox",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11569,7 +11569,7 @@
    "name": "Paródia House Family Guy Scarface Shaxing Filme Retro Lavado Angustiado Camiseta…",
    "price": 92.71,
    "image": "https://cf.shopee.com.br/file/sg-11134201-82583-mv7wsw53kxze88",
-   "link": "https://s.shopee.com.br/907bzRiU5n",
+   "link": "https://s.shopee.com.br/4B2SA6V8o4",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11580,7 +11580,7 @@
    "name": "Camiseta T-Shirt Unissex Desenhos Vilões Family Guy Simpson Gargamel Dick Vigarista…",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m600zym0s69eaf",
-   "link": "https://s.shopee.com.br/6q37PSqjUO",
+   "link": "https://s.shopee.com.br/3LTLAZYJUr",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11591,7 +11591,7 @@
    "name": "Camiseta T-Shirt Unissex Desenhos Vilões Family Guy Simpson Gargamel Dick Vigarista…",
    "price": 29.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rblm-m603i4ewwj9c5b",
-   "link": "https://s.shopee.com.br/70MXblq69T",
+   "link": "https://s.shopee.com.br/40j1xnVm93",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11602,7 +11602,7 @@
    "name": "Boneco Brian Family Guy Rosa Colecionável com Caixa, Presente Geek",
    "price": 139.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820li-mlpvrvi1wjk78c",
-   "link": "https://s.shopee.com.br/7Afxo52f8p",
+   "link": "https://s.shopee.com.br/5AuzLww8EE",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11613,7 +11613,7 @@
    "name": "Boneco Stewie Family Guy 33",
    "price": 379.1,
    "image": "https://cf.shopee.com.br/file/sg-11134201-822y9-mo64n2cv9r0hbe",
-   "link": "https://s.shopee.com.br/6AnQcF6TAf",
+   "link": "https://s.shopee.com.br/4B2SA6zwG4",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11624,7 +11624,7 @@
    "name": "Boneco Peter Griffin Family Guy Action Figure Colecionável Geek DecorativoColecionável",
    "price": 160.0,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mrxn6w8bu6mdf4",
-   "link": "https://s.shopee.com.br/6L6qoY5ppi",
+   "link": "https://s.shopee.com.br/40j1xo0Zb3",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11635,7 +11635,7 @@
    "name": "Boneco Articulado Action Figure The Loyal Subjects Family Guy - Stewie Griffin - Família…",
    "price": 239.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mlphfy8lt893ad",
-   "link": "https://s.shopee.com.br/5LEJci9drY",
+   "link": "https://s.shopee.com.br/3VmlMt2Tc0",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11646,7 +11646,7 @@
    "name": "Family Guy Anime Periférico Dumplings Pelúcia Boneca Brian Boneca Steway Crianças Presente",
    "price": 61.07,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8260g-mjmhj4eev7yece",
-   "link": "https://s.shopee.com.br/5frA1K8NBe",
+   "link": "https://s.shopee.com.br/3LTLAa36wz",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11668,7 +11668,7 @@
    "name": "Stewie Griffin 1943 Pop Funko Family Guy",
    "price": 199.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8258b-ms8pp8nylati5f",
-   "link": "https://s.shopee.com.br/7Afxo5p83R",
+   "link": "https://s.shopee.com.br/2VuEB4efIm",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11679,7 +11679,7 @@
    "name": "Chaveiro Bordado – Family Guy/ uma família da pesada",
    "price": 23.2,
    "image": "https://cf.shopee.com.br/file/br-11134201-820la-msm312ddl9fp22",
-   "link": "https://s.shopee.com.br/50bTE7EuIi",
+   "link": "https://s.shopee.com.br/9fNOiFQzg9",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11690,7 +11690,7 @@
    "name": "Chaveiro meme Family Guy - Frente e verso, 3x4cm, impressão HD.",
    "price": 15.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8nfrr7bjxjl55",
-   "link": "https://s.shopee.com.br/5AutQQEGxl",
+   "link": "https://s.shopee.com.br/9V3yVwRd18",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11701,7 +11701,7 @@
    "name": "Chaveiro de Pelúcia de 10cm do Stewie Griffin de Family Guy, Brinquedo Fofo e Macio",
    "price": 72.06,
    "image": "https://cf.shopee.com.br/file/sg-11134201-820oi-mnwfvbn7wy6df6",
-   "link": "https://s.shopee.com.br/4VfCdCGoJh",
+   "link": "https://s.shopee.com.br/AAJfJAP5fK",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11712,7 +11712,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Pôster Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mp00axu7i0w0d4",
-   "link": "https://s.shopee.com.br/AUwPmE6kvm",
+   "link": "https://s.shopee.com.br/AUwVhn1Lm9",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11723,7 +11723,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mp00axudjqx175",
-   "link": "https://s.shopee.com.br/8KrvCFF0KR",
+   "link": "https://s.shopee.com.br/907hv273oy",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11734,7 +11734,7 @@
    "name": "Quadro Série Family Guy Uma Família da Pesada Stewie Minimalista Com Moldura A4 e A3",
    "price": 49.33,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mp00fobtlqti22",
-   "link": "https://s.shopee.com.br/A009BJ8ewf",
+   "link": "https://s.shopee.com.br/80FAjCArqk",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11745,7 +11745,7 @@
    "name": "Quadro Uma Família Da Pesada Poster Moldurado Decoração",
    "price": 32.45,
    "image": "https://cf.shopee.com.br/file/a786053cf5294868aeca3ed053c3d9b1",
-   "link": "https://s.shopee.com.br/8poBnAD6JY",
+   "link": "https://s.shopee.com.br/9AR87L6QU1",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11756,7 +11756,7 @@
    "name": "Caneca Os Simpsons 325ml",
    "price": 29.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-muk5nqozfsaqd3",
-   "link": "https://s.shopee.com.br/9fNLfWSHni",
+   "link": "https://s.shopee.com.br/6q3DL3oZig",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11789,7 +11789,7 @@
    "name": "Caneca Os Simpsons - Lisa Servindo Café Meme - Design Divertido",
    "price": 31.25,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mpdrcyyrv30mec",
-   "link": "https://s.shopee.com.br/9fNKNb5uJ8",
+   "link": "https://s.shopee.com.br/3qPblXzzo8",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11800,7 +11800,7 @@
    "name": "Kit 2 Canecas Plástico Personalizada Infantil Personagens Os Simpsons 350ml Presente…",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5n0ogdx8c5he0",
-   "link": "https://s.shopee.com.br/60U3ImgFF2",
+   "link": "https://s.shopee.com.br/3g6BZF0d97",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11822,7 +11822,7 @@
    "name": "Camiseta Futurama Bender Kill All Humans Robô Explosão Chamas Estilosa Confortável…",
    "price": 54.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-821dz-mgvlbs8phte20c",
-   "link": "https://s.shopee.com.br/6q37PVtqtp",
+   "link": "https://s.shopee.com.br/7KzTw08KsB",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11833,7 +11833,7 @@
    "name": "Camiseta Bender Futurama Salve o Planeta – Estampa Geek Unissex",
    "price": 26.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mu1jvuonal1eb1",
-   "link": "https://s.shopee.com.br/AKczZwgWni",
+   "link": "https://s.shopee.com.br/9KkYJg0iol",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11844,7 +11844,7 @@
    "name": "Camisa Camiseta Futurama Robo 100% Algodão",
    "price": 60.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5d9vxuoi4b429",
-   "link": "https://s.shopee.com.br/9V3saPjhUb",
+   "link": "https://s.shopee.com.br/A00F6tyBSx",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11855,7 +11855,7 @@
    "name": "CAMISETA FUTURAMA ROBO ALGODÃO PREMIUM",
    "price": 45.26,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rblc-m5m6ji5q6gui6c",
-   "link": "https://s.shopee.com.br/9KkSO6kKpY",
+   "link": "https://s.shopee.com.br/AKd5VVwumz",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11866,7 +11866,7 @@
    "name": "Camiseta Futurama Bender Robot Save The Planet Kill All Humans Frase Engraçada Desenho…",
    "price": 54.99,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8260w-mk7pftfvpr0n2d",
-   "link": "https://s.shopee.com.br/9fNImij49e",
+   "link": "https://s.shopee.com.br/Lpjb8Yz56",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11888,7 +11888,7 @@
    "name": "Funko Pop! Television Tom e Jerry - Jerry #1658 Desenho Animado",
    "price": 152.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rfhn-m9apae32eqax12",
-   "link": "https://s.shopee.com.br/5qAaDhfFfL",
+   "link": "https://s.shopee.com.br/9AR87P9D5Z",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11899,7 +11899,7 @@
    "name": "Caneca Desenho Johnny Bravo Funko Porcelana 325ml",
    "price": 35.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-miojpslo7ojle8",
-   "link": "https://s.shopee.com.br/6q37PXbRdd",
+   "link": "https://s.shopee.com.br/9V3yW17wPj",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11910,7 +11910,7 @@
    "name": "Minions, meu malvado favorito, desenho, pop, toy art, paper toy, funko, presente, geek,…",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwx6e7smzk424c",
-   "link": "https://s.shopee.com.br/70MXbqaoIg",
+   "link": "https://s.shopee.com.br/AKd5VY4liu",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11932,7 +11932,7 @@
    "name": "Caneca Homer Simpson - Os Simpsons Personalizada 325ml",
    "price": 37.4,
    "image": "https://cf.shopee.com.br/file/br-11134275-820l8-mmjf4skfco3r82",
-   "link": "https://s.shopee.com.br/9pglrpReSl",
+   "link": "https://s.shopee.com.br/6fjn8kpD3f",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11976,7 +11976,7 @@
    "name": "PODE RIR, BOLA DE PELO TRILOGIA UMA FAMILIA DA PESADA",
    "price": 150.0,
    "image": "https://cf.shopee.com.br/file/br-11134201-23010-fnbevvqcoomv9a",
-   "link": "https://s.shopee.com.br/3LTI7pHzx9",
+   "link": "https://s.shopee.com.br/3LTLAYqJfJ",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -11987,7 +11987,7 @@
    "name": "Boneco Peter Griffin Family Guy Impressão 3D – Action Figure Colecionável Decoração Geek…",
    "price": 150.0,
    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mv0ofoacds7414",
-   "link": "https://s.shopee.com.br/60U0Pw76Vc",
+   "link": "https://s.shopee.com.br/50bZ9dwlZD",
    "rating": null,
    "sold": null,
    "category": "Geek"
