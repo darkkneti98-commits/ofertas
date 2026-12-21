@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:07:20Z",
+ "updated": "2026-12-21T08:47:20Z",
  "page_url": "https://www.facebook.com/profile.php?id=61596270148862",
  "offers": [
   {
@@ -4087,7 +4087,7 @@
    "id": "58262815707",
    "store": "shopee",
    "name": "Caneca Harry Potter Chapéu Seletor Presente Geek Frases Icônicas",
-   "price": 33.15,
+   "price": 34.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mrj96cm50pvp5f",
    "link": "https://s.shopee.com.br/115QOO4l3w",
    "rating": 4.8,
@@ -4854,23 +4854,23 @@
    "category": "Games"
   },
   {
-   "id": "22298089846",
-   "store": "shopee",
-   "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 170ml",
-   "price": 47.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81zuk-mko8hg3mi9s26d",
-   "link": "https://s.shopee.com.br/4LLsMVNgOW",
-   "rating": 4.9,
-   "sold": 263,
-   "category": "Geek"
-  },
-  {
    "id": "58200581108",
    "store": "shopee",
    "name": "Luminária Abajur Lampião Mine pixelado com Suporte de Parede Decorativa + bateria extra…",
    "price": 51.21,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzmzwy19mo5a1",
-   "link": "https://s.shopee.com.br/AAJZNgSt8c",
+   "link": "https://s.shopee.com.br/2gDepSJ3dw",
+   "rating": 4.9,
+   "sold": 265,
+   "category": "Geek"
+  },
+  {
+   "id": "22298089846",
+   "store": "shopee",
+   "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 170ml",
+   "price": 47.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81zuk-mko8hg3mi9s26d",
+   "link": "https://s.shopee.com.br/gSZzm61ju",
    "rating": 4.9,
    "sold": 263,
    "category": "Geek"
@@ -4896,6 +4896,17 @@
    "rating": 4.8,
    "sold": 248,
    "category": "Tecnologia"
+  },
+  {
+   "id": "58219970047",
+   "store": "shopee",
+   "name": "Luminária Fantasminha Fofo Com Vela de LED Para Decoração Geek",
+   "price": 23.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mu0p8cq5hibk09",
+   "link": "https://s.shopee.com.br/30qVE4Hmy2",
+   "rating": 4.9,
+   "sold": 247,
+   "category": "Geek"
   },
   {
    "id": "22291831955",
@@ -4973,17 +4984,6 @@
    "rating": 4.9,
    "sold": 239,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "58219970047",
-   "store": "shopee",
-   "name": "Luminária Fantasminha Fofo Com Vela de LED Para Decoração Geek",
-   "price": 23.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mu0p8cq5hibk09",
-   "link": "https://s.shopee.com.br/907daQXlj8",
-   "rating": 4.9,
-   "sold": 239,
-   "category": "Geek"
   },
   {
    "id": "18399302282",
@@ -5129,6 +5129,17 @@
    "category": "Games"
   },
   {
+   "id": "42781898991",
+   "store": "shopee",
+   "name": "Quadro Decorativo Anime Acrílico Geek Luz Noturna Decorativa Pikachu Luffy Charizard…",
+   "price": 18.69,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-824gp-mps2t4pjhlvw98",
+   "link": "https://s.shopee.com.br/6L6xCBRZSO",
+   "rating": 4.8,
+   "sold": 196,
+   "category": "Geek"
+  },
+  {
    "id": "22694532907",
    "store": "shopee",
    "name": "Caneca Automática Mistura Shake Com Cabo De Plástico 400ml Elétrica Recarregável 7000rpm…",
@@ -5173,13 +5184,13 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "42781898991",
+   "id": "58217942233",
    "store": "shopee",
-   "name": "Quadro Decorativo Anime Acrílico Geek Luz Noturna Decorativa Pikachu Luffy Charizard…",
-   "price": 18.69,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-824gp-mps2t4pjhlvw98",
-   "link": "https://s.shopee.com.br/8fUoTjQTw7",
-   "rating": 4.8,
+   "name": "Kit 3 Quadros Decorativos One Piece – Luffy, Zoro e Sanji | Decoração Anime Geek",
+   "price": 31.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mszm2qo45m9xef",
+   "link": "https://s.shopee.com.br/3g6C1Hbirf",
+   "rating": 4.9,
    "sold": 192,
    "category": "Geek"
   },
@@ -5193,17 +5204,6 @@
    "rating": 4.9,
    "sold": 191,
    "category": "Games"
-  },
-  {
-   "id": "58217942233",
-   "store": "shopee",
-   "name": "Kit 3 Quadros Decorativos One Piece – Luffy, Zoro e Sanji | Decoração Anime Geek",
-   "price": 31.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mszm2qo45m9xef",
-   "link": "https://s.shopee.com.br/5LEJcn2oHU",
-   "rating": 4.9,
-   "sold": 189,
-   "category": "Geek"
   },
   {
    "id": "22398929983",
@@ -5266,7 +5266,7 @@
    "name": "Luminária GTA 6 Decoração gamer LED Mesa Exclusiva Jogo Presente Geek Premium Totem…",
    "price": 39.64,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mr6hduos6w3r6a",
-   "link": "https://s.shopee.com.br/A009BNTWTb",
+   "link": "https://s.shopee.com.br/2qX51lIQIz",
    "rating": 4.8,
    "sold": 177,
    "category": "Geek"
@@ -5503,17 +5503,6 @@
    "category": "Tecnologia"
   },
   {
-   "id": "58263018646",
-   "store": "shopee",
-   "name": "Luminária Abelha Cubo Axiom Abajur Mesa LED Bivolt Recarregável Presente Geek Decor",
-   "price": 49.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mwbqr1r2c5c1af",
-   "link": "https://s.shopee.com.br/9AR3mjX8OB",
-   "rating": 4.9,
-   "sold": 122,
-   "category": "Geek"
-  },
-  {
    "id": "58267507743",
    "store": "shopee",
    "name": "Almofada Personalizada Harry Potter 30x40cm Decoração Nerd Magia Hogwarts Presente",
@@ -5555,6 +5544,28 @@
    "link": "https://s.shopee.com.br/BWJOstvLQ",
    "rating": 4.8,
    "sold": 117,
+   "category": "Geek"
+  },
+  {
+   "id": "23293711731",
+   "store": "shopee",
+   "name": "Luminária UV Harry Potter - Presente, Decoração, Hogwarts, Hermione, Aniversário, Geek,…",
+   "price": 69.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztg-ml0z2ljewmip3a",
+   "link": "https://s.shopee.com.br/4qI9PRAoFZ",
+   "rating": 4.9,
+   "sold": 114,
+   "category": "Geek"
+  },
+  {
+   "id": "58263018646",
+   "store": "shopee",
+   "name": "Luminária Abelha Cubo Axiom Abajur Mesa LED Bivolt Recarregável Presente Geek Decor",
+   "price": 49.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mwbqr1r2c5c1af",
+   "link": "https://s.shopee.com.br/3B9vQNH9d5",
+   "rating": 4.9,
+   "sold": 114,
    "category": "Geek"
   },
   {
@@ -5602,13 +5613,13 @@
    "category": "Geek"
   },
   {
-   "id": "23293711731",
+   "id": "58262556056",
    "store": "shopee",
-   "name": "Luminária UV Harry Potter - Presente, Decoração, Hogwarts, Hermione, Aniversário, Geek,…",
-   "price": 69.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztg-ml0z2ljewmip3a",
-   "link": "https://s.shopee.com.br/W96kjZAWg",
-   "rating": 4.9,
+   "name": "Quadro Anime 3 Peças Decorativo Naruto Dragon Ball One Piece Demon Slayer Decoração…",
+   "price": 27.26,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mrj608e4e39jc5",
+   "link": "https://s.shopee.com.br/3LTLcfczXZ",
+   "rating": 4.8,
    "sold": 108,
    "category": "Geek"
   },
@@ -5668,14 +5679,14 @@
    "category": "Eletrodomésticos"
   },
   {
-   "id": "58262556056",
+   "id": "58270466408",
    "store": "shopee",
-   "name": "Quadro Anime 3 Peças Decorativo Naruto Dragon Ball One Piece Demon Slayer Decoração…",
-   "price": 27.26,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mrj608e4e39jc5",
-   "link": "https://s.shopee.com.br/6L6qocz0Fe",
-   "rating": 4.8,
-   "sold": 104,
+   "name": "Kit 3 Quadros Decorativos Anime Dragon Ball Z Naruto Attack on Titan | Decoração Quarto…",
+   "price": 31.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lp-muaycha6835u07",
+   "link": "https://s.shopee.com.br/5Auzo2W0p4",
+   "rating": 4.9,
+   "sold": 103,
    "category": "Geek"
   },
   {
@@ -5729,17 +5740,6 @@
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mw34greh2ccgdd",
    "link": "https://s.shopee.com.br/115QOPqkeZ",
-   "rating": 4.9,
-   "sold": 99,
-   "category": "Geek"
-  },
-  {
-   "id": "58270466408",
-   "store": "shopee",
-   "name": "Kit 3 Quadros Decorativos Anime Dragon Ball Z Naruto Attack on Titan | Decoração Quarto…",
-   "price": 31.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lp-muaycha6835u07",
-   "link": "https://s.shopee.com.br/8Kry57Rkbx",
    "rating": 4.9,
    "sold": 99,
    "category": "Geek"
@@ -5899,17 +5899,6 @@
    "category": "Geek"
   },
   {
-   "id": "23898911421",
-   "store": "shopee",
-   "name": "Quadro Decorativo Stranger Things Kit 3 Peças em MDF | Geek Retrô Vintage",
-   "price": 27.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhik3nwhq6f6ef",
-   "link": "https://s.shopee.com.br/5frA1P1Xba",
-   "rating": 4.8,
-   "sold": 84,
-   "category": "Geek"
-  },
-  {
    "id": "58260310471",
    "store": "shopee",
    "name": "Chaveiros Zelda Escudo Hylian (Hylian Shield) | Coração (Heart Container) | Triforce…",
@@ -5939,6 +5928,17 @@
    "image": "https://cf.shopee.com.br/file/sg-11134201-81zwu-mmx9cidvwdmr9f",
    "link": "https://s.shopee.com.br/4B2KdjPhTz",
    "rating": 4.9,
+   "sold": 83,
+   "category": "Geek"
+  },
+  {
+   "id": "23898911421",
+   "store": "shopee",
+   "name": "Quadro Decorativo Stranger Things Kit 3 Peças em MDF | Geek Retrô Vintage",
+   "price": 27.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhik3nwhq6f6ef",
+   "link": "https://s.shopee.com.br/40j2PtaSBl",
+   "rating": 4.8,
    "sold": 83,
    "category": "Geek"
   },
@@ -5976,6 +5976,17 @@
    "category": "Geek"
   },
   {
+   "id": "23594795810",
+   "store": "shopee",
+   "name": "KIT 1 a 4 Quadros Decorativos Harry Potter Decoração Geek Exclusiva",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjye1tp4zpj50c",
+   "link": "https://s.shopee.com.br/4qI9PQXHUy",
+   "rating": 4.9,
+   "sold": 81,
+   "category": "Geek"
+  },
+  {
    "id": "22798670832",
    "store": "shopee",
    "name": "Camiseta Premium 100% Algodão South Park Men´s Desenho Básico Vintage Envio Rápido em…",
@@ -5984,17 +5995,6 @@
    "link": "https://s.shopee.com.br/3qPblZherL",
    "rating": 4.9,
    "sold": 80,
-   "category": "Geek"
-  },
-  {
-   "id": "23299143404",
-   "store": "shopee",
-   "name": "Quadro Plaquinha Decorativo Friends | MDF 10x15 ou 15x20 | Série | Decoração Geek |",
-   "price": 8.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh84n4df0cu81b",
-   "link": "https://s.shopee.com.br/2Lakw5oamj",
-   "rating": 5.0,
-   "sold": 79,
    "category": "Geek"
   },
   {
@@ -6020,6 +6020,17 @@
    "category": "Geek"
   },
   {
+   "id": "23299143404",
+   "store": "shopee",
+   "name": "Quadro Plaquinha Decorativo Friends | MDF 10x15 ou 15x20 | Série | Decoração Geek |",
+   "price": 8.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh84n4df0cu81b",
+   "link": "https://s.shopee.com.br/4VfJ0oYYAs",
+   "rating": 5.0,
+   "sold": 78,
+   "category": "Geek"
+  },
+  {
    "id": "23594955080",
    "store": "shopee",
    "name": "Webcam C920e Logitech Full HD 1080p - 960-001401",
@@ -6040,17 +6051,6 @@
    "rating": 4.9,
    "sold": 78,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "23594795810",
-   "store": "shopee",
-   "name": "KIT 1 a 4 Quadros Decorativos Harry Potter Decoração Geek Exclusiva",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjye1tp4zpj50c",
-   "link": "https://s.shopee.com.br/20xuXTprSh",
-   "rating": 4.9,
-   "sold": 77,
-   "category": "Geek"
   },
   {
    "id": "58267520715",
@@ -6075,14 +6075,14 @@
    "category": "Tecnologia"
   },
   {
-   "id": "23494655920",
+   "id": "58214334999",
    "store": "shopee",
-   "name": "Quadro Decorativo Mapa Hollow Knight E Silksong Jogo 2D Gamer Geek",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm66bgig3r46f8",
-   "link": "https://s.shopee.com.br/8VBOHQR7Gy",
-   "rating": 4.6,
-   "sold": 75,
+   "name": "Luminária Abajur Street Lamp Harry Potter LED USB Decoração Geek Quarto Mesa Presente",
+   "price": 79.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqp41ka94uf523",
+   "link": "https://s.shopee.com.br/50bZbkAAuc",
+   "rating": 5.0,
+   "sold": 74,
    "category": "Geek"
   },
   {
@@ -6093,6 +6093,17 @@
    "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mt5xcrw4hamc3d",
    "link": "https://s.shopee.com.br/LpjbBtI0V",
    "rating": 5.0,
+   "sold": 73,
+   "category": "Geek"
+  },
+  {
+   "id": "23494655920",
+   "store": "shopee",
+   "name": "Quadro Decorativo Mapa Hollow Knight E Silksong Jogo 2D Gamer Geek",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm66bgig3r46f8",
+   "link": "https://s.shopee.com.br/4fyjD7Xupx",
+   "rating": 4.6,
    "sold": 73,
    "category": "Geek"
   },
@@ -6117,6 +6128,17 @@
    "rating": 4.9,
    "sold": 71,
    "category": "Celulares"
+  },
+  {
+   "id": "58267686606",
+   "store": "shopee",
+   "name": "Mini Luminária Harry Potter 3D com Vela LED Plataforma 9 ¾ – Presente Geek e Decoração",
+   "price": 27.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwhs2eu1m6mbcf",
+   "link": "https://s.shopee.com.br/4VfJ0pC4vT",
+   "rating": 4.8,
+   "sold": 71,
+   "category": "Geek"
   },
   {
    "id": "58266781036",
@@ -6150,17 +6172,6 @@
    "rating": 4.8,
    "sold": 70,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "58214334999",
-   "store": "shopee",
-   "name": "Luminária Abajur Street Lamp Harry Potter LED USB Decoração Geek Quarto Mesa Presente",
-   "price": 71.91,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqp41ka94uf523",
-   "link": "https://s.shopee.com.br/LpgYQZnrf",
-   "rating": 5.0,
-   "sold": 69,
-   "category": "Geek"
   },
   {
    "id": "22995006046",
@@ -6207,17 +6218,6 @@
    "category": "Tecnologia"
   },
   {
-   "id": "58267686606",
-   "store": "shopee",
-   "name": "Mini Luminária Harry Potter 3D com Vela LED Plataforma 9 ¾ – Presente Geek e Decoração",
-   "price": 27.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwhs2eu1m6mbcf",
-   "link": "https://s.shopee.com.br/BWGM7aRCa",
-   "rating": 4.8,
-   "sold": 68,
-   "category": "Geek"
-  },
-  {
    "id": "58266874184",
    "store": "shopee",
    "name": "Webcam Luo LU-Z31 Full HD 1080P USB 2.0 - Preto",
@@ -6234,8 +6234,19 @@
    "name": "Caneca Gengar Quengar Meme Pokemon Engraçada Geek Nerd Presente Criativo Caneca De…",
    "price": 32.49,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mokdhr99gd8g14",
-   "link": "https://s.shopee.com.br/AAJfJEVrT9",
+   "link": "https://s.shopee.com.br/7VIu8NEkN6",
    "rating": 5.0,
+   "sold": 65,
+   "category": "Geek"
+  },
+  {
+   "id": "21398502393",
+   "store": "shopee",
+   "name": "Luminária Abajur Dragon Ball De Mesa Decorativa Geek Gamer",
+   "price": 29.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lglks2n0cuin58",
+   "link": "https://s.shopee.com.br/1LiHF0O8M4",
+   "rating": 4.9,
    "sold": 65,
    "category": "Geek"
   },
@@ -6245,7 +6256,7 @@
    "name": "Quadros Decorativos 122x60cm 3 Peças Michael Jackson Rei do Pop Thriller Trio Decorativo…",
    "price": 15.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mqrsi2wpmpkw1f",
-   "link": "https://s.shopee.com.br/5VXjp62AwX",
+   "link": "https://s.shopee.com.br/4B2ScCZoqm",
    "rating": 4.8,
    "sold": 65,
    "category": "Geek"
@@ -6279,17 +6290,6 @@
    "price": 22.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0hke3z5gjfh74",
    "link": "https://s.shopee.com.br/8AYavaPT7H",
-   "rating": 4.9,
-   "sold": 64,
-   "category": "Geek"
-  },
-  {
-   "id": "21398502393",
-   "store": "shopee",
-   "name": "Luminária Abajur Dragon Ball De Mesa Decorativa Geek Gamer",
-   "price": 29.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lglks2n0cuin58",
-   "link": "https://s.shopee.com.br/4fyfiOJJ4f",
    "rating": 4.9,
    "sold": 64,
    "category": "Geek"
@@ -6394,6 +6394,17 @@
    "category": "Geek"
   },
   {
+   "id": "23999250285",
+   "store": "shopee",
+   "name": "Luminária Abajur Lampião Suporte de Parede Pixelado Decorativa + bateria extra – Geek…",
+   "price": 49.88,
+   "image": "https://cf.shopee.com.br/file/br-11134201-820lc-muwgi6yw5y4hb9",
+   "link": "https://s.shopee.com.br/1CteYTD3g",
+   "rating": 4.8,
+   "sold": 60,
+   "category": "Geek"
+  },
+  {
    "id": "58252255229",
    "store": "shopee",
    "name": "Mixer de Mão Elétrico Novoon Alta Potência 250W/400W Leve, Ergonômico e Prático",
@@ -6403,17 +6414,6 @@
    "rating": 4.9,
    "sold": 58,
    "category": "Eletrodomésticos"
-  },
-  {
-   "id": "23999250285",
-   "store": "shopee",
-   "name": "Luminária Abajur Lampião Suporte de Parede Pixelado Decorativa + bateria extra – Geek…",
-   "price": 49.88,
-   "image": "https://cf.shopee.com.br/file/br-11134201-820lc-muwgi6yw5y4hb9",
-   "link": "https://s.shopee.com.br/gSWx2YXBl",
-   "rating": 4.8,
-   "sold": 58,
-   "category": "Geek"
   },
   {
    "id": "58213292633",
@@ -6474,7 +6474,7 @@
    "id": "18898296690",
    "store": "shopee",
    "name": "Pink e Cérebro Bonecos Decorativos 3D Geek Grande 25cm | Personagens Clássicos TV |…",
-   "price": 54.9,
+   "price": 52.15,
    "image": "https://cf.shopee.com.br/file/br-11134201-820lc-mqxi27nzocg4cc",
    "link": "https://s.shopee.com.br/8fUrWWAJ0D",
    "rating": 4.7,
@@ -6487,7 +6487,7 @@
    "name": "Caneca Homem-Aranha | Xícara 325ML Spider Man Porcelana Branca | Presente geek nerd…",
    "price": 27.93,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mmfzwfdkxybo36",
-   "link": "https://s.shopee.com.br/9fNOiJXlU4",
+   "link": "https://s.shopee.com.br/7KzTw4FNi5",
    "rating": 5.0,
    "sold": 54,
    "category": "Geek"
@@ -6498,7 +6498,7 @@
    "name": "Caneca do Bob Esponja, Presentes Criativos, Geek, Colecionáveis, kit 2 canecas 120ml",
    "price": 39.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m9-ml6m65w4lc0497",
-   "link": "https://s.shopee.com.br/30qUm3Sl6O",
+   "link": "https://s.shopee.com.br/8fUrWTbZVi",
    "rating": 4.7,
    "sold": 54,
    "category": "Geek"
@@ -6542,7 +6542,7 @@
    "name": "Canecas Geek Divertidas|Criativa Presente Café Chá|Colecionáveis|Bob Esponja, Patrick,…",
    "price": 92.91,
    "image": "https://cf.shopee.com.br/file/br-11134207-81zu4-mko8z6n2jitdd6",
-   "link": "https://s.shopee.com.br/4qI8xQLmNj",
+   "link": "https://s.shopee.com.br/907hv5aIpk",
    "rating": 4.9,
    "sold": 52,
    "category": "Geek"
@@ -6592,17 +6592,6 @@
    "category": "Geek"
   },
   {
-   "id": "12414486666",
-   "store": "shopee",
-   "name": "Luminária Pendente Geek Herois Vingadores",
-   "price": 78.0,
-   "image": "https://cf.shopee.com.br/file/2a8021cbfcb63a098c73495dc7c2918f",
-   "link": "https://s.shopee.com.br/8VBMzVZfk7",
-   "rating": 4.9,
-   "sold": 51,
-   "category": "Geek"
-  },
-  {
    "id": "22994323295",
    "store": "shopee",
    "name": "CAMISETA GEEK Style T-shirt Dragon Ball Z Goku Desenho Personagem Camisa Premium TREND…",
@@ -6614,13 +6603,13 @@
    "category": "Geek"
   },
   {
-   "id": "58266760220",
+   "id": "12414486666",
    "store": "shopee",
-   "name": "Luminária De Mesa Estrela Super Mario Decoração Geek Amarelo 12v",
-   "price": 59.0,
-   "image": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms7p7wdchfcw48",
-   "link": "https://s.shopee.com.br/4B2P7TLD5U",
-   "rating": 5.0,
+   "name": "Luminária Pendente Geek Herois Vingadores",
+   "price": 78.0,
+   "image": "https://cf.shopee.com.br/file/2a8021cbfcb63a098c73495dc7c2918f",
+   "link": "https://s.shopee.com.br/3qPcDbEcHH",
+   "rating": 4.9,
    "sold": 50,
    "category": "Geek"
   },
@@ -6633,6 +6622,17 @@
    "link": "https://s.shopee.com.br/1BOqaiq7Ja",
    "rating": 4.9,
    "sold": 50,
+   "category": "Geek"
+  },
+  {
+   "id": "58266760220",
+   "store": "shopee",
+   "name": "Luminária De Mesa Estrela Super Mario Decoração Geek Amarelo 12v",
+   "price": 59.0,
+   "image": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms7p7wdchfcw48",
+   "link": "https://s.shopee.com.br/W9AFTRJ2p",
+   "rating": 5.0,
+   "sold": 49,
    "category": "Geek"
   },
   {
@@ -6652,9 +6652,9 @@
    "name": "Luminária Fantasminha Leitor - Decoração Geek",
    "price": 28.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mo4qgu61otfmff",
-   "link": "https://s.shopee.com.br/8KrwnCaJ54",
+   "link": "https://s.shopee.com.br/3g6C1IFFcE",
    "rating": 4.9,
-   "sold": 49,
+   "sold": 48,
    "category": "Geek"
   },
   {
@@ -6665,6 +6665,17 @@
    "image": "https://cf.shopee.com.br/file/sg-11134201-22110-tqtkbzwoonjv59",
    "link": "https://s.shopee.com.br/9V3yW2KOPP",
    "rating": 4.9,
+   "sold": 48,
+   "category": "Geek"
+  },
+  {
+   "id": "58250872992",
+   "store": "shopee",
+   "name": "Quadro Decorativo The Legend of Zelda Link Ocarina of Time Jogo Nintendo Nerd Geek Sala…",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcqv6ffdtzb82",
+   "link": "https://s.shopee.com.br/5frGOxU6oC",
+   "rating": 4.8,
    "sold": 48,
    "category": "Geek"
   },
@@ -6757,36 +6768,14 @@
    "category": "Geek"
   },
   {
-   "id": "58250872992",
-   "store": "shopee",
-   "name": "Quadro Decorativo The Legend of Zelda Link Ocarina of Time Jogo Nintendo Nerd Geek Sala…",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcqv6ffdtzb82",
-   "link": "https://s.shopee.com.br/80F7gVT1Hv",
-   "rating": 4.8,
-   "sold": 44,
-   "category": "Geek"
-  },
-  {
-   "id": "58250873355",
-   "store": "shopee",
-   "name": "Quadro Decorativo Sonic the Hedgehog Tails Knuckles Jogo Nintendo Aos 90 Shadow Nerd Geek",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcrs3n61urk6b",
-   "link": "https://s.shopee.com.br/2BHKjmpE7i",
-   "rating": 4.9,
-   "sold": 43,
-   "category": "Geek"
-  },
-  {
    "id": "58216987755",
    "store": "shopee",
    "name": "Quadro Decorativo GTA 6 VI Gamer Poster Vice City Decoração Quarto Geek Presente",
    "price": 19.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mscxio0qdjwl30",
-   "link": "https://s.shopee.com.br/AAJcGUKltW",
+   "link": "https://s.shopee.com.br/6q3Dn6PfRb",
    "rating": 4.6,
-   "sold": 43,
+   "sold": 44,
    "category": "Geek"
   },
   {
@@ -6801,12 +6790,34 @@
    "category": "Geek"
   },
   {
+   "id": "41631851919",
+   "store": "shopee",
+   "name": "Luminária Harry Com Nome Personalizado Decoração Geek Hermione Rony Presente Fã Série…",
+   "price": 59.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820md-mpnrpy8j6eww94",
+   "link": "https://s.shopee.com.br/40j2PuDywK",
+   "rating": 5.0,
+   "sold": 42,
+   "category": "Geek"
+  },
+  {
+   "id": "58250873355",
+   "store": "shopee",
+   "name": "Quadro Decorativo Sonic the Hedgehog Tails Knuckles Jogo Nintendo Aos 90 Shadow Nerd Geek",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcrs3n61urk6b",
+   "link": "https://s.shopee.com.br/4LLsoVZBVr",
+   "rating": 4.9,
+   "sold": 42,
+   "category": "Geek"
+  },
+  {
    "id": "22293143799",
    "store": "shopee",
    "name": "Kit 10 Quadros Decorativos Gamer Nerd Geek Jogos",
    "price": 22.67,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxegago5paba0f",
-   "link": "https://s.shopee.com.br/907esLPDG9",
+   "link": "https://s.shopee.com.br/5LEQ0LVNUA",
    "rating": 4.8,
    "sold": 42,
    "category": "Geek"
@@ -6820,17 +6831,6 @@
    "link": "https://s.shopee.com.br/5qAaDi0uGd",
    "rating": 4.8,
    "sold": 42,
-   "category": "Geek"
-  },
-  {
-   "id": "41631851919",
-   "store": "shopee",
-   "name": "Luminária Harry Com Nome Personalizado Decoração Geek Hermione Rony Presente Fã Série…",
-   "price": 59.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820md-mpnrpy8j6eww94",
-   "link": "https://s.shopee.com.br/20xuXUTSTt",
-   "rating": 5.0,
-   "sold": 41,
    "category": "Geek"
   },
   {
@@ -6872,18 +6872,7 @@
    "name": "👻 Luminária Quadrada Supernatural em MDF 10 cm | Decoração Geek",
    "price": 40.0,
    "image": "https://cf.shopee.com.br/file/br-11134201-820m0-mwqff3jlc7wgdb",
-   "link": "https://s.shopee.com.br/115NLeXGVr",
-   "rating": 4.8,
-   "sold": 40,
-   "category": "Geek"
-  },
-  {
-   "id": "22298980459",
-   "store": "shopee",
-   "name": "Quadro Decorativo Hollow Knight: Silksong Cavaleiro Hornet Jogo Nerd Geek Pc Console",
-   "price": 12.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1sa6rq3i13e2",
-   "link": "https://s.shopee.com.br/9AR54eOZvA",
+   "link": "https://s.shopee.com.br/Lpk3ARwNm",
    "rating": 4.8,
    "sold": 40,
    "category": "Geek"
@@ -6911,12 +6900,34 @@
    "category": "Geek"
   },
   {
+   "id": "23293047062",
+   "store": "shopee",
+   "name": "Luminária O Estranho Mundo de Jack Geek De Mesa Redondo 12cm X 12cm",
+   "price": 29.19,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvf061l0pahdbd",
+   "link": "https://s.shopee.com.br/gSaRmQfhs",
+   "rating": 4.9,
+   "sold": 39,
+   "category": "Geek"
+  },
+  {
    "id": "58209605685",
    "store": "shopee",
    "name": "Jiji Action Figure Ghibli Kiki Boneco 3D | Geek Nerd Decoração Amigurumi Presente…",
    "price": 37.56,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mwcosvhqjev6b0",
    "link": "https://s.shopee.com.br/7Afppj2upk",
+   "rating": 4.8,
+   "sold": 39,
+   "category": "Geek"
+  },
+  {
+   "id": "22298980459",
+   "store": "shopee",
+   "name": "Quadro Decorativo Hollow Knight: Silksong Cavaleiro Hornet Jogo Nerd Geek Pc Console",
+   "price": 12.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1sa6rq3i13e2",
+   "link": "https://s.shopee.com.br/5qAgbGTTTF",
    "rating": 4.8,
    "sold": 39,
    "category": "Geek"
@@ -6944,12 +6955,23 @@
    "category": "Geek"
   },
   {
+   "id": "22793944184",
+   "store": "shopee",
+   "name": "Luminária Dinossauro T-REX Para Presente Criativo Decoração Quarto Infantil Menino…",
+   "price": 78.97,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m969tvxqfxvdc6",
+   "link": "https://s.shopee.com.br/2BHOEXKxfJ",
+   "rating": 4.9,
+   "sold": 37,
+   "category": "Geek"
+  },
+  {
    "id": "22198965859",
    "store": "shopee",
    "name": "Quadro Decorativo Pokémon Van Ghost Arte Geek Quarto Sala Decoração Parede 1 Peça",
    "price": 15.52,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf75jsu7tclif2",
-   "link": "https://s.shopee.com.br/8poEg2Pqb8",
+   "link": "https://s.shopee.com.br/5VXqCeUk9D",
    "rating": 4.7,
    "sold": 37,
    "category": "Geek"
@@ -6963,28 +6985,6 @@
    "link": "https://s.shopee.com.br/907hv7MIQK",
    "rating": 4.9,
    "sold": 36,
-   "category": "Geek"
-  },
-  {
-   "id": "41435171134",
-   "store": "shopee",
-   "name": "Luminária Foguete Espacial Led Impressão 3d Decoração Geek",
-   "price": 69.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-muayy087i8si79",
-   "link": "https://s.shopee.com.br/1BOnXxWdAs",
-   "rating": 4.8,
-   "sold": 36,
-   "category": "Geek"
-  },
-  {
-   "id": "22499060042",
-   "store": "shopee",
-   "name": "Placas Decorativas Quadro Undertale 20x28 | Kit Geek Anime",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg5lggqmzuo7a5",
-   "link": "https://s.shopee.com.br/9pglrsM2ZM",
-   "rating": 5.0,
-   "sold": 35,
    "category": "Geek"
   },
   {
@@ -7010,24 +7010,24 @@
    "category": "Geek"
   },
   {
-   "id": "58267000535",
+   "id": "22499060042",
    "store": "shopee",
-   "name": "Quadro Decorativo GTA VI Grand Theft Auto 6 Kit 3 Peças Gamer Decoração Quarto Setup…",
-   "price": 27.96,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mscygeyaxseeef",
-   "link": "https://s.shopee.com.br/AUwSf6JVDY",
-   "rating": 4.7,
-   "sold": 35,
+   "name": "Placas Decorativas Quadro Undertale 20x28 | Kit Geek Anime",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg5lggqmzuo7a5",
+   "link": "https://s.shopee.com.br/6VQNOUQw7R",
+   "rating": 5.0,
+   "sold": 34,
    "category": "Geek"
   },
   {
-   "id": "23293047062",
+   "id": "41435171134",
    "store": "shopee",
-   "name": "Luminária O Estranho Mundo de Jack Geek De Mesa Redondo 12cm X 12cm",
-   "price": 29.19,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvf061l0pahdbd",
-   "link": "https://s.shopee.com.br/40iyvALqQT",
-   "rating": 4.9,
+   "name": "Luminária Foguete Espacial Led Impressão 3d Decoração Geek",
+   "price": 69.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-muayy087i8si79",
+   "link": "https://s.shopee.com.br/BWJqrSZij",
+   "rating": 4.8,
    "sold": 34,
    "category": "Geek"
   },
@@ -7054,6 +7054,17 @@
    "category": "Geek"
   },
   {
+   "id": "58267000535",
+   "store": "shopee",
+   "name": "Quadro Decorativo GTA VI Grand Theft Auto 6 Kit 3 Peças Gamer Decoração Quarto Setup…",
+   "price": 27.96,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mscygeyaxseeef",
+   "link": "https://s.shopee.com.br/7Ag4BiOOld",
+   "rating": 4.7,
+   "sold": 33,
+   "category": "Geek"
+  },
+  {
    "id": "58207690649",
    "store": "shopee",
    "name": "Totoro Action Figure Boneco 3D | Geek Ghibli Nerd Decoração Festa Amigurumi Presente…",
@@ -7073,6 +7084,17 @@
    "link": "https://s.shopee.com.br/6VQMwXIYP4",
    "rating": 4.9,
    "sold": 32,
+   "category": "Geek"
+  },
+  {
+   "id": "23198714907",
+   "store": "shopee",
+   "name": "Kit 3 Quadros Decorativos Vilões Famosos | Sala Quarto Nerd Geek Pop Art Cinema Terror",
+   "price": 27.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-msylfrgtmlmt43",
+   "link": "https://s.shopee.com.br/6AnWzsSCnP",
+   "rating": 5.0,
+   "sold": 31,
    "category": "Geek"
   },
   {
@@ -7098,34 +7120,12 @@
    "category": "Geek"
   },
   {
-   "id": "58217098948",
-   "store": "shopee",
-   "name": "Luminária Dragão LED Decorativa Chama de Fogo ou Gelo para Quarto Gamer Geek",
-   "price": 89.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-msemogqzve2t98",
-   "link": "https://s.shopee.com.br/1Cq9ob4XZ",
-   "rating": 4.8,
-   "sold": 31,
-   "category": "Geek"
-  },
-  {
    "id": "21998129981",
    "store": "shopee",
    "name": "Caneca Rick Personagem Rick And Morty Com Boca Em Baixo Personalizada",
    "price": 24.9,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mihashe8ckqq42",
    "link": "https://s.shopee.com.br/3VmlMwaOUa",
-   "rating": 5.0,
-   "sold": 30,
-   "category": "Geek"
-  },
-  {
-   "id": "23198714907",
-   "store": "shopee",
-   "name": "Kit 3 Quadros Decorativos Vilões Famosos | Sala Quarto Nerd Geek Pop Art Cinema Terror",
-   "price": 27.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820m5-msylfrgtmlmt43",
-   "link": "https://s.shopee.com.br/9V3vTGNJFK",
    "rating": 5.0,
    "sold": 30,
    "category": "Geek"
@@ -7153,6 +7153,17 @@
    "category": "Geek"
   },
   {
+   "id": "22494684216",
+   "store": "shopee",
+   "name": "KIT 2 PIXEL Luminária Abajur Lampião Suporte de parede e Corrente – Geek Gamer Presente…",
+   "price": 93.0,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820me-mrhqhik8ks93f7",
+   "link": "https://s.shopee.com.br/qm0e5Q2Mv",
+   "rating": 4.9,
+   "sold": 30,
+   "category": "Geek"
+  },
+  {
    "id": "58259532739",
    "store": "shopee",
    "name": "Undertale cubo diorama 9x9 3D decorativo Decoração Nerd Geek Quarto Presente Criativo…",
@@ -7167,7 +7178,7 @@
    "id": "47611216921",
    "store": "shopee",
    "name": "Chaveiro ET Alien Articulado 3D Boneco Alienígena - Enfeite p/ Chaves Mochila Bolsa…",
-   "price": 12.89,
+   "price": 16.95,
    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-musfomd55tz72d",
    "link": "https://s.shopee.com.br/7VIu8MS0TD",
    "rating": 5.0,
@@ -7197,17 +7208,6 @@
    "category": "Geek"
   },
   {
-   "id": "22494684216",
-   "store": "shopee",
-   "name": "KIT 2 PIXEL Luminária Abajur Lampião Suporte de parede e Corrente – Geek Gamer Presente…",
-   "price": 93.0,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820me-mrhqhik8ks93f7",
-   "link": "https://s.shopee.com.br/4VfFW5JwPa",
-   "rating": 4.9,
-   "sold": 29,
-   "category": "Geek"
-  },
-  {
    "id": "22795183305",
    "store": "shopee",
    "name": "Camisa Camiseta Unissex Coraline Desenho Especial Filme Geek 100% Algodão",
@@ -7215,6 +7215,17 @@
    "image": "https://cf.shopee.com.br/file/sg-11134201-825b9-msej7tpskt1h44",
    "link": "https://s.shopee.com.br/AAJcGThF6c",
    "rating": 4.9,
+   "sold": 29,
+   "category": "Geek"
+  },
+  {
+   "id": "58217098948",
+   "store": "shopee",
+   "name": "Luminária Dragão LED Decorativa Chama de Fogo ou Gelo para Quarto Gamer Geek",
+   "price": 89.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l4-msemogqzve2t98",
+   "link": "https://s.shopee.com.br/4fyjD8BRaW",
+   "rating": 4.8,
    "sold": 29,
    "category": "Geek"
   },
@@ -7274,12 +7285,23 @@
    "category": "Geek"
   },
   {
-   "id": "22793944184",
+   "id": "58205855453",
    "store": "shopee",
-   "name": "Luminária Dinossauro T-REX Para Presente Criativo Decoração Quarto Infantil Menino…",
-   "price": 78.97,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m969tvxqfxvdc6",
-   "link": "https://s.shopee.com.br/Lpdfc4K69",
+   "name": "Quadros decorativos Dupla Harry Styles Cantor Pop Disco Ball Quarto Geek (2 peças)",
+   "price": 37.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu9gelszpn2af6",
+   "link": "https://s.shopee.com.br/7VIuaKN85n",
+   "rating": 4.9,
+   "sold": 27,
+   "category": "Geek"
+  },
+  {
+   "id": "18197746418",
+   "store": "shopee",
+   "name": "Luminária Itachi Uchida Geek De Mesa Redondo 12cm X 12cm Naruto",
+   "price": 29.19,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly5gqdoaz6dz9f",
+   "link": "https://s.shopee.com.br/115QqOPP1y",
    "rating": 4.9,
    "sold": 27,
    "category": "Geek"
@@ -7318,12 +7340,12 @@
    "category": "Geek"
   },
   {
-   "id": "58205855453",
+   "id": "18298500748",
    "store": "shopee",
-   "name": "Quadros decorativos Dupla Harry Styles Cantor Pop Disco Ball Quarto Geek (2 peças)",
-   "price": 37.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu9gelszpn2af6",
-   "link": "https://s.shopee.com.br/5VXmhucXMg",
+   "name": "Luminária Abajur Dragon Ball Mod 2 De Mesa Decorativa Geek Gamer",
+   "price": 29.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgmx50ees2kr4e",
+   "link": "https://s.shopee.com.br/1gL7dcMrgA",
    "rating": 4.9,
    "sold": 26,
    "category": "Geek"
@@ -7362,6 +7384,17 @@
    "category": "Geek"
   },
   {
+   "id": "58259189845",
+   "store": "shopee",
+   "name": "Quadro Decorativo Geek 3D Estilo Homem-Aranha – Arte de Parede Minimalista Preto",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mn932mc1yvb8f0",
+   "link": "https://s.shopee.com.br/60U6nZSq8M",
+   "rating": 4.8,
+   "sold": 25,
+   "category": "Geek"
+  },
+  {
    "id": "23594513162",
    "store": "shopee",
    "name": "Chaveiro Coffin Break Caveira Geek com Caneca Presente Criativo Action Figure…",
@@ -7373,34 +7406,12 @@
    "category": "Geek"
   },
   {
-   "id": "18298500748",
-   "store": "shopee",
-   "name": "Luminária Abajur Dragon Ball Mod 2 De Mesa Decorativa Geek Gamer",
-   "price": 29.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgmx50ees2kr4e",
-   "link": "https://s.shopee.com.br/50bW70I2Ol",
-   "rating": 4.9,
-   "sold": 24,
-   "category": "Geek"
-  },
-  {
-   "id": "18197746418",
-   "store": "shopee",
-   "name": "Luminária Itachi Uchida Geek De Mesa Redondo 12cm X 12cm Naruto",
-   "price": 29.19,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly5gqdoaz6dz9f",
-   "link": "https://s.shopee.com.br/4LLpJmKZkZ",
-   "rating": 4.9,
-   "sold": 24,
-   "category": "Geek"
-  },
-  {
    "id": "58200045523",
    "store": "shopee",
    "name": "Luminária de Parede Homem-Aranha Decoração Geek/Gamer Quarto Sala ambientes",
    "price": 64.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mga7x24990jo5f",
-   "link": "https://s.shopee.com.br/2gDbKiQv8L",
+   "link": "https://s.shopee.com.br/20xy2ELb0G",
    "rating": 4.9,
    "sold": 24,
    "category": "Geek"
@@ -7414,17 +7425,6 @@
    "link": "https://s.shopee.com.br/1CnH05am7",
    "rating": 4.6,
    "sold": 24,
-   "category": "Geek"
-  },
-  {
-   "id": "58259189845",
-   "store": "shopee",
-   "name": "Quadro Decorativo Geek 3D Estilo Homem-Aranha – Arte de Parede Minimalista Preto",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mn932mc1yvb8f0",
-   "link": "https://s.shopee.com.br/9fNLfZMfuL",
-   "rating": 4.8,
-   "sold": 23,
    "category": "Geek"
   },
   {
@@ -7527,6 +7527,17 @@
    "category": "Geek"
   },
   {
+   "id": "54755497079",
+   "store": "shopee",
+   "name": "Luminária Geek Sonic com Moldura LED Amarela Neon para Decoração de Quarto Gamer…",
+   "price": 73.6,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk19ijemhla975",
+   "link": "https://s.shopee.com.br/1BOr2hOlh1",
+   "rating": 4.6,
+   "sold": 21,
+   "category": "Geek"
+  },
+  {
    "id": "19498104028",
    "store": "shopee",
    "name": "Luminária Led 3d Cerebro Para Presente Criativo Neurologista Abajur Geek Amigo Nerd…",
@@ -7549,17 +7560,6 @@
    "category": "Geek"
   },
   {
-   "id": "54755497079",
-   "store": "shopee",
-   "name": "Luminária Geek Sonic com Moldura LED Amarela Neon para Decoração de Quarto Gamer…",
-   "price": 73.6,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk19ijemhla975",
-   "link": "https://s.shopee.com.br/4qI5uhIfjg",
-   "rating": 4.6,
-   "sold": 19,
-   "category": "Geek"
-  },
-  {
    "id": "58255867104",
    "store": "shopee",
    "name": "Caneca 3D Formato Bob Esponja 450ml Cerâmica - Zona Criativa",
@@ -7576,7 +7576,7 @@
    "name": "Kit 10 Quadros Dragon Ball Mini Decorativos Anime Goku Vegeta Decoração Geek Gamer…",
    "price": 41.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mtjlej0wwlc3d0",
-   "link": "https://s.shopee.com.br/A00C4BLPEV",
+   "link": "https://s.shopee.com.br/7fcKmdMUkm",
    "rating": 5.0,
    "sold": 18,
    "category": "Geek"
@@ -7615,23 +7615,23 @@
    "category": "Geek"
   },
   {
+   "id": "23294409939",
+   "store": "shopee",
+   "name": "Kit 10 Mini Quadros Decorativos Super Heróis Geek Marvel & DC Ícones dos Quadrinhos –…",
+   "price": 41.99,
+   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer82i1m6wht5f",
+   "link": "https://s.shopee.com.br/8Ks1ZrJxOy",
+   "rating": 5.0,
+   "sold": 16,
+   "category": "Geek"
+  },
+  {
    "id": "58250492989",
    "store": "shopee",
    "name": "Moletom Canguru Blusa De Frio South Park Crimson Dawn Anime Carton Unissex - Darknezz",
    "price": 84.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwfmv54yx34d5",
    "link": "https://s.shopee.com.br/4fyil6eUAa",
-   "rating": 4.9,
-   "sold": 16,
-   "category": "Geek"
-  },
-  {
-   "id": "22193008968",
-   "store": "shopee",
-   "name": "Quadro decorativo Resident evil 4 gamer nerd geek jill valentine Nemesis leon Chris…",
-   "price": 24.5,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv1effphzzq5d6",
-   "link": "https://s.shopee.com.br/AKd2SnK8YX",
    "rating": 4.9,
    "sold": 16,
    "category": "Geek"
@@ -7714,12 +7714,12 @@
    "category": "Geek"
   },
   {
-   "id": "23099520415",
+   "id": "22193008968",
    "store": "shopee",
-   "name": "Kit 4 Quadros Homem-Aranha 10x15cm MDF Decorativo Marvel Geek Quarto Parede",
-   "price": 22.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mpwhtv9ynfgj4d",
-   "link": "https://s.shopee.com.br/9KkVGxNwaJ",
+   "name": "Quadro decorativo Resident evil 4 gamer nerd geek jill valentine Nemesis leon Chris…",
+   "price": 24.5,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv1effphzzq5d6",
+   "link": "https://s.shopee.com.br/6fjnanQImY",
    "rating": 4.9,
    "sold": 15,
    "category": "Geek"
@@ -7747,13 +7747,13 @@
    "category": "Geek"
   },
   {
-   "id": "23294409939",
+   "id": "23099520415",
    "store": "shopee",
-   "name": "Kit 10 Mini Quadros Decorativos Super Heróis Geek Marvel & DC Ícones dos Quadrinhos –…",
-   "price": 41.99,
-   "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer82i1m6wht5f",
-   "link": "https://s.shopee.com.br/5LEMVbdAhf",
-   "rating": 5.0,
+   "name": "Kit 4 Quadros Homem-Aranha 10x15cm MDF Decorativo Marvel Geek Quarto Parede",
+   "price": 22.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mpwhtv9ynfgj4d",
+   "link": "https://s.shopee.com.br/70MdzPP26a",
+   "rating": 4.9,
    "sold": 14,
    "category": "Geek"
   },
@@ -8038,7 +8038,7 @@
    "name": "Kit 10 Mini Quadros Naruto Anime Decorativos Sasuke Sakura Akatsuki Decoração Geek Gamer…",
    "price": 41.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lw-mudkw6bkmh36a9",
-   "link": "https://s.shopee.com.br/5frCuDbu1h",
+   "link": "https://s.shopee.com.br/7KzUO1NlQk",
    "rating": 4.9,
    "sold": 10,
    "category": "Geek"
@@ -8102,9 +8102,9 @@
    "id": "58270595240",
    "store": "shopee",
    "name": "Quadro Decorativo One Piece Procurado Wanted Mdf Geek Anime",
-   "price": 22.41,
+   "price": 24.9,
    "image": "https://cf.shopee.com.br/file/sg-11134201-8259t-mw662eyocc1y66",
-   "link": "https://s.shopee.com.br/8AYXsoSNww",
+   "link": "https://s.shopee.com.br/50bZbjWeA3",
    "rating": 5.0,
    "sold": 9,
    "category": "Geek"
@@ -8159,7 +8159,7 @@
    "name": "Camiseta Friends Desenhos Rick and Morty , Uma Familia da Pesada , Futurama ,Familía…",
    "price": 29.36,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7ra0l-mbfnratogsnue9",
-   "link": "https://s.shopee.com.br/5VXpkXi4GP",
+   "link": "https://s.shopee.com.br/6fjn8mAsDz",
    "rating": 4.9,
    "sold": 9,
    "category": "Geek"
@@ -8418,17 +8418,6 @@
    "category": "Geek"
   },
   {
-   "id": "58265167261",
-   "store": "shopee",
-   "name": "Quadro Decorativo Scarface | Tony Montana | Al Pacino | Filme Clássico | Crime, Máfia,…",
-   "price": 18.68,
-   "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mrv68wpue7lx9a",
-   "link": "https://s.shopee.com.br/5qAd6WbGgi",
-   "rating": 4.8,
-   "sold": 7,
-   "category": "Geek"
-  },
-  {
    "id": "20098269096",
    "store": "shopee",
    "name": "Camiseta Masculina Algodão Tradicional, Adulto, Infantil Os Simpsons Camisa de Criança",
@@ -8589,6 +8578,17 @@
    "price": 22.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mat4luhivvdbc2",
    "link": "https://s.shopee.com.br/3B9uyMS7lR",
+   "rating": 4.8,
+   "sold": 6,
+   "category": "Geek"
+  },
+  {
+   "id": "58265167261",
+   "store": "shopee",
+   "name": "Quadro Decorativo Scarface | Tony Montana | Al Pacino | Filme Clássico | Crime, Máfia,…",
+   "price": 18.68,
+   "image": "https://cf.shopee.com.br/file/br-11134207-820lr-msumq8abkmx061",
+   "link": "https://s.shopee.com.br/7pvkywLrPp",
    "rating": 4.8,
    "sold": 6,
    "category": "Geek"
@@ -9006,7 +9006,7 @@
    "name": "Camiseta The Aliens Family Guy Futurama E.T. Paródia Blusa Camisa 100% Algodão",
    "price": 42.35,
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwe-mc63x5cz3wb2ae",
-   "link": "https://s.shopee.com.br/5frFwrPQl1",
+   "link": "https://s.shopee.com.br/7fcKKc74CD",
    "rating": 5.0,
    "sold": 2,
    "category": "Geek"
@@ -10029,7 +10029,7 @@
    "name": "Boneco Articulado Action Figure Mezco Toyz Family Guy - Brian Griffin - Família da Pesada",
    "price": 279.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mlphfy8ocj5x1f",
-   "link": "https://s.shopee.com.br/4LLsMPzIv9",
+   "link": "https://s.shopee.com.br/7Ag3jfVmAa",
    "rating": 5.0,
    "sold": null,
    "category": "Geek"
@@ -10206,6 +10206,17 @@
    "price": 26.5,
    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lfu2xo6iz8u79d",
    "link": "https://s.shopee.com.br/AKd5VUbFc1",
+   "rating": 4.8,
+   "sold": null,
+   "category": "Geek"
+  },
+  {
+   "id": "19798143710",
+   "store": "shopee",
+   "name": "Caneca Desenho - Rick And Morty #15",
+   "price": 19.9,
+   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j6bqh5ewxl43",
+   "link": "https://s.shopee.com.br/AKd5VVANdL",
    "rating": 4.8,
    "sold": null,
    "category": "Geek"
@@ -11415,7 +11426,7 @@
    "name": "Boneco Articulado Action Figure The Loyal Subjects Family Guy - Brian Griffin - Família…",
    "price": 229.99,
    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mlphfy8lrtonaf",
-   "link": "https://s.shopee.com.br/4VfIYiyfaA",
+   "link": "https://s.shopee.com.br/60U6LWaDXL",
    "rating": null,
    "sold": null,
    "category": "Geek"
@@ -12011,17 +12022,6 @@
    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd59-m79sku13aq5y43",
    "link": "https://s.shopee.com.br/2LadGZsCiO",
    "rating": null,
-   "sold": null,
-   "category": "Geek"
-  },
-  {
-   "id": "19798143710",
-   "store": "shopee",
-   "name": "Caneca Desenho - Rick And Morty #15",
-   "price": 19.9,
-   "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j6bqh5ewxl43",
-   "link": "https://s.shopee.com.br/AKd5VVANdL",
-   "rating": 4.8,
    "sold": null,
    "category": "Geek"
   }
